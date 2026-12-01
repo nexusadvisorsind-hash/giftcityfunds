@@ -10,7 +10,7 @@ import HomeFundFinder from "@/components/HomeFundFinder";
 import HomeGuide from "@/components/HomeGuide";
 import { FUND_COUNT, HOUSE_COUNT, FUND_PAGES, fundName, fundPath } from "@/data/funds";
 const PAGE_FAQS: PageFaq[] = [
-  { q: "Which GIFT City fund is best?", a: "There is no single best GIFT City fund. The right fund depends on where you live, whether you want Indian or global markets, how much you invest and your tax position. Our GIFT City fund list sets out every fund we could verify, with minimums and who can invest, without ranking them." },
+  { q: "How do I choose a GIFT City fund?", a: "Start with what the fund invests in and whether it accepts you. The right fund depends on where you live, whether you want Indian or global markets, how much you invest and your tax position. Our GIFT City fund list sets out every fund we could verify, with minimums and who can invest, without ranking them." },
   { q: "Is it good to invest in GIFT City?", a: "It can suit some investors and not others. GIFT City funds offer US Dollar investing under IFSCA regulation, from USD 500 for some retail funds, and are not limited by the SEBI overseas cap. Drawbacks include no SIP, LRS and 20% TCS above ₹10 lakh for residents, short track records and, for US persons, PFIC rules. This is general information, not advice." },
   { q: "How does a GIFT City fund work?", a: "A GIFT City fund is run by a Fund Management Entity registered with IFSCA in GIFT IFSC, Gandhinagar. You complete the fund's KYC and send US Dollars: residents under LRS, NRIs from an account abroad. The fund invests in India (inbound) or abroad (outbound), often by feeding into another fund, and pays redemptions in US Dollars." },
   { q: "What investment opportunities are there in GIFT City?", a: "For individuals: GIFT City mutual funds and feeder funds, AIFs and PMS for larger amounts, US Dollar fixed deposits at IFSC Banking Units, US stocks and ETFs through IFSC brokers, and dollar insurance products. Each has different minimums, risks and tax." },
@@ -31,6 +31,9 @@ const Home = () => {
     "name": "GIFT City Funds",
     "url": "https://giftcityfunds.in/",
     "description": "Educational guide to GIFT City IFSC mutual funds, AIFs and PMS structures by Anup Vatyani (AMFI ARN 106715).",
+    "dateModified": "2026-12-01",
+    "inLanguage": "en-IN",
+    "author": { "@type": "Person", "@id": "https://giftcityfunds.in/about#anup-vatyani", "name": "Anup Vatyani", "url": "https://giftcityfunds.in/about", "jobTitle": "AMFI-registered Mutual Fund Distributor (ARN 106715)" },
     "areaServed": { "@type": "Country", "name": "India" },
     "about": { "@type": "Thing", "name": "GIFT City funds" },
     "isPartOf": { "@type": "WebSite", "name": "GIFT City Funds", "url": "https://giftcityfunds.in/" },
@@ -51,7 +54,7 @@ const Home = () => {
   return (
     <>
       <SEO
-        title={`GIFT City Funds 2026: ${FUND_COUNT} Funds, Types, Tax & How to Invest`}
+        title={`GIFT City Funds: ${FUND_COUNT} Funds, Types, Tax & How to Invest`}
         description={`GIFT City funds in one place: ${FUND_COUNT} funds from ${HOUSE_COUNT} fund houses with minimums and who can invest, plus types, tax and how to invest.`}
         canonical="https://giftcityfunds.in/"
         schema={financialServiceSchema}
