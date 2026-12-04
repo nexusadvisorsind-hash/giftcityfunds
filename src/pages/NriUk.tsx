@@ -9,7 +9,7 @@ const NriUk = () => (
     name="the UK"
     short="UK"
     headline="GIFT City Funds for UK NRIs: Reporting Fund Status, Tax and How to Invest (2026)"
-    seoTitle="GIFT City Funds for UK NRIs: UK Tax, Reporting Status & How to Invest"
+    seoTitle="GIFT City Funds for UK NRIs: UK Tax, Reporting & How to Invest"
     description="How UK-resident NRIs invest in GIFT City funds: offshore fund rules and reporting fund status, CGT rates, the 4-year FIG regime, which funds accept UK residents, and documents."
     datePublished="2026-10-26"
     intro={<>UK-resident NRIs can invest in GIFT City funds in US Dollars from a UK bank account, with no LRS or TCS. The question that decides your UK tax is the fund's <strong className="text-primary">HMRC reporting fund status</strong>: without it, gains are normally taxed as income at your marginal rate rather than as capital gains. Ask the fund house before you invest.</>}

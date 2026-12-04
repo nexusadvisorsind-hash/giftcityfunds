@@ -75,7 +75,7 @@ const GiftCityNumbers = () => (
   <GuidePage
     path="/gift-city-in-numbers"
     headline="GIFT City in Numbers 2026: Funds, Investors and Money, with Sources"
-    seoTitle="GIFT City Statistics 2026: Funds, Investors, Commitments (IFSCA Data)"
+    seoTitle="GIFT City Statistics 2026: Funds, Investors (IFSCA Data)"
     description="GIFT City in numbers: 235 fund managers, 401 schemes, USD 45 bn committed and 16,150 investors at 30 June 2026, retail investor growth and more, each figure dated and sourced."
     crumb="GIFT City in Numbers"
     datePublished="2026-11-02"

@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { OfficialSources } from "@/components/OfficialSources";
 import { ArrowRight } from "lucide-react";
 import { PageFaqs, type PageFaq } from "@/components/PageFaqs";
+import { AuthorByline } from "@/components/AuthorByline";
 const PAGE_FAQS: PageFaq[] = [
   { q: "What is the full form of GIFT IFSC?", a: "GIFT IFSC stands for Gujarat International Finance Tec-City International Financial Services Centre. It is the part of GIFT City in Gandhinagar notified as India's first IFSC, regulated by IFSCA." },
   { q: "What is the full form of GIFT City?", a: "GIFT City stands for Gujarat International Finance Tec-City. Part of it is notified as GIFT IFSC, India's International Financial Services Centre." },
@@ -16,8 +17,8 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "What Is GIFT City & IFSC? — Explained Simply",
-  "dateModified": "2026-10-23",
-  "author": { "@type": "Person", "name": "Anup Vatyani" },
+  "dateModified": "2026-12-04",
+  "author": { "@type": "Person", "name": "Anup Vatyani", "url": "https://giftcityfunds.in/about" },
   "publisher": { "@type": "Organization", "name": "GIFT City Funds" },
   "mainEntityOfPage": "https://giftcityfunds.in/what-is-gift-city",
 };
@@ -36,7 +37,8 @@ const WhatIsGiftCity = () => (
     />
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "What is GIFT City", url: "/what-is-gift-city" }]} />
-      <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-8">What Is GIFT City and GIFT IFSC?</h1>
+      <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">What Is GIFT City and GIFT IFSC?</h1>
+      <AuthorByline dateText="Last reviewed 4 December 2026" />
 
       <div className="prose max-w-none font-body text-foreground-muted space-y-6">
         <div className="rounded-xl border border-border bg-surface p-5 not-prose">
@@ -56,6 +58,9 @@ const WhatIsGiftCity = () => (
         <p>
           <Link to="/funds-explained" className="text-secondary hover:underline inline-flex items-center">See how these fund structures actually work <ArrowRight className="ml-1 h-4 w-4" /></Link>
         </p>
+
+        <h2 className="font-heading font-semibold text-2xl text-primary pt-4">Where is GIFT City?</h2>
+        <p>GIFT City is in Gandhinagar district, Gujarat, on the banks of the Sabarmati river between Ahmedabad and Gandhinagar. It has two parts: a multi-service Special Economic Zone of 261 acres, which contains GIFT IFSC, and a Domestic Tariff Area of 625 acres for businesses serving the Indian market. Source: <a href="https://api.giftgujarat.in/public/downloads/ifsc/GiftCity-FundsBooklet.pdf" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">GIFT City funds booklet, giftgujarat.in</a>. You do not need to visit GIFT City to invest in a GIFT City fund; fund houses usually onboard investors remotely.</p>
 
         <h2 className="font-heading font-semibold text-2xl text-primary pt-4">A short timeline</h2>
         <ul className="list-disc pl-6 space-y-2">

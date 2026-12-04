@@ -9,7 +9,7 @@ const NriUae = () => (
     name="the UAE"
     short="UAE"
     headline="GIFT City Funds for UAE NRIs: How to Invest from Dubai and Abu Dhabi (2026)"
-    seoTitle="GIFT City Funds for UAE NRIs: Invest from Dubai, Tax & Funds (2026)"
+    seoTitle="GIFT City Funds for UAE NRIs: Invest from Dubai, Tax & Funds"
     description="How UAE NRIs invest in GIFT City funds from Dubai or Abu Dhabi: which funds accept UAE residents, no UAE personal tax, the deemed-resident rule, TRC and documents."
     datePublished="2026-10-26"
     intro={<>NRIs living in the UAE can invest in GIFT City funds <strong className="text-primary">directly in US Dollars</strong> from a UAE bank account, with no LRS and no TCS. The dirham is pegged to the dollar and the UAE does not levy personal income tax on individuals' investment income, so the India-side rules decide most of the outcome. The one rule to watch is India's <strong className="text-primary">deemed-resident test</strong> for people with large Indian income.</>}

@@ -9,7 +9,7 @@ const NriCanada = () => (
     name="Canada"
     short="Canada"
     headline="GIFT City Funds for Canada NRIs: Eligibility, T1135 and Tax (2026)"
-    seoTitle="GIFT City Funds for Canada NRIs: Eligibility, T1135 & Canadian Tax"
+    seoTitle="GIFT City Funds for Canada NRIs: Eligibility, T1135 & Tax"
     description="Can NRIs in Canada invest in GIFT City funds? Which funds exclude Canadian residents, capital gains at a 50% inclusion rate, Form T1135, offshore fund rules and documents."
     datePublished="2026-10-26"
     intro={<>Some GIFT City funds <strong className="text-primary">do not accept Canadian residents</strong>, so eligibility is the first check. Where a fund accepts you, Canada taxes your worldwide income, half of a capital gain is taxable, and foreign property costing more than CAD 100,000 must be reported on <strong className="text-primary">Form T1135</strong>. Canada's offshore fund rules can also apply, so take advice before investing.</>}

@@ -12,7 +12,7 @@ const NriGulf = () => (
     name="Saudi Arabia, Qatar, Kuwait, Bahrain and Oman"
     short="Gulf"
     headline="GIFT City Funds for Gulf NRIs: Saudi Arabia, Qatar, Kuwait, Bahrain and Oman (2026)"
-    seoTitle="GIFT City Funds for Gulf NRIs: Saudi, Qatar, Kuwait, Bahrain, Oman"
+    seoTitle="GIFT City Funds for Gulf NRIs: Saudi, Qatar, Kuwait & More"
     description="How NRIs in Saudi Arabia, Qatar, Kuwait, Bahrain and Oman invest in GIFT City funds in US Dollars: local tax country by country, Oman's 2028 income tax, India's deemed-resident rule, documents."
     datePublished="2026-11-02"
     taxHeading="How Gulf countries tax GIFT City funds"

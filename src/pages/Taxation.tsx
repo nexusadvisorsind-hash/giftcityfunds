@@ -3,8 +3,10 @@ import { SEO } from "@/components/SEO";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { OfficialSources } from "@/components/OfficialSources";
 import { PageFaqs, type PageFaq } from "@/components/PageFaqs";
+import { AuthorByline } from "@/components/AuthorByline";
 const PAGE_FAQS: PageFaq[] = [
-  { q: "What is the GIFT City 10-year tax holiday?", a: "IFSC units can claim a 100% deduction of their business income for any 10 consecutive years out of 15 under Section 80LA. It benefits businesses and funds set up in GIFT IFSC, not individual investors directly." },
+  { q: "What is the GIFT City tax holiday?", a: "From tax year 2026-27, IFSC units can claim a 100% deduction of eligible business income for any 20 consecutive years out of 25 under section 147 of the Income-tax Act, 2025; offshore banking units get 20 consecutive years. Before the Finance Act, 2026 it was 10 years out of 15 under Section 80LA of the 1961 Act. It benefits businesses and funds set up in GIFT IFSC, not individual investors directly." },
+  { q: "What is the GIFT City sunset clause?", a: "It is the deadline by which a unit or fund must start operations in GIFT IFSC, or relocate there, to claim certain tax concessions. Budget 2025 extended these dates, including for the specified-fund exemption and tax-neutral fund relocation, to 31 March 2030. The date applies to the fund or unit starting operations, not to when you invest." },
   { q: "What is the corporate tax rate in GIFT City?", a: "IFSC units pay normal Indian corporate tax on income not covered by the tax holiday, with Minimum Alternate Tax at a reduced 9% where MAT applies. Units that opt for the new tax regime do not pay MAT." },
   { q: "Is there an income tax exemption in GIFT City?", a: "There are targeted exemptions: a tax holiday for IFSC units, the specified-fund exemption (Schedule VI of the Income-tax Act, 2025, formerly Section 10(4D)), and capital gains exemptions for non-residents on specified securities traded on IFSC exchanges. India's tax treaties (DTAA) also apply." },
   { q: "What are the GST rules in GIFT City?", a: "GIFT IFSC sits in a Special Economic Zone. GST is not charged on specified services received in, within or from the IFSC, which keeps costs down for IFSC units." },
@@ -21,7 +23,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Regulation and Taxation of GIFT City Funds",
-  "author": { "@type": "Person", "name": "Anup Vatyani" },
+  "author": { "@type": "Person", "name": "Anup Vatyani", "url": "https://giftcityfunds.in/about" },
   "publisher": { "@type": "Organization", "name": "GIFT City Funds" },
   "mainEntityOfPage": "https://giftcityfunds.in/taxation",
   "dateModified": "2026-12-04",
@@ -50,7 +52,7 @@ const Taxation = () => (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "Taxation", url: "/taxation" }]} />
       <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">Regulation and Taxation of GIFT City Funds</h1>
-      <p className="font-body text-sm text-foreground-muted mb-6">Last updated: 4 December 2026</p>
+      <AuthorByline dateText="Last updated 4 December 2026" />
 
       <p className="font-body text-foreground-muted mb-8 leading-relaxed">
         <strong className="text-primary">The short answer.</strong> How a GIFT City fund is taxed depends on two things: the fund's structure and where you live. The main concession sits at the level of the fund: certain income of specified IFSC funds is exempt, subject to conditions, under Schedule VI of the Income-tax Act, 2025 (Section 10(4D) of the 1961 Act until 31 March 2026). NRIs may also be taxed in their country of residence. Resident Indians investing under LRS pay 20% TCS above ₹10 lakh a year, claimed back in their tax return. Source: <a href="https://www.incometaxindia.gov.in/" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Income Tax Department</a>.
@@ -124,7 +126,7 @@ const Taxation = () => (
           <table className="w-full text-sm border-collapse"><caption className="sr-only">Tax benefits for IFSC units and funds in GIFT City</caption>
             <thead><tr><th className="text-left font-heading text-primary bg-surface border border-border px-3 py-2">Benefit</th><th className="text-left font-heading text-primary bg-surface border border-border px-3 py-2">What it means</th></tr></thead>
             <tbody>
-              <tr><td className="border border-border px-3 py-2">10-year tax holiday (Section 80LA)</td><td className="border border-border px-3 py-2">100% deduction of business income for any 10 consecutive years out of 15</td></tr>
+              <tr><td className="border border-border px-3 py-2">Tax holiday (section 147, formerly Section 80LA)</td><td className="border border-border px-3 py-2">100% deduction of eligible business income for any 20 consecutive years out of 25 from tax year 2026-27 (10 out of 15 before the Finance Act, 2026)</td></tr>
               <tr><td className="border border-border px-3 py-2">Corporate tax and MAT</td><td className="border border-border px-3 py-2">Minimum Alternate Tax at a reduced 9% where MAT applies; not applicable if the unit opts for the new tax regime</td></tr>
               <tr><td className="border border-border px-3 py-2">Funds (Schedule VI, formerly Section 10(4D))</td><td className="border border-border px-3 py-2">Exemption for certain income of specified funds; start-of-operations date extended to 31 March 2030</td></tr>
               <tr><td className="border border-border px-3 py-2">Relocated funds</td><td className="border border-border px-3 py-2">Moving an offshore fund's assets into GIFT IFSC is tax-neutral, subject to conditions</td></tr>
@@ -134,6 +136,9 @@ const Taxation = () => (
             </tbody>
           </table>
         </div>
+        <p className="text-sm">Sources: <a href="https://www.incometaxindia.gov.in/w/section-147-91" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Income Tax Department, section 147 of the Income-tax Act, 2025</a>.</p>
+        <h3 className="font-heading font-semibold text-lg text-primary">GIFT City sunset clause: 31 March 2030</h3>
+        <p>The "sunset clause" is the deadline by which a unit or fund must start operations in GIFT IFSC, or relocate there, to claim certain tax concessions. Budget 2025 extended these dates from March 2025 (and, for some, 2026) to <strong className="text-primary">31 March 2030</strong>. This covers the specified-fund exemption (formerly Section 10(4D)), the IFSC unit deduction (formerly Section 80LA) and tax-neutral relocation of offshore funds. The date applies to the fund or unit starting operations, not to when you invest. Sources: <a href="https://www.business-standard.com/amp/budget/news/budget-2025-fm-sitharaman-doles-out-gifts-to-boost-activity-at-ifsc-125020101599_1.html" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Business Standard, 1 February 2025</a>; <a href="https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/02/financial-services-pov-union-budget-2025-26.pdf" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">KPMG Budget 2025 note</a>.</p>
         <h3 className="font-heading font-semibold text-lg text-primary">Is GIFT City a tax haven?</h3>
         <p>No. GIFT IFSC is part of India, with an Indian regulator, Indian tax law and India's tax treaties. It offers targeted incentives to attract financial business, but investors are still taxed under India's rules and those of the country where they live.</p>
       </section>

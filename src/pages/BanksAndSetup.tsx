@@ -27,6 +27,8 @@ const BanksAndSetup = () => (
     description="Banks in GIFT City, opening a foreign currency account, and how companies set up in GIFT IFSC: IFSCA licence, SEZ vs DTA, fintech and leasing."
     crumb="Banks and Business Setup in GIFT City"
     datePublished="2026-10-09"
+    dateModified="2026-12-04"
+    reviewed="Last reviewed 4 December 2026"
     faqs={faqs}
     sources={["ifsca", "ifscaDirectory", "giftCity"]}
   >
@@ -69,7 +71,7 @@ const BanksAndSetup = () => (
 
     <h3 className={h3}>Tax and incentives for IFSC units</h3>
     <p className={p}>
-      IFSC units can claim a 100% income tax deduction for any 10 consecutive years out of 15, pay a reduced MAT of 9% where MAT applies, and benefit from GST and stamp duty relief. Details are in <Link to="/taxation" className={a}>Regulation and Taxation</Link>. Costs such as office rent vary; get current quotes from GIFT City developers and service providers.
+      IFSC units can claim a 100% income tax deduction on eligible business income for any 20 consecutive years out of 25 (from tax year 2026-27, under section 147 of the Income-tax Act, 2025), pay a reduced MAT of 9% where MAT applies, and benefit from GST and stamp duty relief. Details are in <Link to="/taxation" className={a}>Regulation and Taxation</Link>. Costs such as office rent vary; get current quotes from GIFT City developers and service providers.
     </p>
   </GuidePage>
 );
