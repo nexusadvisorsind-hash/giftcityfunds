@@ -9,6 +9,7 @@ import { AuthorByline } from "@/components/AuthorByline";
 const PAGE_FAQS: PageFaq[] = [
   { q: "What is the full form of GIFT IFSC?", a: "GIFT IFSC stands for Gujarat International Finance Tec-City International Financial Services Centre. It is the part of GIFT City in Gandhinagar notified as India's first IFSC, regulated by IFSCA." },
   { q: "What is the full form of GIFT City?", a: "GIFT City stands for Gujarat International Finance Tec-City. Part of it is notified as GIFT IFSC, India's International Financial Services Centre." },
+  { q: "GIFT City kya hai?", a: "GIFT City (Gujarat International Finance Tec-City) Gandhinagar, Gujarat mein ek financial district hai. Iska ek hissa GIFT IFSC hai, Bharat ka International Financial Services Centre, jise IFSCA regulate karta hai. Yahan ke funds aam taur par US Dollar mein hote hain." },
   { q: "Where is GIFT City in Gandhinagar?", a: "GIFT City is in Gandhinagar district, Gujarat, between Ahmedabad and Gandhinagar on the Sabarmati river. You do not need to visit it to invest; onboarding with fund houses is usually done remotely." },
 ];
 
