@@ -18,15 +18,17 @@ const WhatIsIfsca = () => (
   <GuidePage
     path="/what-is-ifsca"
     headline="What Is IFSCA? GIFT City's Unified Financial Regulator"
-    seoTitle="What Is IFSCA? The GIFT City Regulator Explained (2026)"
-    description="What is IFSCA? GIFT City's single regulator: when it was set up, the RBI, SEBI, IRDAI and PFRDA powers it took over, and how to check a fund manager."
+    seoTitle="What Is IFSCA? Full Form, Meaning & Role in GIFT City"
+    description="IFSCA full form and meaning: GIFT City's single regulator, set up in 2020, the RBI, SEBI, IRDAI and PFRDA powers it took over, and how to check a fund manager."
     crumb="What Is IFSCA"
     datePublished="2026-10-08"
+    dateModified="2026-12-04"
+    reviewed="Last reviewed 4 December 2026"
     faqs={faqs}
     sources={["ifsca", "ifscaDirectory", "giftCity"]}
   >
     <p className={p}>
-      <strong className="text-primary">The short answer.</strong> IFSCA, the International Financial Services Centres Authority, is the one regulator for banking, capital markets, insurance, pensions and funds inside India's International Financial Services Centre at GIFT City. Before IFSCA, four regulators shared that job. If you invest in a GIFT City fund, IFSCA is the regulator of the fund and its manager.
+      <strong className="text-primary">The short answer.</strong> IFSCA stands for the <strong className="text-primary">International Financial Services Centres Authority</strong>. It is the single regulator for banking, capital markets, insurance, pensions and funds inside India's International Financial Services Centre at GIFT City, set up on 27 April 2020 under the IFSCA Act, 2019 (source: <a href="https://ifsca.gov.in/" target="_blank" rel="noopener noreferrer" className={a}>ifsca.gov.in</a>). If you invest in a GIFT City fund, IFSCA regulates the fund and its manager.
     </p>
 
     <h2 className={h2}>Four regulators became one</h2>

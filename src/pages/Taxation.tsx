@@ -6,13 +6,13 @@ import { PageFaqs, type PageFaq } from "@/components/PageFaqs";
 const PAGE_FAQS: PageFaq[] = [
   { q: "What is the GIFT City 10-year tax holiday?", a: "IFSC units can claim a 100% deduction of their business income for any 10 consecutive years out of 15 under Section 80LA. It benefits businesses and funds set up in GIFT IFSC, not individual investors directly." },
   { q: "What is the corporate tax rate in GIFT City?", a: "IFSC units pay normal Indian corporate tax on income not covered by the tax holiday, with Minimum Alternate Tax at a reduced 9% where MAT applies. Units that opt for the new tax regime do not pay MAT." },
-  { q: "Is there an income tax exemption in GIFT City?", a: "There are targeted exemptions: the 10-year holiday for IFSC units, Section 10(4D) for specified funds, and capital gains exemptions for non-residents on specified securities traded on IFSC exchanges. India's tax treaties (DTAA) also apply." },
+  { q: "Is there an income tax exemption in GIFT City?", a: "There are targeted exemptions: a tax holiday for IFSC units, the specified-fund exemption (Schedule VI of the Income-tax Act, 2025, formerly Section 10(4D)), and capital gains exemptions for non-residents on specified securities traded on IFSC exchanges. India's tax treaties (DTAA) also apply." },
   { q: "What are the GST rules in GIFT City?", a: "GIFT IFSC sits in a Special Economic Zone. GST is not charged on specified services received in, within or from the IFSC, which keeps costs down for IFSC units." },
   { q: "What is GIFT City taxation for NRIs?", a: "NRIs are taxed in India only on income that India can tax, and many GIFT City products are designed so that non-residents bear little or no Indian tax. NRIs are also taxed in their country of residence; see the rules by country." },
-  { q: "What are the GIFT City tax benefits?", a: "GIFT IFSC offers tax concessions mainly at the level of the fund and IFSC units, such as Section 10(4D) for specified funds and deductions for IFSC units. Whether you pay less tax as an investor depends on the fund's structure and your residence." },
+  { q: "What are the GIFT City tax benefits?", a: "GIFT IFSC offers tax concessions mainly at the level of the fund and IFSC units, such as the specified-fund exemption (formerly Section 10(4D), now Schedule VI of the Income-tax Act, 2025) and deductions for IFSC units. Whether you pay less tax as an investor depends on the fund's structure and your residence." },
   { q: "What are the GIFT City tax benefits for NRIs?", a: "For NRIs, the main practical benefits are investing in US Dollars without LRS or TCS and the fund-level concessions above. NRIs are also taxed in their country of residence, so the overall outcome depends on that country's rules and the tax treaty." },
   { q: "How are GIFT City mutual funds taxed for resident Indians?", a: "Resident Indians are taxed on their worldwide income, so gains and income from GIFT City funds are taxable in India according to the fund's structure, and the holding must be shown in Schedule FA. A chartered accountant should confirm the treatment for a specific fund." },
-  { q: "What is Section 10(4D) for GIFT City funds?", a: "Section 10(4D) of the Income-tax Act, 1961 exempts certain income of specified funds located in an IFSC, subject to conditions. It applies to the fund, not automatically to every investor." },
+  { q: "What is Section 10(4D) for GIFT City funds?", a: "Section 10(4D) of the Income-tax Act, 1961 exempted certain income of specified funds located in an IFSC, subject to conditions. From 1 April 2026 the Income-tax Act, 2025 replaced the 1961 Act, and the same exemption now sits in Schedule VI of the new Act. It applies to the fund, not automatically to every investor." },
   { q: "Is there capital gains tax on GIFT City funds?", a: "Capital gains can arise at the fund level or for you, depending on the structure, and rates follow Indian law and the law where you live. Check the fund's tax note and take advice before investing." },
 ];
 
@@ -24,7 +24,7 @@ const articleSchema = {
   "author": { "@type": "Person", "name": "Anup Vatyani" },
   "publisher": { "@type": "Organization", "name": "GIFT City Funds" },
   "mainEntityOfPage": "https://giftcityfunds.in/taxation",
-  "dateModified": "2026-10-08",
+  "dateModified": "2026-12-04",
 };
 
 const rows = [
@@ -39,7 +39,7 @@ const Taxation = () => (
   <>
     <SEO
       title="GIFT City Fund Taxation & Regulatory Framework Explained"
-      description="How GIFT City funds are regulated by IFSCA, and how Indian tax rules — Section 10(4D), LRS and TCS — apply to investors."
+      description="How GIFT City funds are regulated by IFSCA, and how Indian tax rules (the specified-fund exemption, formerly Section 10(4D)), LRS and TCS apply to investors."
       canonical="https://giftcityfunds.in/taxation"
       schema={articleSchema}
       breadcrumbs={[
@@ -50,7 +50,11 @@ const Taxation = () => (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "Taxation", url: "/taxation" }]} />
       <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">Regulation and Taxation of GIFT City Funds</h1>
-      <p className="font-body text-sm text-foreground-muted mb-6">Last updated: October 2026</p>
+      <p className="font-body text-sm text-foreground-muted mb-6">Last updated: 4 December 2026</p>
+
+      <p className="font-body text-foreground-muted mb-8 leading-relaxed">
+        <strong className="text-primary">The short answer.</strong> How a GIFT City fund is taxed depends on two things: the fund's structure and where you live. The main concession sits at the level of the fund: certain income of specified IFSC funds is exempt, subject to conditions, under Schedule VI of the Income-tax Act, 2025 (Section 10(4D) of the 1961 Act until 31 March 2026). NRIs may also be taxed in their country of residence. Resident Indians investing under LRS pay 20% TCS above ₹10 lakh a year, claimed back in their tax return. Source: <a href="https://www.incometaxindia.gov.in/" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Income Tax Department</a>.
+      </p>
 
       <section className="mb-10 space-y-4 font-body text-foreground-muted">
         <p><strong className="text-primary">Regulatory framework.</strong> GIFT City funds sit under the IFSCA (International Financial Services Centres Authority), India's unified regulator for the IFSC. Fund Management Entities (FMEs) must be registered with IFSCA to operate, and different fund categories (Retail, Category I/II/III AIF, etc.) carry different regulatory conditions around investor eligibility, disclosure and structure.</p>
@@ -64,7 +68,7 @@ const Taxation = () => (
             <tbody>{rows.map(([a, b]) => <tr key={a}><td className="p-3 border border-border">{a}</td><td className="p-3 border border-border">{b}</td></tr>)}</tbody>
           </table>
         </div>
-        <p className="italic text-xs text-foreground-muted mt-3">*Rates reference Section 10(4D) of the Income-tax Act, 1961 for specified funds meeting prescribed conditions, and are subject to change. Confirm current rates with your tax advisor.</p>
+        <p className="italic text-xs text-foreground-muted mt-3">*Rates reference the specified-fund exemption in Schedule VI of the Income-tax Act, 2025 (Section 10(4D) of the 1961 Act until 31 March 2026) for specified funds meeting prescribed conditions, and are subject to change. Confirm current rates with your tax advisor.</p>
       </section>
 
       <section className="mb-10 font-body text-foreground-muted">
@@ -122,7 +126,7 @@ const Taxation = () => (
             <tbody>
               <tr><td className="border border-border px-3 py-2">10-year tax holiday (Section 80LA)</td><td className="border border-border px-3 py-2">100% deduction of business income for any 10 consecutive years out of 15</td></tr>
               <tr><td className="border border-border px-3 py-2">Corporate tax and MAT</td><td className="border border-border px-3 py-2">Minimum Alternate Tax at a reduced 9% where MAT applies; not applicable if the unit opts for the new tax regime</td></tr>
-              <tr><td className="border border-border px-3 py-2">Funds (Section 10(4D))</td><td className="border border-border px-3 py-2">Exemption for certain income of specified funds; start-of-operations date extended to 31 March 2030</td></tr>
+              <tr><td className="border border-border px-3 py-2">Funds (Schedule VI, formerly Section 10(4D))</td><td className="border border-border px-3 py-2">Exemption for certain income of specified funds; start-of-operations date extended to 31 March 2030</td></tr>
               <tr><td className="border border-border px-3 py-2">Relocated funds</td><td className="border border-border px-3 py-2">Moving an offshore fund's assets into GIFT IFSC is tax-neutral, subject to conditions</td></tr>
               <tr><td className="border border-border px-3 py-2">Non-residents on IFSC exchanges</td><td className="border border-border px-3 py-2">Capital gains on specified securities exempt; 10% withholding on dividends; 9% on interest from IFSC-listed bonds</td></tr>
               <tr><td className="border border-border px-3 py-2">GST</td><td className="border border-border px-3 py-2">No GST on services received in, within or from the IFSC in specified cases</td></tr>

@@ -4,7 +4,7 @@ import { BarChart } from "@/components/Diagrams";
 import TicketLadder from "@/components/TicketLadder";
 
 const faqs: Faq[] = [
-  { q: "What is the minimum investment in GIFT City?", a: "It depends on the product: retail schemes and feeder funds set their own minimum, often a few thousand US Dollars; PMS needs USD 75,000; restricted schemes (most AIFs) commonly USD 150,000; US stocks and ETFs through IFSC brokers can start very small." },
+  { q: "What is the minimum investment in GIFT City?", a: "It depends on the product: retail schemes and feeder funds set their own minimum, from USD 500 for some to USD 5,000 or more for others; PMS needs USD 75,000; restricted schemes (most AIFs) commonly USD 150,000; US stocks and ETFs through IFSC brokers can start very small." },
   { q: "Are GIFT City funds for retail investors?", a: "Some are. Retail schemes and feeder funds are open to individual investors, commonly from about USD 500. PMS (from USD 75,000) and AIFs (commonly USD 150,000 or more) are built for high-net-worth investors and institutions." },
   { q: "What is the minimum amount for NRIs to invest in GIFT City?", a: "The same product minimums apply to NRIs. NRIs face no LRS limit or TCS, because their money does not leave India." },
   { q: "Is there a maximum for resident Indians?", a: "Yes. Resident Indians can send up to USD 250,000 a financial year under LRS, across all purposes. TCS of 20% applies to investment remittances above ₹10 lakh a year and is credited back in the income tax return." },
@@ -18,11 +18,13 @@ const MinimumInvestment = () => (
     description="Every GIFT City minimum in one place: retail funds from USD 500, PMS USD 75,000, AIFs USD 150,000, deposits and US stocks, plus LRS and TCS limits."
     crumb="Minimum Investment and Limits"
     datePublished="2026-10-09"
+    dateModified="2026-12-04"
+    reviewed="Last reviewed 4 December 2026"
     faqs={faqs}
     sources={["ifsca", "rbiLrs", "incomeTax"]}
   >
     <p className={p}>
-      <strong className="text-primary">The short answer.</strong> GIFT City has no single minimum. Retail funds can start at a few thousand US Dollars, PMS at <strong className="text-primary">USD 75,000</strong> and most AIFs at <strong className="text-primary">USD 150,000</strong>. Resident Indians also work within the LRS limit of <strong className="text-primary">USD 250,000 a year</strong>, with TCS above ₹10 lakh.
+      <strong className="text-primary">The short answer.</strong> GIFT City has no single minimum. Some retail funds start at <strong className="text-primary">USD 500</strong> (for example the <Link to="/parag-parikh-gift-city-fund" className={a}>Parag Parikh S&amp;P 500 and Nasdaq 100 funds</Link> since 25 August 2026) and others at USD 5,000 or more. PMS starts at <strong className="text-primary">USD 75,000</strong> and most AIFs at <strong className="text-primary">USD 150,000</strong>. Resident Indians also work within the LRS limit of <strong className="text-primary">USD 250,000 a year</strong>, with TCS above ₹10 lakh.
     </p>
 
     <h2 className={h2}>Retail tier vs high-ticket tier</h2>

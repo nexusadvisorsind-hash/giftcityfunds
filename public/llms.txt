@@ -4,10 +4,12 @@
 
 ## Guides
 
+- [GIFT City Funds: home](https://giftcityfunds.in/): What GIFT City funds are, the four fund types, who can invest, tax in one line, and an A–Z list of 50 funds from 26 fund houses.
+- [Insights](https://giftcityfunds.in/insights): Longer explainers for NRIs and resident Indians.
 - [What Is GIFT City & IFSC?](https://giftcityfunds.in/what-is-gift-city): India's international financial services centre and its regulator, IFSCA.
 - [GIFT City Fund Categories](https://giftcityfunds.in/funds-explained): Mutual Fund FoFs, AIFs, PMS and feeder funds compared.
 - [Who GIFT City Funds Are For](https://giftcityfunds.in/who-its-for): Fit for NRIs, OCIs and resident Indians.
-- [Regulation and Taxation](https://giftcityfunds.in/taxation): IFSCA oversight, Section 10(4D), LRS and TCS.
+- [Regulation and Taxation](https://giftcityfunds.in/taxation): IFSCA oversight, the specified-fund exemption (Schedule VI of the Income-tax Act, 2025, formerly Section 10(4D)), LRS and TCS.
 - [How to Invest in GIFT City Funds](https://giftcityfunds.in/how-to-invest): Step-by-step for NRIs and residents: structures, LRS vs direct USD, KYC document checklist, remittance, allotment, redemption.
 - [GIFT City Funds vs Regular Mutual Funds](https://giftcityfunds.in/gift-city-funds-vs-mutual-funds): Regulator, currency, minimums, eligibility and tax compared.
 - [Risks of GIFT City Funds](https://giftcityfunds.in/gift-city-funds-risks): Market, currency, liquidity, tax and regulatory risks.
@@ -116,6 +118,11 @@
 
 - [About Anup Vatyani](https://giftcityfunds.in/about): Contributor background and registration (MFD ARN 106715).
 - [Contact](https://giftcityfunds.in/contact): Contact form and details.
+
+## Full text
+
+- [All pages as plain text](https://giftcityfunds.in/llms-full.txt): The full text of every page in one file.
+- Every page also has a Markdown copy: add .md to its address, for example https://giftcityfunds.in/what-is-ifsca.md (the home page is https://giftcityfunds.in/index.md).
 
 ## Optional
 

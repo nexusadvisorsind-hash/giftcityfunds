@@ -6,7 +6,7 @@ const SOURCES = {
   ifscaDirectory: { label: "IFSCA Directory of regulated entities", url: "https://ifsca.gov.in/DirectoryList", note: "Check that a Fund Management Entity is registered." },
   giftCity: { label: "GIFT City — official website", url: "https://www.giftgujarat.in/", note: "Gujarat International Finance Tec-City." },
   rbiLrs: { label: "RBI — FAQs on the Liberalised Remittance Scheme", url: "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=115", note: "The annual limit and permitted purposes for resident Indians." },
-  incomeTax: { label: "Income Tax Department, Government of India", url: "https://www.incometaxindia.gov.in/", note: "The Income-tax Act, including Section 10(4D), and TCS rules." },
+  incomeTax: { label: "Income Tax Department, Government of India", url: "https://www.incometaxindia.gov.in/", note: "The Income-tax Act, 2025 (including Schedule VI, formerly Section 10(4D)) and TCS rules." },
   irs8621: { label: "IRS — About Form 8621 (PFIC reporting)", url: "https://www.irs.gov/forms-pubs/about-form-8621", note: "US reporting for shareholders of passive foreign investment companies." },
   sebi: { label: "SEBI — Securities and Exchange Board of India", url: "https://www.sebi.gov.in/", note: "The regulator for domestic Indian mutual funds." },
   hmrcOffshore: { label: "HMRC — HS265 Offshore funds", url: "https://www.gov.uk/government/publications/offshore-funds-self-assessment-helpsheet-hs265/hs265-offshore-funds", note: "How UK residents are taxed on reporting and non-reporting offshore funds." },

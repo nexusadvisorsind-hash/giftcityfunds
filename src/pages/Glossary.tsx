@@ -32,7 +32,7 @@ const TERMS: Term[] = [
   { term: "Restricted scheme", def: "A GIFT City scheme open only to accredited or high-ticket investors, commonly with a USD 150,000 minimum." },
   { term: "Retail scheme", def: "A GIFT City scheme open to the general public, with minimums set by the scheme. Run only by a Registered FME (Retail)." },
   { term: "Schedule FA", def: "The part of the Indian income tax return where residents report foreign assets, including GIFT City and overseas holdings." },
-  { term: "Section 10(4D)", def: "The Income-tax Act provision giving tax concessions to specified funds in an IFSC on certain income.", link: { to: "/taxation", label: "Taxation" } },
+  { term: "Section 10(4D)", def: "The Income-tax Act, 1961 provision giving tax concessions to specified funds in an IFSC on certain income. From 1 April 2026 it is Schedule VI of the Income-tax Act, 2025.", link: { to: "/taxation", label: "Taxation" } },
   { term: "TCS (Tax Collected at Source)", def: "Tax your bank collects on LRS remittances above the yearly threshold: 20% above ₹10 lakh for investment. It is credited back against your income tax.", link: { to: "/insights/lrs-tcs-gift-city#calculator", label: "TCS calculator" } },
   { term: "TRC (Tax Residency Certificate)", def: "A certificate from your country's tax authority confirming where you are tax resident, needed to claim treaty benefits." },
 ];
@@ -45,6 +45,7 @@ const Glossary = () => (
     description="Plain-English definitions of GIFT City terms: IFSC, IFSCA, FME, LRS, TCS, PFIC, inbound and outbound funds, retail and restricted schemes."
     crumb="GIFT City Glossary"
     datePublished="2026-10-08"
+    dateModified="2026-12-04"
     sources={["ifsca", "rbiLrs", "incomeTax"]}
     extraSchema={[
       {
