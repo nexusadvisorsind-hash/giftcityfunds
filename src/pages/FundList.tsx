@@ -64,7 +64,7 @@ const FundList = () => {
       ]}
     >
       <p className={p}>
-        <strong className="text-primary">The short answer.</strong> We list {FUND_COUNT} GIFT City funds from {HOUSE_COUNT} fund houses and managers that have made them public. Some invest in India for NRIs and foreign investors (<em>inbound</em>); others invest abroad for resident Indians under LRS (<em>outbound</em>). Retail funds start from USD 500 to USD 10,000; AIFs usually need USD 150,000. Below is every fund we could confirm, with its minimum, who can invest and a source.
+        <strong className="text-primary">The short answer.</strong> We list {FUND_COUNT} GIFT City funds from {HOUSE_COUNT} fund houses and managers that have made them public. Some invest in India for NRIs and foreign investors (<em>inbound</em>); others invest abroad for resident Indians under LRS (<em>outbound</em>). Retail funds start from USD 500 to USD 10,000; AIFs usually need USD 150,000. Below is every fund we could confirm, with its minimum, who can invest and a source. If you're new to the topic, read our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link> first.
       </p>
 
       <h2 className={h2}>GIFT City mutual funds and AMC list</h2>

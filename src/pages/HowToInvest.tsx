@@ -67,6 +67,9 @@ const HowToInvest = () => (
     <p className={p}>
       <strong className="text-primary">The short answer.</strong> Choose the fund structure, confirm how your money will travel (LRS for resident Indians, direct foreign currency for NRIs), complete KYC with the fund house, then remit US Dollars to the scheme and receive units. The whole process usually takes one to three weeks.
     </p>
+    <p className={p}>
+      New to the topic? Start with our plain-English overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link>: what they are, the four types, who can invest and how tax works.
+    </p>
 
     <FlowSteps
       caption="The five steps. Step 4 is where most mistakes are avoided."

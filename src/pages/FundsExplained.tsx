@@ -50,7 +50,7 @@ const FundsExplained = () => (
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "Funds Explained", url: "/funds-explained" }]} />
       <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-6">Types of GIFT City Funds: How They Are Structured</h1>
       <p className="font-body text-lg text-foreground-muted mb-8">
-        Not all GIFT City funds work the same way. Before comparing anything, it helps to understand the four broad structures you'll come across — and the two directions money can flow between India and the rest of the world.
+        Not all GIFT City funds work the same way. Before comparing anything, it helps to understand the four broad structures you'll come across — and the two directions money can flow between India and the rest of the world. For the bigger picture first, see our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link>.
       </p>
 
       <h2 className="font-heading font-semibold text-2xl text-primary mb-4">The four structures, compared</h2>

@@ -50,6 +50,8 @@ const WhatIsGiftCity = () => (
         </div>
         <p><strong className="text-primary">The short version.</strong> GIFT City — Gujarat International Finance Tec-City — is a purpose-built financial district in Gandhinagar, Gujarat. Within it sits India's International Financial Services Centre (IFSC): a separately regulated zone where financial institutions can transact in foreign currency, under rules distinct from the rest of India's domestic financial system. It's the reason a "GIFT City fund" behaves differently from a regular Indian mutual fund from the moment you invest.</p>
 
+        <p>Looking for the funds themselves? Our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link> covers the four types, who can invest, minimums and tax, with a list of every fund.</p>
+
         <p><strong className="text-primary">Why a separate zone exists.</strong> Most Indian financial products operate in rupees, under SEBI, RBI and other domestic regulators built for a rupee-denominated system. The IFSC exists so India could host US-Dollar-denominated financial activity — banking, fund management, insurance, capital markets — on Indian soil, under a single regulator designed specifically for that purpose: the IFSCA.</p>
 
         <p><strong className="text-primary">Who regulates it: the IFSCA.</strong> The International Financial Services Centres Authority (IFSCA) is the unified regulator for all financial services within GIFT City's IFSC — replacing the need to deal separately with SEBI, RBI, IRDAI and PFRDA for IFSC-based activity. For fund investors specifically, IFSCA is the body that licenses and oversees the Fund Management Entities (FMEs) that actually run GIFT City funds.</p>
