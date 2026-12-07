@@ -73,7 +73,7 @@ const organizationSchema = {
     "areaServed": ["IN", "AE", "SA", "QA", "KW", "BH", "OM", "GB", "US", "CA", "SG", "AU"],
     "availableLanguage": ["English"]
   }],
-  "sameAs": ["https://www.linkedin.com/in/anup-vatyani-081b4142"]
+  "sameAs": ["https://www.instagram.com/giftcityfunds/", "https://www.linkedin.com/in/anup-vatyani-081b4142"]
 };
 
 const websiteSchema = {

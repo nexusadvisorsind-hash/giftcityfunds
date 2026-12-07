@@ -32,7 +32,9 @@ function routesFromSitemap(): string[] {
   const paths = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)]
     .map((m) => m[1])
     .filter((loc) => loc.startsWith(BASE))
-    .map((loc) => loc.slice(BASE.length).replace(/\/+$/, "") || "/");
+    .map((loc) => loc.slice(BASE.length).replace(/\/+$/, "") || "/")
+    // Skip data files listed in the sitemap (e.g. /gift-city-funds.csv): they are not pages.
+    .filter((p) => !/\.[a-z0-9]+$/i.test(p));
   return [...new Set(paths)];
 }
 
