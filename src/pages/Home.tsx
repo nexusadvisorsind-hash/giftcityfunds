@@ -31,12 +31,12 @@ const Home = () => {
     "name": "GIFT City Funds",
     "url": "https://giftcityfunds.in/",
     "description": "Educational guide to GIFT City IFSC mutual funds, AIFs and PMS structures by Anup Vatyani (AMFI ARN 106715).",
-    "dateModified": "2026-12-01",
+    "dateModified": "2026-12-08",
     "inLanguage": "en-IN",
     "author": { "@type": "Person", "@id": "https://giftcityfunds.in/about#anup-vatyani", "name": "Anup Vatyani", "url": "https://giftcityfunds.in/about", "jobTitle": "AMFI-registered Mutual Fund Distributor (ARN 106715)" },
     "areaServed": { "@type": "Country", "name": "India" },
     "about": { "@type": "Thing", "name": "GIFT City funds" },
-    "isPartOf": { "@type": "WebSite", "name": "GIFT City Funds", "url": "https://giftcityfunds.in/" },
+    "isPartOf": { "@id": "https://giftcityfunds.in/#website" },
     "mainEntity": {
       "@type": "ItemList",
       "name": "GIFT City funds",
@@ -54,8 +54,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title={`GIFT City Funds: ${FUND_COUNT} Funds, Types, Tax & How to Invest`}
-        description={`GIFT City funds in one place: ${FUND_COUNT} funds from ${HOUSE_COUNT} fund houses with minimums and who can invest, plus types, tax and how to invest.`}
+        title={`GIFT City Funds | ${FUND_COUNT} IFSC Mutual Funds & AIFs, Tax & How to Invest`}
+        description={`GIFT City Funds (giftcityfunds.in): ${FUND_COUNT} IFSC mutual funds, feeder funds and AIFs from ${HOUSE_COUNT} fund houses, with minimums, tax and how to invest.`}
         canonical="https://giftcityfunds.in/"
         schema={financialServiceSchema}
         breadcrumbs={[{ name: "GIFT City Funds", url: "https://giftcityfunds.in/" }]}
