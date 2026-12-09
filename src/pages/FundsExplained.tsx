@@ -53,6 +53,21 @@ const FundsExplained = () => (
         Not all GIFT City funds work the same way. Before comparing anything, it helps to understand the four broad structures you'll come across — and the two directions money can flow between India and the rest of the world. For the bigger picture first, see our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link>.
       </p>
 
+      <h2 className="font-heading font-semibold text-2xl text-primary mb-4">What are GIFT City funds?</h2>
+      <p className="font-body text-foreground-muted leading-relaxed mb-4">
+        <strong className="text-primary">GIFT City funds</strong> are investment funds set up in GIFT IFSC, Gandhinagar, India's International Financial Services Centre. They are regulated by IFSCA, not SEBI, usually invest and pay out in US dollars, and come in four structures: retail schemes (many are feeder funds), restricted schemes such as AIFs, venture capital schemes and portfolio management services.
+      </p>
+      <div tabIndex={0} role="region" aria-label="Table, scroll sideways to see more" className="overflow-x-auto mb-10">
+        <table className="w-full border-collapse text-sm"><caption className="sr-only">GIFT City funds in four facts</caption>
+          <tbody>
+            <tr><th scope="row" className="text-left font-heading font-semibold text-primary bg-surface border border-border px-3 py-2 w-1/3">Regulator</th><td className="border border-border px-3 py-2 text-foreground-muted">IFSCA (International Financial Services Centres Authority), not SEBI</td></tr>
+            <tr><th scope="row" className="text-left font-heading font-semibold text-primary bg-surface border border-border px-3 py-2">Currency</th><td className="border border-border px-3 py-2 text-foreground-muted">Usually US dollars</td></tr>
+            <tr><th scope="row" className="text-left font-heading font-semibold text-primary bg-surface border border-border px-3 py-2">Who can invest</th><td className="border border-border px-3 py-2 text-foreground-muted">NRIs, OCIs and foreign investors; resident Indians under LRS where the scheme allows</td></tr>
+            <tr><th scope="row" className="text-left font-heading font-semibold text-primary bg-surface border border-border px-3 py-2">Typical minimum</th><td className="border border-border px-3 py-2 text-foreground-muted">Retail schemes from USD 500 to USD 10,000; AIFs usually USD 150,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+
       <h2 className="font-heading font-semibold text-2xl text-primary mb-4">The four structures, compared</h2>
       <div tabIndex={0} role="region" aria-label="Table, scroll sideways to see more" className="overflow-x-auto mb-4">
         <table className="w-full border-collapse text-sm"><caption className="sr-only">The four structures, compared</caption>

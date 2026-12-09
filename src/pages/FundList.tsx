@@ -30,12 +30,12 @@ const FundList = () => {
   return (
     <GuidePage
       path="/gift-city-fund-list"
-      headline="GIFT City Fund List 2026: AMCs and Fund Houses, Inbound and Outbound"
+      headline="GIFT City Mutual Funds List 2026: All Funds, AMCs and Fund Houses"
       seoTitle={`GIFT City Mutual Funds List 2026: ${FUND_COUNT} Funds from ${HOUSE_COUNT} AMCs`}
       description={`GIFT City mutual funds list: ${FUND_COUNT} funds from ${HOUSE_COUNT} fund houses, including PPFAS, HDFC, DSP and Tata, with minimums, who can invest and a source for each.`}
       crumb="GIFT City Fund List"
       datePublished="2026-10-08"
-      dateModified="2026-11-26"
+      dateModified="2026-12-09"
       reviewed={`Last checked ${LAST_CHECKED}`}
       faqs={faqs}
       sources={["ifscaDirectory", "ifsca", "amfi"]}
@@ -64,7 +64,7 @@ const FundList = () => {
       ]}
     >
       <p className={p}>
-        <strong className="text-primary">The short answer.</strong> We list {FUND_COUNT} GIFT City funds from {HOUSE_COUNT} fund houses and managers that have made them public. Some invest in India for NRIs and foreign investors (<em>inbound</em>); others invest abroad for resident Indians under LRS (<em>outbound</em>). Retail funds start from USD 500 to USD 10,000; AIFs usually need USD 150,000. Below is every fund we could confirm, with its minimum, who can invest and a source. If you're new to the topic, read our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link> first.
+        <strong className="text-primary">The short answer.</strong> We list {FUND_COUNT} GIFT City funds (IFSC mutual funds, feeder funds and AIFs) from {HOUSE_COUNT} fund houses and managers that have made them public. Some invest in India for NRIs and foreign investors (<em>inbound</em>); others invest abroad for resident Indians under LRS (<em>outbound</em>). Retail funds start from USD 500 to USD 10,000; AIFs usually need USD 150,000. Below is every fund we could confirm, with its minimum, who can invest and a source. If you're new to the topic, read our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link> first.
       </p>
 
       <h2 className={h2}>GIFT City mutual funds and AMC list</h2>

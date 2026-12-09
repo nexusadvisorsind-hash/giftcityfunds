@@ -80,7 +80,7 @@ const GiftCityMarkets = () => (
       <li>Fund the account in US Dollars: NRIs from abroad, residents under LRS for permitted products.</li>
     </ul>
     <p className={p + " mt-4"}>
-      If you want market exposure without trading, compare <Link to="/gift-city-fund-list" className={a}>GIFT City funds</Link> and <Link to="/gift-city-us-stocks-etfs" className={a}>ETFs and US stocks through GIFT City</Link>.
+      If you want market exposure without trading, compare <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds</Link> and <Link to="/gift-city-us-stocks-etfs" className={a}>ETFs and US stocks through GIFT City</Link>.
     </p>
   </GuidePage>
 );

@@ -14,6 +14,7 @@ interface Props {
   intro: ReactNode;
   entity?: [string, ReactNode][];
   faqs: Faq[];
+  extra?: ReactNode; // optional house-specific sections shown after the fund cards
 }
 
 // One fund house's GIFT City funds, drawn from src/data/funds.ts so it always
@@ -79,9 +80,11 @@ export const FundHousePage = (c: Props) => {
         Facts as published by the fund house or reported, checked {FUNDS_LAST_CHECKED}. Not a recommendation; no returns are shown. Read the offer document before investing. As a Mutual Fund Distributor, Anup Vatyani may be empanelled with this fund house.
       </p>
 
+      {c.extra}
+
       <h2 className={h2}>Compare with other fund houses</h2>
       <p className={p}>
-        See all funds on the <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>, put funds side by side with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, or check <Link to="/gift-city-route-checker" className={a}>which route applies to you</Link>.
+        See all funds on the <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link>, put funds side by side with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, or check <Link to="/gift-city-route-checker" className={a}>which route applies to you</Link>.
       </p>
     </GuidePage>
   );

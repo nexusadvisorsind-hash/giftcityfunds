@@ -150,7 +150,7 @@ const GiftCityNumbers = () => (
 
     <h2 className={h2}>On this site</h2>
     <p className={p}>
-      Our <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link> covers {FUND_COUNT} funds from {HOUSE_COUNT} fund houses that have made them public (checked {FUNDS_LAST_CHECKED}). For the latest developments, see <Link to="/gift-city-news" className={a}>GIFT City news</Link>.
+      Our <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link> covers {FUND_COUNT} funds from {HOUSE_COUNT} fund houses that have made them public (checked {FUNDS_LAST_CHECKED}). For the latest developments, see <Link to="/gift-city-news" className={a}>GIFT City news</Link>.
     </p>
   </GuidePage>
 );

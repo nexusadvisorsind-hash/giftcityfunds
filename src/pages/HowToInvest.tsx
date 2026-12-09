@@ -45,12 +45,12 @@ const faqs: Faq[] = [
 const HowToInvest = () => (
   <GuidePage
     path="/how-to-invest"
-    headline="How to Invest in GIFT City Funds: Step-by-Step Guide for NRIs and Residents"
-    seoTitle="How to Invest in GIFT City Funds (2026): Step-by-Step Process"
-    description="How to invest in GIFT City funds, step by step: choosing a structure, LRS vs direct USD, KYC documents, remittance, allotment and redemption, with a checklist."
+    headline="GIFT City Investment: How to Invest in GIFT City Funds, Step by Step"
+    seoTitle="GIFT City Investment: How to Invest in GIFT City Funds (2026)"
+    description="GIFT City investment explained: the options (funds, AIFs, PMS, USD deposits, ETFs, bonds) and how to invest in GIFT City funds step by step, for NRIs and residents."
     crumb="How to Invest"
     datePublished="2026-07-23"
-    dateModified="2026-11-28"
+    dateModified="2026-12-09"
     faqs={faqs}
     sources={["ifscaDirectory", "rbiLrs", "incomeTax", "irs8621"]}
     extraSchema={[
@@ -69,6 +69,28 @@ const HowToInvest = () => (
     </p>
     <p className={p}>
       New to the topic? Start with our plain-English overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link>: what they are, the four types, who can invest and how tax works.
+    </p>
+
+    <h2 className={h2}>GIFT City investment options</h2>
+    <p className={p}>
+      &ldquo;GIFT City investment&rdquo; covers more than funds. These are the main options open to individuals, mostly in US dollars and all regulated by IFSCA:
+    </p>
+    <div tabIndex={0} role="region" aria-label="Table, scroll sideways to see more" className="overflow-x-auto mt-4">
+      <table className={table}>
+        <caption className="sr-only">GIFT City investment options for individuals</caption>
+        <thead><tr><th scope="col" className={th}>Option</th><th scope="col" className={th}>What it is</th><th scope="col" className={th}>Learn more</th></tr></thead>
+        <tbody>
+          <tr><td className={td}>Retail funds and feeder funds</td><td className={td}>Pooled funds, many from USD 500 to USD 10,000</td><td className={td}><Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link></td></tr>
+          <tr><td className={td}>AIFs</td><td className={td}>Restricted schemes, usually from USD 150,000</td><td className={td}><Link to="/gift-city-aif" className={a}>GIFT City AIF</Link></td></tr>
+          <tr><td className={td}>PMS</td><td className={td}>Portfolio management in your own name</td><td className={td}><Link to="/gift-city-pms" className={a}>GIFT City PMS</Link></td></tr>
+          <tr><td className={td}>USD fixed deposits and accounts</td><td className={td}>Deposits with IFSC banking units of Indian and foreign banks</td><td className={td}><Link to="/insights/how-to-open-gift-city-bank-account" className={a}>GIFT City bank account</Link></td></tr>
+          <tr><td className={td}>US stocks and ETFs</td><td className={td}>Through IFSC brokers and exchanges</td><td className={td}><Link to="/gift-city-us-stocks-etfs" className={a}>US stocks and ETFs</Link></td></tr>
+          <tr><td className={td}>Bonds</td><td className={td}>Dollar bonds listed on the IFSC exchanges</td><td className={td}><Link to="/gift-city-bonds" className={a}>GIFT City bonds</Link></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p className={p + " mt-4"}>
+      The rest of this guide covers the most common choice, investing in a GIFT City fund.
     </p>
 
     <FlowSteps
@@ -158,7 +180,7 @@ const HowToInvest = () => (
 
     <h3 className={h3}>Next</h3>
     <p className={p}>
-      Browse the <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>, read the <Link to="/gift-city-funds-risks" className={a}>risks</Link>, see <Link to="/who-its-for" className={a}>who can invest</Link>, or read the <Link to="/gift-city-funds-for-nri" className={a}>GIFT City investment guide for NRIs</Link>.
+      Browse the <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link>, read the <Link to="/gift-city-funds-risks" className={a}>risks</Link>, see <Link to="/who-its-for" className={a}>who can invest</Link>, or read the <Link to="/gift-city-funds-for-nri" className={a}>GIFT City investment guide for NRIs</Link>.
     </p>
   </GuidePage>
 );

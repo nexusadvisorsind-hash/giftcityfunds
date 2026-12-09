@@ -100,7 +100,7 @@ export const NriCountryPage = (c: CountryPageProps) => {
         </>
       )}
       <p className="font-body text-sm text-foreground-muted mt-3">
-        Full details, minimums and sources: <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>.
+        Full details, minimums and sources: <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link>.
       </p>
 
       <h2 className={h2}>{c.taxHeading ?? `How ${c.short} taxes GIFT City funds`}</h2>
