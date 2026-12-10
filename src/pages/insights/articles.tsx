@@ -27,10 +27,10 @@ export const articles: InsightArticle[] = [
     slug: "how-to-open-gift-city-bank-account",
     faqs: [{ q: "How long does it take to open a GIFT City bank account?", a: "Usually one to two weeks, and often less with video KYC or if you already bank with the same group." }, { q: "Can a resident Indian open a GIFT City account?", a: "Yes. Since RBI's circular of 10 July 2024, resident individuals can open a foreign currency account with an IFSC Banking Unit in GIFT City under LRS, for permitted financial products and services in IFSC and for transactions in other countries." }, { q: "Can resident Indians use a GIFT City account for other overseas payments?", a: "Yes. Since July 2024, a resident's foreign currency account in an IFSC can be used for any purpose permitted under LRS, within the USD 250,000 annual limit." }, { q: "Which banks offer GIFT City accounts for individuals?", a: "Banks with GIFT City units that publish products for individuals include ICICI Bank, Axis Bank, Federal Bank, IDFC FIRST Bank, HDFC Bank and IndusInd Bank; SBI said in September 2026 it was developing products for NRIs. Products, eligibility and minimums differ, so check each bank’s own GIFT City page." }, { q: "Can I open a GIFT City USD account?", a: "Yes. IFSC Banking Units in GIFT City offer US Dollar accounts and deposits to eligible NRIs, foreign citizens and, within LRS, resident Indians. Each bank sets its own minimum balance and documents." }, { q: "Do I need a demat account for GIFT City?", a: "Not for GIFT City funds. The fund allots units in your name and the fund house sends a confirmation and statement. To buy US stocks or ETFs through GIFT City, you open an account with an IFSC broker instead, such as the GIFT City arms of Groww or Zerodha." }],
     title: "How to Open a GIFT City Account: Bank Account with an IFSC Banking Unit",
-    seoTitle: "How to Open a GIFT City Bank Account: NRIs and Residents",
-    description: "Who can open a GIFT City bank account with an IFSC Banking Unit, the documents needed, how to fund it, and what to compare between banks.",
+    seoTitle: "GIFT City Account: How to Open One (ICICI, HDFC, Axis, IndusInd)",
+    description: "How to open a GIFT City account with an IFSC Banking Unit: who can (NRIs and residents under LRS), documents, how to fund it, and which banks offer one.",
     datePublished: "2026-10-08",
-    dateModified: "2026-12-04",
+    dateModified: "2026-12-10",
     body: (
         <div className="font-body text-foreground-muted space-y-4 leading-relaxed">
           <p>

@@ -37,8 +37,8 @@ const rows = [
 const FundsExplained = () => (
   <>
     <SEO
-      title="GIFT City Fund Types: Retail, Restricted, AIF & PMS (2026)"
-      description="GIFT City fund types compared: retail schemes, restricted schemes (AIFs), venture capital schemes and PMS, with who can invest and minimum tickets."
+      title="What Are GIFT City Funds? Types: Retail, AIF, VC & PMS (2026)"
+      description="What GIFT City funds are, in one paragraph, and the four types compared: retail schemes, AIFs, venture capital schemes and PMS, with who can invest and minimums."
       canonical="https://giftcityfunds.in/funds-explained"
       schema={articleSchema}
       breadcrumbs={[

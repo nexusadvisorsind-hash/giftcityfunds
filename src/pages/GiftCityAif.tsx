@@ -15,8 +15,8 @@ const GiftCityAif = () => (
   <GuidePage
     path="/gift-city-aif"
     headline="GIFT City AIF: Alternative Investment Funds in GIFT IFSC Explained"
-    seoTitle="GIFT City AIF: USD 150,000 Minimum, Exemptions & Who Can Invest"
-    description="GIFT City AIF minimum investment: commonly USD 150,000, who is exempt, restricted vs venture capital schemes, and how they differ from SEBI AIFs."
+    seoTitle="GIFT City AIF Minimum Investment: USD 150,000 & Who Is Exempt"
+    description="GIFT City AIF minimum investment is commonly USD 150,000. See who is exempt, restricted vs venture capital schemes, and how GIFT City AIFs differ from SEBI AIFs."
     crumb="GIFT City AIF"
     datePublished="2026-10-09"
     faqs={faqs}

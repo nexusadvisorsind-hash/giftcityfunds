@@ -27,8 +27,8 @@ const articleSchema = {
 const WhatIsGiftCity = () => (
   <>
     <SEO
-      title="What Is GIFT City & GIFT IFSC? Full Form and Meaning"
-      description="GIFT IFSC full form, what GIFT City is, how India's first International Financial Services Centre works under IFSCA, and why it matters for investors."
+      title="GIFT City Full Form & Meaning: What Is GIFT IFSC? (2026)"
+      description="GIFT City full form: Gujarat International Finance Tec-City. What GIFT City and GIFT IFSC are, how IFSCA regulates them, and what that means for investors."
       canonical="https://giftcityfunds.in/what-is-gift-city"
       schema={articleSchema}
       breadcrumbs={[
@@ -38,12 +38,12 @@ const WhatIsGiftCity = () => (
     />
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "What is GIFT City", url: "/what-is-gift-city" }]} />
-      <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">What Is GIFT City and GIFT IFSC?</h1>
+      <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">What Is GIFT City? Full Form, Meaning and GIFT IFSC</h1>
       <AuthorByline dateText="Last reviewed 4 December 2026" />
 
       <div className="prose max-w-none font-body text-foreground-muted space-y-6">
         <div className="rounded-xl border border-border bg-surface p-5 not-prose">
-          <h2 className="font-heading font-semibold text-xl text-primary mb-2">GIFT IFSC full form</h2>
+          <h2 className="font-heading font-semibold text-xl text-primary mb-2">GIFT City full form and GIFT IFSC full form</h2>
           <p className="font-body text-foreground-muted leading-relaxed">
             <strong className="text-primary">GIFT</strong> stands for <strong className="text-primary">Gujarat International Finance Tec-City</strong>, and <strong className="text-primary">IFSC</strong> for <strong className="text-primary">International Financial Services Centre</strong>. GIFT IFSC is the part of GIFT City in Gandhinagar, Gujarat, notified as India's first IFSC and regulated by the IFSCA.
           </p>

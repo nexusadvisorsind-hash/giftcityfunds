@@ -7,10 +7,10 @@
 - [GIFT City Funds: home](https://giftcityfunds.in/): What GIFT City funds are, the four fund types, who can invest, tax in one line, and an A–Z list of 50 funds from 26 fund houses.
 - [Insights](https://giftcityfunds.in/insights): Longer explainers for NRIs and resident Indians.
 - [What Is GIFT City & IFSC?](https://giftcityfunds.in/what-is-gift-city): India's international financial services centre and its regulator, IFSCA.
-- [GIFT City Fund Categories](https://giftcityfunds.in/funds-explained): Mutual Fund FoFs, AIFs, PMS and feeder funds compared.
+- [What Are GIFT City Funds?](https://giftcityfunds.in/funds-explained): One-paragraph definition (IFSCA-regulated funds in GIFT IFSC, usually in US dollars), a four-fact table, and the four structures compared: retail schemes, AIFs, venture capital schemes and PMS.
 - [Who GIFT City Funds Are For](https://giftcityfunds.in/who-its-for): Fit for NRIs, OCIs and resident Indians.
 - [Regulation and Taxation](https://giftcityfunds.in/taxation): IFSCA oversight, the specified-fund exemption (Schedule VI of the Income-tax Act, 2025, formerly Section 10(4D)), LRS and TCS.
-- [How to Invest in GIFT City Funds](https://giftcityfunds.in/how-to-invest): Step-by-step for NRIs and residents: structures, LRS vs direct USD, KYC document checklist, remittance, allotment, redemption.
+- [GIFT City Investment: How to Invest in GIFT City Funds](https://giftcityfunds.in/how-to-invest): The GIFT City investment options (funds, AIFs, PMS, USD deposits, ETFs, bonds), then step-by-step for NRIs and residents: structures, LRS vs direct USD, KYC document checklist, remittance, allotment, redemption.
 - [GIFT City Funds vs Regular Mutual Funds](https://giftcityfunds.in/gift-city-funds-vs-mutual-funds): Regulator, currency, minimums, eligibility and tax compared.
 - [Risks of GIFT City Funds](https://giftcityfunds.in/gift-city-funds-risks): Market, currency, liquidity, tax and regulatory risks.
 - [GIFT City Insurance for NRIs](https://giftcityfunds.in/gift-city-insurance): US Dollar life and term policies from IFSC insurance offices, IFSCA regulation, the Section 10(10D) change from 1 April 2025, and tax abroad.
@@ -23,7 +23,7 @@
 - [Zerodha, Groww and GIFT City](https://giftcityfunds.in/gift-city-funds-zerodha-groww): IFSCA approvals of June 2026 for Zerodha, Upstox, Groww and Angel One (US stocks and ETFs), and how GIFT City funds are bought instead.
 - [GIFT City News](https://giftcityfunds.in/gift-city-news): Dated, sourced GIFT City news for investors: new funds, IFSCA decisions, banking and market updates.
 - [FAQs](https://giftcityfunds.in/faqs): Short answers to common questions.
-- [GIFT City Fund List 2026](https://giftcityfunds.in/gift-city-fund-list): Every public GIFT City fund we could verify, from 26 fund houses (PPFAS, HDFC, DSP, JioBlackRock, Edelweiss, Tata and more): minimum, who can invest (residents or NRIs), inbound or outbound, with sources. Facts only, not ranked.
+- [GIFT City Mutual Funds List 2026](https://giftcityfunds.in/gift-city-fund-list): Every public GIFT City fund we could verify, from 26 fund houses (PPFAS, HDFC, DSP, JioBlackRock, Edelweiss, Tata and more): minimum, who can invest (residents or NRIs), inbound or outbound, with sources. Facts only, not ranked.
 - [GIFT City Outbound Funds](https://giftcityfunds.in/gift-city-outbound-funds): Every public GIFT City fund that invests outside India (mostly for resident Indians under LRS), with minimums and eligibility.
 - [GIFT City Inbound Funds](https://giftcityfunds.in/gift-city-inbound-funds): Every public GIFT City fund that invests in India in US Dollars, for NRIs and foreign investors.
 - [Aditya Birla Sun Life GIFT City Funds](https://giftcityfunds.in/aditya-birla-sun-life-gift-city-funds): ABSL Emerging Market Equity Fund and India Growth Fund, both from USD 500.
@@ -66,7 +66,7 @@
 - [Compare GIFT City Funds](https://giftcityfunds.in/gift-city-fund-compare): Up to four GIFT City funds side by side: minimum, direction, who can invest, excluded countries, source. Facts only.
 - [GIFT City in Numbers 2026](https://giftcityfunds.in/gift-city-in-numbers): IFSCA statistics with dates and sources: 235 fund managers, 401 schemes, USD 45.08 bn commitments, 16,150 investors (30 June 2026), retail investor growth.
 - [Dollar vs Rupee Calculator](https://giftcityfunds.in/usd-vs-inr-calculator): The currency effect on money held in US Dollars versus rupees, at a rate change the user chooses.
-- [Parag Parikh GIFT City Funds](https://giftcityfunds.in/parag-parikh-gift-city-fund): PPFAS IFSC S&P 500 and Nasdaq 100 FoFs (USD 500 minimum) and India Flexi Cap.
+- [PPFAS GIFT City Funds](https://giftcityfunds.in/parag-parikh-gift-city-fund): Parag Parikh IFSC S&P 500 and Nasdaq 100 FoFs for resident Indians (USD 500 minimum) and the India Flexi Cap fund for NRIs, OCIs and foreign investors (USD 10,000; NFO 6 to 27 Nov 2026, as reported), with how to invest.
 - [HDFC GIFT City Funds](https://giftcityfunds.in/hdfc-gift-city-funds): HDFC AMC International (IFSC) outbound funds for residents and India feeder funds for NRIs.
 - [DSP GIFT City Funds](https://giftcityfunds.in/dsp-gift-city-funds): DSP Global Equity Fund for residents under LRS and DSP's India funds.
 - [Tata GIFT City Fund](https://giftcityfunds.in/tata-gift-city-fund): Tata India Dynamic Equity Fund for NRIs and foreign investors from USD 500.

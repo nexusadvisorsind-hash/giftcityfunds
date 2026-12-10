@@ -14,7 +14,7 @@ const MinimumInvestment = () => (
   <GuidePage
     path="/gift-city-minimum-investment"
     headline="GIFT City Minimum Investment Amounts and Limits, in One Table"
-    seoTitle="GIFT City Minimum Investment Amount: Funds, AIF, PMS (2026)"
+    seoTitle="GIFT City Minimum Investment: From USD 500 (Funds, AIF, PMS 2026)"
     description="Every GIFT City minimum in one place: retail funds from USD 500, PMS USD 75,000, AIFs USD 150,000, deposits and US stocks, plus LRS and TCS limits."
     crumb="Minimum Investment and Limits"
     datePublished="2026-10-09"
