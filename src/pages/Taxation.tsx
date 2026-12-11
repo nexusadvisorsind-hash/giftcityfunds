@@ -26,7 +26,7 @@ const articleSchema = {
   "author": { "@type": "Person", "name": "Anup Vatyani", "url": "https://giftcityfunds.in/about" },
   "publisher": { "@type": "Organization", "name": "GIFT City Funds" },
   "mainEntityOfPage": "https://giftcityfunds.in/taxation",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-11",
 };
 
 const rows = [
@@ -40,8 +40,8 @@ const rows = [
 const Taxation = () => (
   <>
     <SEO
-      title="GIFT City Fund Taxation & Regulatory Framework Explained"
-      description="How GIFT City funds are regulated by IFSCA, and how Indian tax rules (the specified-fund exemption, formerly Section 10(4D)), LRS and TCS apply to investors."
+      title="GIFT City Funds Taxation 2026: Tax Rules, Sunset Clause & LRS"
+      description="How GIFT City funds are taxed: the specified-fund exemption (formerly Section 10(4D)), the GIFT City sunset clause to 31 March 2030, LRS, TCS and NRI tax."
       canonical="https://giftcityfunds.in/taxation"
       schema={articleSchema}
       breadcrumbs={[
@@ -51,11 +51,12 @@ const Taxation = () => (
     />
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "Taxation", url: "/taxation" }]} />
-      <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">Regulation and Taxation of GIFT City Funds</h1>
-      <AuthorByline dateText="Last updated 4 December 2026" />
+      <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">GIFT City Funds Taxation: Tax Rules and Sunset Clause</h1>
+      <AuthorByline dateText="Last updated 11 December 2026" />
 
       <p className="font-body text-foreground-muted mb-8 leading-relaxed">
         <strong className="text-primary">The short answer.</strong> How a GIFT City fund is taxed depends on two things: the fund's structure and where you live. The main concession sits at the level of the fund: certain income of specified IFSC funds is exempt, subject to conditions, under Schedule VI of the Income-tax Act, 2025 (Section 10(4D) of the 1961 Act until 31 March 2026). NRIs may also be taxed in their country of residence. Resident Indians investing under LRS pay 20% TCS above ₹10 lakh a year, claimed back in their tax return. Source: <a href="https://www.incometaxindia.gov.in/" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Income Tax Department</a>.
+       The <a href="#sunset-clause" className="text-secondary hover:underline">GIFT City sunset clause</a> (31 March 2030) is the deadline for funds to start operations in GIFT IFSC to get these concessions; it is not a deadline for investors.
       </p>
 
       <section className="mb-10 space-y-4 font-body text-foreground-muted">
@@ -137,7 +138,7 @@ const Taxation = () => (
           </table>
         </div>
         <p className="text-sm">Sources: <a href="https://www.incometaxindia.gov.in/w/section-147-91" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Income Tax Department, section 147 of the Income-tax Act, 2025</a>.</p>
-        <h3 className="font-heading font-semibold text-lg text-primary">GIFT City sunset clause: 31 March 2030</h3>
+        <h2 id="sunset-clause" className="font-heading font-semibold text-2xl text-primary pt-4">GIFT City sunset clause: 31 March 2030</h2>
         <p>The "sunset clause" is the deadline by which a unit or fund must start operations in GIFT IFSC, or relocate there, to claim certain tax concessions. Budget 2025 extended these dates from March 2025 (and, for some, 2026) to <strong className="text-primary">31 March 2030</strong>. This covers the specified-fund exemption (formerly Section 10(4D)), the IFSC unit deduction (formerly Section 80LA) and tax-neutral relocation of offshore funds. The date applies to the fund or unit starting operations, not to when you invest. Sources: <a href="https://www.business-standard.com/amp/budget/news/budget-2025-fm-sitharaman-doles-out-gifts-to-boost-activity-at-ifsc-125020101599_1.html" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Business Standard, 1 February 2025</a>; <a href="https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/02/financial-services-pov-union-budget-2025-26.pdf" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">KPMG Budget 2025 note</a>.</p>
         <h3 className="font-heading font-semibold text-lg text-primary">Is GIFT City a tax haven?</h3>
         <p>No. GIFT IFSC is part of India, with an Indian regulator, Indian tax law and India's tax treaties. It offers targeted incentives to attract financial business, but investors are still taxed under India's rules and those of the country where they live.</p>

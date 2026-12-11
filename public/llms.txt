@@ -9,7 +9,7 @@
 - [What Is GIFT City & IFSC?](https://giftcityfunds.in/what-is-gift-city): India's international financial services centre and its regulator, IFSCA.
 - [What Are GIFT City Funds?](https://giftcityfunds.in/funds-explained): One-paragraph definition (IFSCA-regulated funds in GIFT IFSC, usually in US dollars), a four-fact table, and the four structures compared: retail schemes, AIFs, venture capital schemes and PMS.
 - [Who GIFT City Funds Are For](https://giftcityfunds.in/who-its-for): Fit for NRIs, OCIs and resident Indians.
-- [Regulation and Taxation](https://giftcityfunds.in/taxation): IFSCA oversight, the specified-fund exemption (Schedule VI of the Income-tax Act, 2025, formerly Section 10(4D)), LRS and TCS.
+- [GIFT City Funds Taxation](https://giftcityfunds.in/taxation): IFSCA oversight, the specified-fund exemption (Schedule VI of the Income-tax Act, 2025, formerly Section 10(4D)), the GIFT City sunset clause (funds must start operations by 31 March 2030 for the concessions; not a deadline for investors), LRS and TCS.
 - [GIFT City Investment: How to Invest in GIFT City Funds](https://giftcityfunds.in/how-to-invest): The GIFT City investment options (funds, AIFs, PMS, USD deposits, ETFs, bonds), then step-by-step for NRIs and residents: structures, LRS vs direct USD, KYC document checklist, remittance, allotment, redemption.
 - [GIFT City Funds vs Regular Mutual Funds](https://giftcityfunds.in/gift-city-funds-vs-mutual-funds): Regulator, currency, minimums, eligibility and tax compared.
 - [Risks of GIFT City Funds](https://giftcityfunds.in/gift-city-funds-risks): Market, currency, liquidity, tax and regulatory risks.

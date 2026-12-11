@@ -10,9 +10,25 @@ export interface NewsItem {
   more?: [string, string]; // related guide on this site
 }
 
-export const NEWS_UPDATED = "26 November 2026";
+export const NEWS_UPDATED = "11 December 2026";
 
 const NEWS_ITEMS: NewsItem[] = [
+  {
+    date: "2026-12-08",
+    title: "Budget 2027-28: GIFT City firms ask for tax certainty on restructuring and MAT relief",
+    summary: "Ahead of the Union Budget, IFSC industry players asked the government to protect GIFT City units' existing tax holidays when they restructure, and to ease minimum alternate tax (MAT) on branches of foreign companies, Business Standard reports. These are industry requests, not announced changes; investors' tax treatment is unchanged for now.",
+    tag: "Tax",
+    source: { label: "Business Standard", url: "https://www.business-standard.com/budget/news/ifsc-players-pitch-for-restructuring-tax-relief-easing-of-mat-burden-126120801024_1.html" },
+    more: ["/taxation", "GIFT City funds taxation"],
+  },
+  {
+    date: "2026-12-01",
+    title: "GIFT City fund managers must now publish a website for investors",
+    summary: "From 1 December 2026, every Fund Management Entity in GIFT IFSC must keep a website or webpage with information on its schemes, under an IFSCA circular dated 26 August 2026. Retail fund managers need their own standalone website, and the information must stay online for at least three years. For investors, it means one official place to check a scheme's documents.",
+    tag: "Regulation",
+    source: { label: "TaxGuru (IFSCA circular, 26 Aug 2026)", url: "https://taxguru.in/?p=1073581" },
+    more: ["/what-is-ifsca", "What is IFSCA?"],
+  },
   {
     date: "2026-11-23",
     title: "PPFAS opens its India Flexi Cap fund in GIFT City for NRIs",

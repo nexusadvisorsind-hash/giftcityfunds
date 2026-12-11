@@ -18,11 +18,11 @@ const WhatIsIfsca = () => (
   <GuidePage
     path="/what-is-ifsca"
     headline="What Is IFSCA? GIFT City's Unified Financial Regulator"
-    seoTitle="What Is IFSCA? Full Form, Meaning & Role in GIFT City"
+    seoTitle="IFSCA GIFT City: What Is IFSCA? Full Form, Meaning & Role"
     description="IFSCA full form and meaning: GIFT City's single regulator, set up in 2020, the RBI, SEBI, IRDAI and PFRDA powers it took over, and how to check a fund manager."
     crumb="What Is IFSCA"
     datePublished="2026-10-08"
-    dateModified="2026-12-04"
+    dateModified="2026-12-11"
     reviewed="Last reviewed 4 December 2026"
     faqs={faqs}
     sources={["ifsca", "ifscaDirectory", "giftCity"]}
