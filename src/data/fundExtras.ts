@@ -81,8 +81,8 @@ export const FUND_EXTRAS: Record<string, FundExtra> = {
     manager: "Franklin Templeton Asset Management (IFSC) Private Limited",
     structure: "Open-ended feeder fund, retail scheme",
     exitLoad: "2% if redeemed within 24 months; nil after",
-    dealing: "Daily after the NFO; cut-off 3 pm IST",
-    launched: "NFO 11 November to 11 December 2026",
+    dealing: "Open-ended: daily purchases and redemptions after the NFO, cut-off 3 pm IST; confirm the reopening date with Franklin Templeton",
+    launched: "NFO ran 11 November to 11 December 2026 (closed)",
     sources: [
       { label: "Angel One", url: "https://www.angelone.in/news/mutual-funds/franklin-templeton-introduces-first-outbound-fund-from-gift-city-for-us-stock-investments" },
       { label: "Cafemutual", url: "https://cafemutual.com/news/cafe-alt/39316-franklin-templeton-launches-outbound-fund-from-gift-city-offers-us-equity-exposure" },

@@ -25,10 +25,10 @@ const plural = (f: Fund) => (f.count ?? 1) > 1;
 // Keep titles inside what search results show (about 60 characters).
 // Hand-written titles where searchers use words the fund name lacks.
 const TITLE_OVERRIDE: Record<string, string> = {
-  "franklin-us-equity-ifsc-fund": "Franklin Templeton GIFT City Fund (NFO): Minimum USD 5,000",
+  "franklin-us-equity-ifsc-fund": "Franklin US Equity IFSC Fund (GIFT City): Minimum USD 5,000",
 };
 const DESC_OVERRIDE: Record<string, string> = {
-  "franklin-us-equity-ifsc-fund": "Franklin Templeton's GIFT City fund, Franklin US Equity IFSC Fund: NFO 11 Nov to 11 Dec 2026, minimum USD 5,000, for Indian investors under LRS.",
+  "franklin-us-equity-ifsc-fund": "Franklin Templeton's GIFT City fund, Franklin US Equity IFSC Fund: open-ended, NFO closed 11 Dec 2026, minimum USD 5,000, for Indian investors under LRS.",
 };
 
 const titleFor = (n: string) => {
