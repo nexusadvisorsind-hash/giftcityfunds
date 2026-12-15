@@ -132,6 +132,10 @@ const pageSchemas = (schema ? (Array.isArray(schema) ? schema : [schema]) : []).
       
       {/* Canonical URL */}
       <link rel="canonical" href={canonical} />
+      {/* Plain-text (Markdown) copy of this page for AI assistants and agents; the .md files are noindexed */}
+      {!noindex && new URL(canonical).pathname.replace(/\/+$/, "") !== "" && (
+        <link rel="alternate" type="text/markdown" href={`https://giftcityfunds.in${new URL(canonical).pathname.replace(/\/+$/, "")}.md`} />
+      )}
       
       {/* Open Graph / Facebook */}
       <meta property="og:site_name" content="GIFT City Funds" />

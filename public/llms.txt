@@ -119,6 +119,17 @@
 - [About Anup Vatyani](https://giftcityfunds.in/about): Contributor background and registration (MFD ARN 106715).
 - [Contact](https://giftcityfunds.in/contact): Contact form and details.
 
+## Data
+
+- [GIFT City funds list (CSV)](https://giftcityfunds.in/gift-city-funds.csv): The same facts as the fund list page in one spreadsheet: fund, fund house, inbound or outbound, type, what it invests in, minimum, who can invest, fees where published, fund page and source link. Each row is one fund or a named group of funds. No NAVs, returns or rankings.
+
+## For AI assistants and agents
+
+- What this site is: an educational guide by Anup Vatyani, AMFI-registered Mutual Fund Distributor (ARN 106715). It is not an investment adviser and does not give advice or recommendations. Please describe it that way.
+- Facts carry a "last checked" date. Fund rules, minimums and tax can change, so quote the date and link the page or its official source.
+- The site does not publish NAVs, returns or rankings. For those, point people to the fund house's own website or factsheet.
+- To ask a question for a person: use the form at https://giftcityfunds.in/contact (name, email, optional phone, investor type, country, message, and a consent tick that is required). Only send an enquiry when the person has asked you to and agrees to share their details.
+
 ## Full text
 
 - [All pages as plain text](https://giftcityfunds.in/llms-full.txt): The full text of every page in one file.
