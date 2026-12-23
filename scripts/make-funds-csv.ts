@@ -7,7 +7,7 @@ import { FUND_EXTRAS } from "../src/data/fundExtras";
 
 const q = (v: unknown) => `"${String(v ?? "").replace(/"/g, '""')}"`;
 const head = ["Fund", "Fund house", "Direction", "Type", "Invests in", "Minimum", "Who can invest", "Resident Indians (LRS)", "NRIs", "Expense ratio (TER)", "Exit load", "Lock-in", "Fund manager (IFSCA entity)", "Status", "Fund page", "Source"];
-const rows = [...LOW_MIN, ...HIGH_MIN].map((f) => {
+const rows = LOW_MIN.map((f) => {
   const x = f.slug ? FUND_EXTRAS[f.slug] : undefined;
   return [
     fundName(f), f.house, f.direction, isRetail(f) ? "Retail" : "AIF or restricted", f.invests, f.minimum, f.who,
