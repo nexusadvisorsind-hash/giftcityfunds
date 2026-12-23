@@ -81,6 +81,9 @@
 - [Banks in GIFT City and Business Setup](https://giftcityfunds.in/gift-city-banks-and-business-setup): IFSC Banking Units, foreign currency accounts, company setup, SEZ vs DTA, leasing.
 - [GIFT City Guide](https://giftcityfunds.in/gift-city-guide): Ownership, area, location, metro, liquor rules, jobs and property.
 - [GIFT City AIF](https://giftcityfunds.in/gift-city-aif): Restricted and venture capital schemes, USD 150,000 minimum, vs SEBI Category I/II/III.
+- [What is an AIF](https://giftcityfunds.in/what-is-aif): SEBI's three AIF categories and key rules, with regulation numbers. Educational; no schemes named.
+- [AIF minimum investment](https://giftcityfunds.in/aif-minimum-investment): ₹1 crore rule, accredited investor tests (incl. October 2026 change), GIFT City USD minimums.
+- [AIF taxation](https://giftcityfunds.in/aif-taxation): Pass-through for Category I and II, Category III, Income-tax Act 1961 vs 2025 sections.
 - [GIFT City PMS](https://giftcityfunds.in/gift-city-pms): USD 75,000 minimum, discretionary vs non-discretionary, vs domestic PMS.
 - [GIFT City Feeder Funds](https://giftcityfunds.in/gift-city-feeder-funds): Inbound and outbound feeders; feeder vs direct FPI.
 - [GIFT City Minimum Investment and Limits](https://giftcityfunds.in/gift-city-minimum-investment): Every minimum, LRS limit and TCS threshold in one table.
