@@ -40,7 +40,6 @@ const HouseDsp = lazyPage(() => import("./pages/houses/Dsp"));
 const HouseTata = lazyPage(() => import("./pages/houses/Tata"));
 const HouseAbsl = lazyPage(() => import("./pages/houses/Absl"));
 const HouseEdelweiss = lazyPage(() => import("./pages/houses/Edelweiss"));
-const HouseMirae = lazyPage(() => import("./pages/houses/Mirae"));
 const FundDetail = lazyPage(() => import("./pages/FundDetail"));
 const OutboundFunds = lazyPage(() => import("./pages/OutboundFunds"));
 const InboundFunds = lazyPage(() => import("./pages/InboundFunds"));
@@ -75,6 +74,7 @@ const GiftCityAif = lazyPage(() => import("./pages/GiftCityAif"));
 const WhatIsAif = lazyPage(() => import("./pages/WhatIsAif"));
 const AifMinimumInvestment = lazyPage(() => import("./pages/AifMinimumInvestment"));
 const AifTaxation = lazyPage(() => import("./pages/AifTaxation"));
+const AifRegister = lazyPage(() => import("./pages/AifRegister"));
 const GiftCityPms = lazyPage(() => import("./pages/GiftCityPms"));
 const GiftCityFeederFunds = lazyPage(() => import("./pages/GiftCityFeederFunds"));
 const MinimumInvestment = lazyPage(() => import("./pages/MinimumInvestment"));
@@ -119,7 +119,6 @@ const PAGE_FOR_PATH: Record<string, LazyPage> = {
   "/tata-gift-city-fund": HouseTata,
   "/aditya-birla-sun-life-gift-city-funds": HouseAbsl,
   "/edelweiss-gift-city-funds": HouseEdelweiss,
-  "/mirae-asset-gift-city-funds": HouseMirae,
   "/gift-city-outbound-funds": OutboundFunds,
   "/gift-city-inbound-funds": InboundFunds,
   "/gift-city-funds-for-uk-nris": NriUk,
@@ -150,6 +149,7 @@ const PAGE_FOR_PATH: Record<string, LazyPage> = {
   "/what-is-aif": WhatIsAif,
   "/aif-minimum-investment": AifMinimumInvestment,
   "/aif-taxation": AifTaxation,
+  "/gift-city-aif-list": AifRegister,
   "/gift-city-pms": GiftCityPms,
   "/gift-city-feeder-funds": GiftCityFeederFunds,
   "/gift-city-minimum-investment": MinimumInvestment,
@@ -240,7 +240,6 @@ const App = ({ ssrUrl, helmetContext }: AppProps = {}) => (
               <Route path="/tata-gift-city-fund" element={<HouseTata />} />
               <Route path="/aditya-birla-sun-life-gift-city-funds" element={<HouseAbsl />} />
               <Route path="/edelweiss-gift-city-funds" element={<HouseEdelweiss />} />
-              <Route path="/mirae-asset-gift-city-funds" element={<HouseMirae />} />
               <Route path="/gift-city-outbound-funds" element={<OutboundFunds />} />
               <Route path="/gift-city-inbound-funds" element={<InboundFunds />} />
               <Route path="/gift-city-fund/:slug" element={<FundDetail />} />
@@ -258,6 +257,7 @@ const App = ({ ssrUrl, helmetContext }: AppProps = {}) => (
               <Route path="/what-is-aif" element={<WhatIsAif />} />
               <Route path="/aif-minimum-investment" element={<AifMinimumInvestment />} />
               <Route path="/aif-taxation" element={<AifTaxation />} />
+              <Route path="/gift-city-aif-list" element={<AifRegister />} />
               <Route path="/gift-city-pms" element={<GiftCityPms />} />
               <Route path="/gift-city-feeder-funds" element={<GiftCityFeederFunds />} />
               <Route path="/gift-city-minimum-investment" element={<MinimumInvestment />} />
