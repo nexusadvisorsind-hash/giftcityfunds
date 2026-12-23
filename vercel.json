@@ -141,6 +141,101 @@
       "source": "/gift-city-new-rules",
       "destination": "/gift-city-rules-updates",
       "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/bandhan-ifsc-india-funds",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/baroda-bnp-paribas-gift-us-small-cap-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/edelweiss-india-multimanager-equity-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/equitree-emerging-opportunities-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/hdfc-ifsc-india-feeder-funds",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/mirae-asset-global-allocation-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/mirae-asset-global-advantage-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/motilal-oswal-gift-city-india-equity-fof",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/nippon-india-large-cap-fund-gift",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/phillip-india-billion-opportunities-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/the-wealth-company-ifsc-fof",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/unifi-rangoli-india-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/absl-india-flexicap-fund-ifsc",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/absl-global-bluechip-equity-fund-ifsc",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/alchemy-india-long-term-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/neo-india-all-cap-core-equity-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/nuvama-india-edge-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-fund/ashoka-whiteoak-india-multi-cap-gift-fund",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
+    },
+    {
+      "source": "/mirae-asset-gift-city-funds",
+      "destination": "/gift-city-aif-list",
+      "permanent": true
     }
   ],
   "rewrites": [
