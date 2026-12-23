@@ -6,8 +6,8 @@ const Edelweiss = () => (
     house="Edelweiss"
     name="Edelweiss"
     headline="Edelweiss GIFT City Funds: Greater China and US Technology Equity Funds"
-    seoTitle="Edelweiss GIFT City Funds: Greater China & US Technology"
-    description="Edelweiss's GIFT City retail funds: Greater China Equity and US Technology Equity, from USD 5,000, for resident Indians and NRIs, with eligibility and sources."
+    seoTitle="Edelweiss GIFT City Funds: China & US Tech Funds Compared"
+    description="Edelweiss's two GIFT City funds side by side: Greater China and US Technology Equity, from USD 5,000, for residents and NRIs. Eligibility and sources."
     datePublished="2026-11-04"
     intro={<>Edelweiss has two GIFT City retail funds that invest abroad through JPMorgan funds, the <strong className="text-primary">Greater China Equity Fund</strong> and the <strong className="text-primary">US Technology Equity Fund</strong>, both from <strong className="text-primary">USD 5,000</strong> and open to residents, NRIs and foreign nationals with a PAN.</>}
     faqs={[

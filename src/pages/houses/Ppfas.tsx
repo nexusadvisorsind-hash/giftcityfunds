@@ -8,8 +8,8 @@ const Ppfas = () => (
     house="PPFAS (Parag Parikh)"
     name="Parag Parikh (PPFAS)"
     headline="PPFAS GIFT City Funds: Parag Parikh S&P 500 and Nasdaq 100 FoFs, India Flexi Cap"
-    seoTitle="PPFAS GIFT City Funds: Parag Parikh S&P 500, Nasdaq 100 & Flexi Cap"
-    description="PPFAS GIFT City funds explained: Parag Parikh IFSC S&P 500 and Nasdaq 100 FoFs for residents (USD 500 minimum) and the India Flexi Cap fund for NRIs (USD 10,000)."
+    seoTitle="Parag Parikh GIFT City Fund: All 3 Funds, Minimums, Eligibility"
+    description="All three Parag Parikh (PPFAS) GIFT City funds side by side: S&P 500 and Nasdaq 100 FoFs for residents from USD 500, India Flexi Cap for NRIs."
     datePublished="2026-11-02"
     intro={<>PPFAS runs its GIFT City funds through <strong className="text-primary">PPFAS Alternate Asset Managers IFSC</strong>. For resident Indians it offers two outbound funds of funds tracking the S&P 500 and the Nasdaq 100, with a <strong className="text-primary">USD 500 minimum since 25 August 2026</strong>. For NRIs, OCIs and foreign investors it launched the <strong className="text-primary">Parag Parikh India Flexi Cap Fund</strong>, a US dollar feeder into the domestic Parag Parikh Flexi Cap Fund (USD 10,000 minimum; NFO 6 to 27 November 2026, as reported).</>}
     entity={[
@@ -34,7 +34,7 @@ const Ppfas = () => (
 
       <h2 className={h2}>How to invest in the PPFAS GIFT City funds</h2>
       <ol className={ul.replace("list-disc", "list-decimal")}>
-        <li>Check which fund your residency allows: the S&amp;P 500 and Nasdaq 100 funds for resident Indians, the India Flexi Cap fund for NRIs and foreign investors. Our <Link to="/gift-city-route-checker" className={a}>route checker</Link> helps.</li>
+        <li>Check which fund your residency allows: the S&amp;P 500 and Nasdaq 100 funds for resident Indians, the India Flexi Cap fund for NRIs and foreign investors. Our <Link to="/gift-city-fund-checklist" className={a}>fund checklist</Link> shows which fund types are open to you.</li>
         <li>Read the offer document and complete the application and KYC steps listed on <a href="https://gift.ppfas.com/" target="_blank" rel="noopener noreferrer" className={a}>gift.ppfas.com</a>.</li>
         <li>Residents send US dollars from their Indian bank under the <Link to="/insights/lrs-tcs-gift-city" className={a}>Liberalised Remittance Scheme</Link>; TCS applies above ₹10 lakh a year and is adjustable against your tax. NRIs invest from an eligible overseas bank account.</li>
         <li>Track NAV and statements on the fund house website. For tax, see <Link to="/taxation" className={a}>GIFT City funds taxation</Link>.</li>

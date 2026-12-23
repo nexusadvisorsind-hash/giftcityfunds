@@ -6,8 +6,8 @@ const Hdfc = () => (
     house="HDFC"
     name="HDFC"
     headline="HDFC GIFT City Funds: Developed and Emerging Markets Funds for Resident Indians"
-    seoTitle="HDFC GIFT City Funds: 2 Outbound Funds, USD 5,000 Minimum"
-    description="HDFC AMC International (IFSC) GIFT City funds: two outbound funds for resident Indians under LRS, developed and emerging markets, from USD 5,000, with sources."
+    seoTitle="HDFC GIFT City Funds: Both Funds Compared, USD 5,000 Minimum"
+    description="HDFC's two GIFT City funds side by side: developed and emerging markets, for resident Indians under LRS from USD 5,000. Eligibility and sources."
     datePublished="2026-11-02"
     intro={<>HDFC runs its GIFT City funds through <strong className="text-primary">HDFC AMC International (IFSC) Limited</strong>, a wholly owned subsidiary of HDFC AMC. Its retail range is <strong className="text-primary">two outbound funds for resident Indians</strong>, investing in developed and emerging markets, from <strong className="text-primary">USD 5,000</strong>.</>}
     entity={[
