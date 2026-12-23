@@ -31,6 +31,13 @@ const SOURCES = {
   pwcBahrain: { label: "PwC Worldwide Tax Summaries — Bahrain, individual", url: "https://taxsummaries.pwc.com/bahrain/individual/taxes-on-personal-income", note: "No personal income tax regime (reviewed 26 July 2026)." },
   kpmgOman: { label: "KPMG — Oman introduces personal income tax from 1 January 2028", url: "https://kpmg.com/om/en/insights/2025/06/oman-announces-the-introduction-of-personal-income-tax-effective-1-january-2028.html", note: "Royal Decree 56/2025: 5% above OMR 42,000." },
   canadaIta941: { label: "Justice Laws — Income Tax Act section 94.1 (offshore investment fund property)", url: "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-94.1.html", note: "Canada's rule that can impute income on certain offshore fund holdings." },
+  atoCgtDiscount: { label: "Australian Taxation Office — CGT discount", url: "https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/cgt-discount", note: "The 50% discount for Australian residents on assets held at least 12 months." },
+  ausBudgetCgt: { label: "Australian Government — Budget 2026-27 tax reform", url: "https://budget.gov.au/content/04-tax-reform.htm", note: "Announced replacement of the 50% CGT discount with indexation and a 30% minimum tax from 1 July 2027." },
+  pwcOmanPit: { label: "PwC Middle East — Oman Personal Income Tax Law (30 June 2025)", url: "https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2025/oman-personal-income-tax-law.html", note: "Residents taxed on worldwide income; OMR 42,000 deducted; 5% rate; foreign tax credit." },
+  sebiAifRegs: { label: "SEBI — Alternative Investment Funds Regulations, 2012 (consolidated text with amendments to October 2026)", url: "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792660039192.pdf", note: "Accredited investors (reg 2(1)(ab)), categories (reg 3(4)), investment conditions and private placement (reg 10), tenure (reg 13), borrowing (regs 16–18)." },
+  ifscaFmRegsText: { label: "IFSCA — Fund Management Regulations, 2025 (Gazette text)", url: "https://www.ifsca.gov.in/Document/Legal/IFSCA_Fund_Management_Regulations_2025.pdf", note: "Venture capital schemes (regs 20–21) and restricted schemes (regs 32–35) in GIFT City." },
+  itPassThrough: { label: "Income Tax Department — Pass-through income", url: "https://incometaxindia.gov.in/w/pass-through-income", note: "How Category I and II AIFs are taxed, and why Category III is not pass-through." },
+  itSection224: { label: "Income Tax Department — Income-tax Act, 2025, Section 224", url: "https://www.incometaxindia.gov.in/w/section-224-76", note: "Tax on income of investment fund and its unit holders." },
 } as const;
 
 export type SourceKey = keyof typeof SOURCES;

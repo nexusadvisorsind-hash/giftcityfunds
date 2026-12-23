@@ -16,6 +16,8 @@ export interface CountryPageProps {
   seoTitle: string;
   description: string;
   datePublished: string;
+  dateModified?: string;
+  reviewed?: string;
   intro: ReactNode;
   facts: [string, ReactNode][];
   steps: { title: string; sub: string }[];
@@ -50,6 +52,8 @@ export const NriCountryPage = (c: CountryPageProps) => {
       description={c.description}
       crumb={`NRIs in ${c.short}`}
       datePublished={c.datePublished}
+      dateModified={c.dateModified}
+      reviewed={c.reviewed}
       faqs={c.faqs}
       sources={c.sources}
     >

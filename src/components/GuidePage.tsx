@@ -25,6 +25,10 @@ interface GuidePageProps {
   extraSchema?: object[];
   /** "Article" for guides, "WebPage" for tools. */
   kind?: "Article" | "WebPage";
+  /** A compliance notice shown under the byline (e.g. AIF private-placement notice). */
+  notice?: ReactNode;
+  /** Hide the "Talk to Anup" box, for topics where an enquiry prompt could read as solicitation. */
+  hideContact?: boolean;
   children: ReactNode;
 }
 
@@ -51,6 +55,8 @@ export const GuidePage = ({
   sources,
   extraSchema = [],
   kind = "Article",
+  notice,
+  hideContact = false,
   children,
 }: GuidePageProps) => {
   const url = `https://giftcityfunds.in${path}`;
@@ -84,6 +90,12 @@ export const GuidePage = ({
         <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">{headline}</h1>
         <AuthorByline dateText={reviewed} />
 
+        {notice && (
+          <div role="note" className="mb-8 rounded-lg border border-amber-300 bg-amber-50 p-4 font-body text-sm text-foreground leading-relaxed">
+            {notice}
+          </div>
+        )}
+
         {children}
 
         {faqs && faqs.length > 0 && (
@@ -102,7 +114,7 @@ export const GuidePage = ({
 
         {sources && sources.length > 0 && <OfficialSources items={sources} />}
 
-        <div className="mt-10 rounded-2xl bg-ink text-white p-6 md:p-8">
+        {!hideContact && <div className="mt-10 rounded-2xl bg-ink text-white p-6 md:p-8">
           <p className="font-heading font-semibold text-xl mb-2">Have a question about how this works?</p>
           <p className="font-body text-slate-300 text-sm mb-4">
             Anup Vatyani explains GIFT City fund structures and the investment process in plain English. Educational conversation only, not personalised advice.
@@ -110,7 +122,7 @@ export const GuidePage = ({
           <Link to="/contact" className="inline-flex items-center rounded-xl bg-brass text-white font-heading font-semibold px-5 py-2.5 hover:bg-brass-light">
             Talk to Anup
           </Link>
-        </div>
+        </div>}
 
         <p className="font-body text-sm italic text-foreground-muted mt-8">
           This page is educational and is not investment, tax or legal advice. Figures and rules are as understood at the date shown and can change; check the official sources and the scheme's offer documents. Investments are subject to market risks; read all scheme-related documents carefully.
