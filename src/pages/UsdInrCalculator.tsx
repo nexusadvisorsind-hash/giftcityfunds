@@ -30,16 +30,17 @@ const UsdInrCalculator = () => {
     <GuidePage
       path="/usd-vs-inr-calculator"
       headline="Dollar vs Rupee Calculator: How Currency Moves Change a GIFT City Investment"
-      seoTitle="USD vs INR Calculator: Currency Effect on a Dollar Investment"
-      description="See how a change in the rupee–dollar rate affects money held in US Dollars, such as a GIFT City fund, compared with keeping it in rupees. You choose the rate change; no forecasts."
+      seoTitle="Dollar vs Rupee Investment Calculator (USD vs INR)"
+      description="Not a currency converter: see how a change in the USD to INR rate changes the rupee value of money held in US Dollars, like a GIFT City fund. No forecasts."
       crumb="USD vs INR Calculator"
       datePublished="2026-11-02"
+      dateModified="2026-12-23"
       kind="WebPage"
       faqs={faqs}
       sources={["rbiLrs"]}
     >
       <p className={p}>
-        <strong className="text-primary">What it shows.</strong> GIFT City funds are in US Dollars. This calculator isolates the <strong className="text-primary">currency effect</strong>: what the same rupee amount would be worth if converted to dollars today and back to rupees later, at an exchange-rate change you choose. It leaves out the fund's own returns, costs and tax.
+        <strong className="text-primary">What it shows.</strong> This is not a currency converter. GIFT City funds are in US Dollars. This calculator isolates the <strong className="text-primary">currency effect</strong>: what the same rupee amount would be worth if converted to dollars today and back to rupees later, at an exchange-rate change you choose. It leaves out the fund's own returns, costs and tax.
       </p>
 
       <h2 className={h2}>Calculator</h2>

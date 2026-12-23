@@ -86,7 +86,7 @@ const WhatIsAif = () => (
       <li><strong className="text-primary">Liquidity and lock-in:</strong> most mutual funds let you redeem on any business day. There is no separate AIF lock-in period in SEBI's rules, but Category I and II AIFs are close-ended with a minimum three-year tenure, so money is usually locked in until the fund ends.</li>
     </ul>
     <p className={`${p} mt-3`}>
-      For a side-by-side view with portfolio management services, see <Link to="/insights/aif-vs-pms-vs-fof" className={a}>AIF vs PMS vs mutual fund FoF</Link>.
+      For a side-by-side view with portfolio management services, see <Link to="/gift-city-pms" className={a}>GIFT City PMS</Link>.
     </p>
 
     <h2 className={h2}>SEBI AIFs and GIFT City AIFs</h2>

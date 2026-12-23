@@ -56,7 +56,7 @@ const UkNris = () => (
       <li>Will it provide the annual reports UK investors need for their return?</li>
     </ul>
     <p className={p + " mt-4"}>
-      See all countries in <Link to="/gift-city-funds-nri-tax-by-country" className={a}>GIFT City funds for NRIs by country</Link>, or <Link to="/gift-city-route-checker" className={a}>check your route</Link>.
+      See all countries in <Link to="/gift-city-funds-for-nri" className={a}>GIFT City funds for NRIs by country</Link>, or <Link to="/gift-city-fund-checklist" className={a}>check what applies to you</Link>.
     </p>
   </GuidePage>
 );

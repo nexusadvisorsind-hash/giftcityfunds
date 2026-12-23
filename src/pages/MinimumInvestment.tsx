@@ -67,7 +67,7 @@ const MinimumInvestment = () => (
       </table>
     </div>
     <p className={p + " mt-4"}>
-      Not sure which route applies? Use the <Link to="/gift-city-route-checker" className={a}>route checker</Link>.
+      Not sure which funds apply to you? Use the <Link to="/gift-city-fund-checklist" className={a}>fund checklist</Link>.
     </p>
   </GuidePage>
 );
