@@ -4,6 +4,7 @@ import Navigation from "./Navigation";
 import Footer from "./Footer";
 import RelatedGuides from "./RelatedGuides";
 import ConsentBanner from "./ConsentBanner";
+import SignupPrompt from "./SignupPrompt";
 import { trackEvent } from "@/lib/analytics";
 import { FaWhatsapp } from "react-icons/fa";
 
@@ -42,6 +43,7 @@ const Layout = ({ children }: LayoutProps) => {
       </main>
       <Footer />
       <ConsentBanner />
+      <SignupPrompt />
       <a
         href="https://wa.me/919537533533"
         target="_blank"

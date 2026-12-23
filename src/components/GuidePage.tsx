@@ -29,6 +29,8 @@ interface GuidePageProps {
   notice?: ReactNode;
   /** Hide the "Talk to Anup" box, for topics where an enquiry prompt could read as solicitation. */
   hideContact?: boolean;
+  /** Wider layout for tools that need room (e.g. the practice run). */
+  wide?: boolean;
   children: ReactNode;
 }
 
@@ -57,6 +59,7 @@ export const GuidePage = ({
   kind = "Article",
   notice,
   hideContact = false,
+  wide = false,
   children,
 }: GuidePageProps) => {
   const url = `https://giftcityfunds.in${path}`;
@@ -85,7 +88,7 @@ export const GuidePage = ({
           { name: crumb, url },
         ]}
       />
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+      <div className={`${wide ? "max-w-7xl" : "max-w-4xl"} mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16`}>
         <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: crumb, url: path }]} />
         <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">{headline}</h1>
         <AuthorByline dateText={reviewed} />

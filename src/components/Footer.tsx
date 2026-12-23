@@ -21,14 +21,14 @@ const GROUPS: [string, L[]][] = [
     ["/gift-city-redemption-repatriation", "Redemption & Repatriation"], ["/gift-city-moving-country", "Moving Country"],
   ]],
   ["Funds", [
-    ["/gift-city-fund-list", "GIFT City Fund List"], ["/gift-city-outbound-funds", "Outbound Funds"], ["/gift-city-inbound-funds", "Inbound Funds"],
+    ["/gift-city-fund-list", "GIFT City Fund List"], ["/how-to-choose-a-gift-city-fund", "How to Choose a Fund"], ["/gift-city-outbound-funds", "Outbound Funds"], ["/gift-city-inbound-funds", "Inbound Funds"],
     ["/gift-city-fund-compare", "Compare GIFT City Funds"], ["/parag-parikh-gift-city-fund", "Parag Parikh"], ["/hdfc-gift-city-funds", "HDFC"],
     ["/dsp-gift-city-funds", "DSP"], ["/tata-gift-city-fund", "Tata"], ["/aditya-birla-sun-life-gift-city-funds", "Aditya Birla Sun Life"],
     ["/edelweiss-gift-city-funds", "Edelweiss"], ["/gift-city-aif-list", "GIFT City AIF List"], ["/gift-city-us-stocks-etfs", "US Stocks & ETFs"],
     ["/gift-city-funds-zerodha-groww", "Zerodha, Groww & GIFT City"], ["/gift-city-bonds", "GIFT City Bonds"], ["/gift-city-insurance", "GIFT City Insurance"],
   ]],
   ["Tools and updates", [
-    ["/gift-city-route-checker", "Route Checker"], ["/insights/lrs-tcs-gift-city#calculator", "TCS Calculator"], ["/usd-vs-inr-calculator", "USD vs INR Calculator"],
+    ["/gift-city-investor-journey", "Investor Journey"], ["/gift-city-practice-run", "Practice Run"], ["/gift-city-fund-checklist", "Fund Checklist"], ["/gift-city-route-checker", "Route Checker"], ["/insights/lrs-tcs-gift-city#calculator", "TCS Calculator"], ["/usd-vs-inr-calculator", "USD vs INR Calculator"],
     ["/gift-city-document-checklist", "Document Checklist"], ["/gift-city-in-numbers", "GIFT City in Numbers"], ["/gift-city-news", "GIFT City News"],
     ["/gift-city-rules-updates", "GIFT City Rule Changes"], ["/insights", "Insights"], ["/faqs", "FAQs"],
     ["/gift-city-vs-singapore-dubai", "vs Singapore, Dubai, Mauritius"], ["/gift-city-markets-gift-nifty", "GIFT Nifty & Exchanges"],

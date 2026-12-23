@@ -38,6 +38,10 @@ const SOURCES = {
   ifscaFmRegsText: { label: "IFSCA — Fund Management Regulations, 2025 (Gazette text)", url: "https://www.ifsca.gov.in/Document/Legal/IFSCA_Fund_Management_Regulations_2025.pdf", note: "Venture capital schemes (regs 20–21) and restricted schemes (regs 32–35) in GIFT City." },
   itPassThrough: { label: "Income Tax Department — Pass-through income", url: "https://incometaxindia.gov.in/w/pass-through-income", note: "How Category I and II AIFs are taxed, and why Category III is not pass-through." },
   itSection224: { label: "Income Tax Department — Income-tax Act, 2025, Section 224", url: "https://www.incometaxindia.gov.in/w/section-224-76", note: "Tax on income of investment fund and its unit holders." },
+  itTaxRates: { label: "Income Tax Department — Tax rates for individuals", url: "https://incometaxindia.gov.in/Documents/Left%20Menu/TAX%20RATES_Indvl.htm", note: "Slab rates, surcharge and health and education cess." },
+  pwcGermany: { label: "PwC Worldwide Tax Summaries — Germany, income determination", url: "https://taxsummaries.pwc.com/germany/individual/income-determination", note: "25% flat tax plus 5.5% solidarity surcharge; EUR 1,000 investor's allowance; fund rules." },
+  pwcHongKong: { label: "PwC Worldwide Tax Summaries — Hong Kong SAR, income determination", url: "https://taxsummaries.pwc.com/hong-kong-sar/individual/income-determination", note: "Capital gains and dividends of individuals not taxed." },
+  irdNzFif: { label: "Inland Revenue (New Zealand) — Foreign investment funds", url: "https://www.ird.govt.nz/foreign-investment-funds", note: "FIF rules, NZD 50,000 cost threshold and the fair dividend rate method." },
 } as const;
 
 export type SourceKey = keyof typeof SOURCES;

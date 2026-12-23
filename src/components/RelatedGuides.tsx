@@ -66,6 +66,11 @@ const GUIDES: Record<string, Guide> = {
   numbers: { to: "/gift-city-in-numbers", title: "GIFT City in Numbers", blurb: "Funds, investors and money, with sources." },
   usdinr: { to: "/usd-vs-inr-calculator", title: "Dollar vs Rupee Calculator", blurb: "The currency effect on a dollar investment." },
   ppfas: { to: "/parag-parikh-gift-city-fund", title: "Parag Parikh GIFT City Funds", blurb: "S&P 500 and Nasdaq 100 FoFs from USD 500." },
+  choose: { to: "/how-to-choose-a-gift-city-fund", title: "How to Choose a GIFT City Fund", blurb: "A 10-point checklist, from eligibility to total cost." },
+  practice: { to: "/gift-city-practice-run", title: "GIFT City Practice Run", blurb: "Try all 8 steps with sample details, no real money." },
+  fundCheck: { to: "/gift-city-fund-checklist", title: "GIFT City Fund Checklist", blurb: "Fund types, questions and limits for your case." },
+  journey: { to: "/gift-city-investor-journey", title: "The GIFT City Investor Journey", blurb: "All 8 steps, from first question to selling." },
+  sources: { to: "/sources-and-method", title: "Where Our Facts Come From", blurb: "How every figure on this site is sourced." },
   checker: { to: "/gift-city-route-checker", title: "Which Route Applies to You?", blurb: "A 30-second checker for residents and NRIs." },
 };
 
@@ -78,6 +83,11 @@ const RELATED: Record<string, (keyof typeof GUIDES)[]> = {
   "/funds-explained": ["whatIsAif", "aif", "pms"],
   "/gift-city-aif": ["aifList", "whatIsAif", "aifTax"],
   "/gift-city-aif-list": ["whatIsAif", "aif", "aifMin"],
+  "/gift-city-investor-journey": ["practice", "choose", "docs"],
+  "/sources-and-method": ["journey", "list", "rules"],
+  "/how-to-choose-a-gift-city-fund": ["practice", "list", "compare"],
+  "/gift-city-practice-run": ["journey", "choose", "docs"],
+  "/gift-city-fund-checklist": ["choose", "list", "practice"],
   "/what-is-aif": ["aifMin", "aifTax", "aif"],
   "/aif-minimum-investment": ["whatIsAif", "aifTax", "aif"],
   "/aif-taxation": ["whatIsAif", "aifMin", "tax"],

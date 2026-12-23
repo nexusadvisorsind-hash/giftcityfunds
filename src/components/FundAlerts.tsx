@@ -6,7 +6,7 @@ import { trackEvent } from "@/lib/analytics";
 // "Fund launch alerts" sign-up. Reuses the existing subscribe-newsletter
 // backend; `source` records which page the sign-up came from. Consent is a
 // separate, unticked box (DPDP Act): nothing is sent without it.
-export const FundAlerts = ({ source, className = "" }: { source: string; className?: string }) => {
+export const FundAlerts = ({ source, className = "", compact = false }: { source: string; className?: string; compact?: boolean }) => {
   const id = useId();
   const [email, setEmail] = useState("");
   const [agree, setAgree] = useState(false);
@@ -51,8 +51,8 @@ export const FundAlerts = ({ source, className = "" }: { source: string; classNa
           <BellRing className="h-5 w-5 text-secondary" />
         </span>
         <div className="flex-1 min-w-0">
-          <h2 id={`${id}-h`} className="font-heading font-bold text-xl text-primary">Get an alert when a new GIFT City fund launches</h2>
-          <p className="mt-1 font-body text-foreground-muted">
+          <h2 id={`${id}-h`} className={`font-heading font-bold text-primary ${compact ? "text-lg sm:text-xl" : "text-xl"}`}>Get an alert when a new GIFT City fund launches</h2>
+          <p className={`mt-1 font-body text-foreground-muted ${compact ? "hidden sm:block" : ""}`}>
             A short email when a fund opens, a minimum changes or a rule affects NRIs or resident Indians. Facts only, about once or twice a month.
           </p>
 
@@ -92,7 +92,7 @@ export const FundAlerts = ({ source, className = "" }: { source: string; classNa
               {state === "error" && <p className="mt-2 font-body text-sm font-semibold text-destructive" role="alert">{msg}</p>}
             </form>
           )}
-          <p className="mt-3 font-body text-xs text-foreground-muted">Alerts are information, not recommendations. No spam; your email is never shared or sold.</p>
+          <p className={`mt-3 font-body text-xs text-foreground-muted ${compact ? "hidden sm:block" : ""}`}>Alerts are information, not recommendations. No spam; your email is never shared or sold.</p>
         </div>
       </div>
     </section>
