@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { GuidePage, h2, p, a, ul, table, th, td, type Faq } from "@/components/GuidePage";
 import { LOW_MIN, HIGH_MIN, FUNDS_LAST_CHECKED, fundPath } from "@/data/funds";
 
+const schemeCount = (rows: { count?: number }[]) => rows.reduce((n, f) => n + (f.count ?? 1), 0);
+
 interface Props {
   path: string;
   house: string; // must match `house` in src/data/funds.ts
@@ -20,7 +22,8 @@ interface Props {
 // One fund house's GIFT City funds, drawn from src/data/funds.ts so it always
 // matches the fund list. Facts only: no returns, no ranking.
 export const FundHousePage = (c: Props) => {
-  const funds = [...LOW_MIN, ...HIGH_MIN].filter((f) => f.house === c.house);
+  const funds = LOW_MIN.filter((f) => f.house === c.house);
+  const restricted = HIGH_MIN.filter((f) => f.house === c.house);
   return (
     <GuidePage
       path={c.path}
@@ -79,6 +82,11 @@ export const FundHousePage = (c: Props) => {
       <p className="font-body text-xs text-foreground-muted mt-4">
         Facts as published by the fund house or reported, checked {FUNDS_LAST_CHECKED}. Not a recommendation; no returns are shown. Read the offer document before investing. As a Mutual Fund Distributor, Anup Vatyani may be empanelled with this fund house.
       </p>
+      {restricted.length > 0 && (
+        <p className={`${p} mt-4`}>
+          {c.name} also has {schemeCount(restricted)} restricted {schemeCount(restricted) === 1 ? "scheme or AIF" : "schemes or AIFs"} in GIFT City. These can be offered only by private placement, so they are recorded factually, without minimums or eligibility, on the <Link to="/gift-city-aif-list" className={a}>GIFT City AIF list</Link>.
+        </p>
+      )}
 
       {c.extra}
 

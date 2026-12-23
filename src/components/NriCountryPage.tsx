@@ -38,11 +38,11 @@ const EX_CODE: Partial<Record<CountryCode, "us" | "ca" | "uk">> = { us: "us", ca
 // src/data/funds.ts so they stay in step with the fund list page.
 export const NriCountryPage = (c: CountryPageProps) => {
   const ex = EX_CODE[c.code];
-  const nriFunds = [...LOW_MIN, ...HIGH_MIN].filter((f) => f.nri);
+  const nriFunds = LOW_MIN.filter((f) => f.nri);
   const open = nriFunds.filter((f) => !ex || !f.excludes?.includes(ex));
-  const closed = ex ? [...LOW_MIN, ...HIGH_MIN].filter((f) => f.excludes?.includes(ex)) : [];
-  const openLow = open.filter((f) => LOW_MIN.includes(f));
-  const openHigh = open.filter((f) => HIGH_MIN.includes(f));
+  const closed = ex ? LOW_MIN.filter((f) => f.excludes?.includes(ex)) : [];
+  const openLow = open;
+  const hasRestricted = HIGH_MIN.some((f) => f.nri);
 
   return (
     <GuidePage
@@ -87,12 +87,14 @@ export const NriCountryPage = (c: CountryPageProps) => {
           <li key={f.scheme}><strong className="text-primary">{fundPath(f) ? <Link to={fundPath(f)!} className={a}>{f.scheme}</Link> : f.scheme}</strong> ({f.house}, {f.direction.toLowerCase()}): {f.minimum}.</li>
         ))}
       </ul>
-      <h3 className={h3}>AIFs and restricted funds (higher minimums)</h3>
-      <ul className={ul}>
-        {openHigh.map((f) => (
-          <li key={f.scheme}><strong className="text-primary">{fundPath(f) ? <Link to={fundPath(f)!} className={a}>{f.scheme}</Link> : f.scheme}</strong> ({f.house}): {f.minimum}.</li>
-        ))}
-      </ul>
+      {hasRestricted && (
+        <>
+          <h3 className={h3}>AIFs and restricted schemes</h3>
+          <p className={p}>
+            Several AIFs and restricted schemes in GIFT City are aimed at NRIs. They can be offered only by private placement, so we record them factually, without minimums or eligibility, on the <Link to="/gift-city-aif-list" className={a}>GIFT City AIF list</Link>. Ask the manager for the placement memorandum to check whether you are eligible.
+          </p>
+        </>
+      )}
       {closed.length > 0 && (
         <>
           <h3 className={h3}>Funds that say they do not accept {c.short} residents</h3>

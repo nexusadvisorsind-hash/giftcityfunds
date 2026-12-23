@@ -24,7 +24,7 @@ const GROUPS: [string, L[]][] = [
     ["/gift-city-fund-list", "GIFT City Fund List"], ["/gift-city-outbound-funds", "Outbound Funds"], ["/gift-city-inbound-funds", "Inbound Funds"],
     ["/gift-city-fund-compare", "Compare GIFT City Funds"], ["/parag-parikh-gift-city-fund", "Parag Parikh"], ["/hdfc-gift-city-funds", "HDFC"],
     ["/dsp-gift-city-funds", "DSP"], ["/tata-gift-city-fund", "Tata"], ["/aditya-birla-sun-life-gift-city-funds", "Aditya Birla Sun Life"],
-    ["/edelweiss-gift-city-funds", "Edelweiss"], ["/mirae-asset-gift-city-funds", "Mirae Asset"], ["/gift-city-us-stocks-etfs", "US Stocks & ETFs"],
+    ["/edelweiss-gift-city-funds", "Edelweiss"], ["/gift-city-aif-list", "GIFT City AIF List"], ["/gift-city-us-stocks-etfs", "US Stocks & ETFs"],
     ["/gift-city-funds-zerodha-groww", "Zerodha, Groww & GIFT City"], ["/gift-city-bonds", "GIFT City Bonds"], ["/gift-city-insurance", "GIFT City Insurance"],
   ]],
   ["Tools and updates", [

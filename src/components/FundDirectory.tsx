@@ -7,7 +7,7 @@ import { FUND_EXTRAS } from "@/data/fundExtras";
 // Searchable, filterable directory of every fund in src/data/funds.ts.
 // Facts only: no NAV, returns or ranking. Sorting is alphabetical or by
 // published minimum, never by performance.
-const ALL: Fund[] = [...LOW_MIN, ...HIGH_MIN];
+const ALL: Fund[] = LOW_MIN;
 
 type Cat = "all" | "retail" | "aif" | "Outbound" | "Inbound";
 type Open = "any" | "res" | "nri";
@@ -26,7 +26,6 @@ const initials = (h: string) =>
 const CATS: [Cat, string, (f: Fund) => boolean][] = [
   ["all", "All funds", () => true],
   ["retail", "Retail funds", (f) => isRetail(f)],
-  ["aif", "AIFs & restricted", (f) => !isRetail(f)],
   ["Outbound", "Outbound", (f) => f.direction === "Outbound"],
   ["Inbound", "Inbound", (f) => f.direction === "Inbound"],
 ];

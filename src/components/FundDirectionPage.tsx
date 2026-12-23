@@ -20,7 +20,7 @@ const schemes = (rows: Fund[]) => rows.filter((f) => !f.upcoming).reduce((n, f) 
 export const FundDirectionPage = (c: Props) => {
   const retail = LOW_MIN.filter((f) => f.direction === c.direction);
   const aif = HIGH_MIN.filter((f) => f.direction === c.direction);
-  const all = [...retail, ...aif];
+  const all = retail;
   return (
     <GuidePage
       path={c.path}
@@ -47,16 +47,21 @@ export const FundDirectionPage = (c: Props) => {
       ]}
     >
       <p className={p}>
-        <strong className="text-primary">The short answer.</strong> {c.intro} We list <strong className="text-primary">{schemes(all)}</strong> {c.direction.toLowerCase()} funds that fund houses have made public, checked {FUNDS_LAST_CHECKED}.
+        <strong className="text-primary">The short answer.</strong> {c.intro} We list <strong className="text-primary">{schemes(all)}</strong> retail {c.direction.toLowerCase()} funds that fund houses have made public, checked {FUNDS_LAST_CHECKED}.
       </p>
 
       <h2 className={h2}>Retail {c.direction.toLowerCase()} funds ({schemes(retail)})</h2>
       <p className={p}>Retail schemes have lower minimums, from USD 500 to USD 10,000.</p>
       <ul className="grid gap-4 md:grid-cols-2 list-none p-0 mt-3">{retail.map((f) => <li key={f.scheme}><FundCard f={f} /></li>)}</ul>
 
-      <h2 className={h2}>AIFs and restricted {c.direction.toLowerCase()} funds ({schemes(aif)})</h2>
-      <p className={p}>Alternative investment funds and restricted schemes usually need USD 150,000 or more, or accredited-investor status.</p>
-      <ul className="grid gap-4 md:grid-cols-2 list-none p-0 mt-3">{aif.map((f) => <li key={f.scheme}><FundCard f={f} /></li>)}</ul>
+      {aif.length > 0 && (
+        <>
+          <h2 className={h2}>AIFs and restricted {c.direction.toLowerCase()} schemes</h2>
+          <p className={p}>
+            There are also {schemes(aif)} {c.direction.toLowerCase()} AIFs and restricted schemes that have been made public. They can be offered only by private placement, so we record them factually, without minimums or eligibility, on the <Link to="/gift-city-aif-list" className={a}>GIFT City AIF list</Link>.
+          </p>
+        </>
+      )}
 
       {c.after}
 

@@ -15,11 +15,11 @@ const FILTERS: [Filter, string][] = [
   ["usd500", "From USD 500"],
 ];
 const SHOW = 6;
-const ALL: Fund[] = [...LOW_MIN, ...HIGH_MIN].filter((f) => !f.upcoming);
+const ALL: Fund[] = LOW_MIN.filter((f) => !f.upcoming);
 
 // Every fund on the list, grouped by fund house, for the A-Z index below the cards.
 const BY_HOUSE = Object.entries(
-  [...LOW_MIN, ...HIGH_MIN].reduce<Record<string, Fund[]>>((m, f) => ((m[f.house] ??= []).push(f), m), {}),
+  LOW_MIN.reduce<Record<string, Fund[]>>((m, f) => ((m[f.house] ??= []).push(f), m), {}),
 ).sort(([a], [b]) => a.localeCompare(b));
 
 const match = (f: Fund, k: Filter) =>
