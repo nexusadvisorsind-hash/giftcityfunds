@@ -72,6 +72,9 @@ const NriGuide = lazyPage(() => import("./pages/NriGuide"));
 const OciGuide = lazyPage(() => import("./pages/OciGuide"));
 const ResidentGuide = lazyPage(() => import("./pages/ResidentGuide"));
 const GiftCityAif = lazyPage(() => import("./pages/GiftCityAif"));
+const WhatIsAif = lazyPage(() => import("./pages/WhatIsAif"));
+const AifMinimumInvestment = lazyPage(() => import("./pages/AifMinimumInvestment"));
+const AifTaxation = lazyPage(() => import("./pages/AifTaxation"));
 const GiftCityPms = lazyPage(() => import("./pages/GiftCityPms"));
 const GiftCityFeederFunds = lazyPage(() => import("./pages/GiftCityFeederFunds"));
 const MinimumInvestment = lazyPage(() => import("./pages/MinimumInvestment"));
@@ -144,6 +147,9 @@ const PAGE_FOR_PATH: Record<string, LazyPage> = {
   "/gift-city-banks-and-business-setup": BanksAndSetup,
   "/gift-city-guide": GiftCityGuide,
   "/gift-city-aif": GiftCityAif,
+  "/what-is-aif": WhatIsAif,
+  "/aif-minimum-investment": AifMinimumInvestment,
+  "/aif-taxation": AifTaxation,
   "/gift-city-pms": GiftCityPms,
   "/gift-city-feeder-funds": GiftCityFeederFunds,
   "/gift-city-minimum-investment": MinimumInvestment,
@@ -249,6 +255,9 @@ const App = ({ ssrUrl, helmetContext }: AppProps = {}) => (
               <Route path="/gift-city-banks-and-business-setup" element={<BanksAndSetup />} />
               <Route path="/gift-city-guide" element={<GiftCityGuide />} />
               <Route path="/gift-city-aif" element={<GiftCityAif />} />
+              <Route path="/what-is-aif" element={<WhatIsAif />} />
+              <Route path="/aif-minimum-investment" element={<AifMinimumInvestment />} />
+              <Route path="/aif-taxation" element={<AifTaxation />} />
               <Route path="/gift-city-pms" element={<GiftCityPms />} />
               <Route path="/gift-city-feeder-funds" element={<GiftCityFeederFunds />} />
               <Route path="/gift-city-minimum-investment" element={<MinimumInvestment />} />
