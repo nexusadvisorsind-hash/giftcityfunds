@@ -42,6 +42,11 @@ export const LOW_MIN: Fund[] = [
   { house: "Standard Chartered (SBI Funds International)", scheme: "Signature CIO Funds (four multi-asset funds)", slug: "standard-chartered-signature-cio-funds", short: "Standard Chartered Signature CIO Funds", direction: "Outbound", invests: "Global equities, bonds, commodities, liquid alternatives and cash, through funds managed by Amundi", minimum: "Not published; ask Standard Chartered", who: "Standard Chartered's affluent clients in India, including resident Indians, per launch reports", residents: true, nri: false, count: 4, source: { label: "Cafemutual report", url: "https://cafemutual.com/news/cafe-alt/39280-standard-chartered-launches-four-signature-cio-funds-from-gift-city" } },
 ];
 
+// Restricted schemes and AIFs. These can be offered only by private placement
+// (SEBI AIF Regulations 4(b), 10(g); IFSCA FM Regulations 2025), so they are NOT
+// shown on the retail list, fund pages, compare tool, house or country pages.
+// They appear only on /gift-city-aif-list as a factual register: name, manager,
+// type and source. Never show their minimum, "who can invest" or a contact prompt.
 export const HIGH_MIN: Fund[] = [
   { house: "Artha Bharat", scheme: "Artha Bharat FinMet Physical Gold Fund", direction: "Gold", invests: "At least 95% in LBMA-standard gold bars on the India International Bullion Exchange", minimum: "Not published; ask the manager", who: "Not published; ask the manager", residents: false, nri: false, source: { label: "Hubbis report", url: "https://www.hubbis.com/news/artha-bharat-launches-gift-city-s-first-physical-commodity-fund-and-gift-city-s-first-gold-fund-authorised-by-ifsca" } },
   { house: "Bandhan", scheme: "Bandhan India Large and Mid-cap Fund, India Small Cap Fund and India Government Securities Fund (IFSC)", slug: "bandhan-ifsc-india-funds", short: "Bandhan IFSC India Funds", direction: "Inbound", invests: "The matching Bandhan Mutual Fund schemes (Category III AIF feeders)", minimum: "Not published; ask the fund house", who: "Global investors", residents: false, nri: true, count: 3, source: { label: "bandhanamc.com/gift-city", url: "https://bandhanamc.com/gift-city/" } },
@@ -68,13 +73,26 @@ export const HIGH_MIN: Fund[] = [
 ];
 
 
-const ALL_FUNDS = [...LOW_MIN, ...HIGH_MIN];
-/** Schemes open now (rows that name several schemes count each one; "coming soon" excluded). */
-export const FUND_COUNT = ALL_FUNDS.filter((f) => !f.upcoming).reduce((n, f) => n + (f.count ?? 1), 0);
-/** Fund houses and managers with at least one scheme on the list. */
+// The public list is retail schemes only (see the note above HIGH_MIN).
+const ALL_FUNDS = [...LOW_MIN];
+const countSchemes = (rows: Fund[]) => rows.filter((f) => !f.upcoming).reduce((n, f) => n + (f.count ?? 1), 0);
+/** Retail schemes open now (rows that name several schemes count each one; "coming soon" excluded). */
+export const FUND_COUNT = countSchemes(ALL_FUNDS);
+/** Fund houses with at least one retail scheme on the list. */
 export const HOUSE_COUNT = new Set(ALL_FUNDS.map((f) => f.house)).size;
 
-/** Rows with their own fact page. */
+/** Factual register of restricted schemes and AIFs (/gift-city-aif-list). */
+export const REGISTER = HIGH_MIN;
+export const REGISTER_COUNT = countSchemes(REGISTER);
+export const REGISTER_MANAGERS = new Set(REGISTER.map((f) => f.house)).size;
+export const REGISTER_PATH = "/gift-city-aif-list";
+/** Type as stated in the entry's own facts, never inferred. */
+export const registerType = (f: Fund) =>
+  /category iii aif/i.test(f.invests) ? "Category III AIF" : /restricted/i.test(f.invests + f.scheme) ? "Restricted scheme" : "Not published";
+/** IFSCA registration number, only where the source states it. */
+export const registerNumber = (f: Fund) => (JSON.stringify(f).match(/IFSC\/AIF\d\/[\d-]+\/\d+/) || [""])[0];
+
+/** Rows with their own fact page (retail only). */
 export const FUND_PAGES = ALL_FUNDS.filter((f): f is Fund & { slug: string } => !!f.slug);
 export const fundPath = (f: Fund) => (f.slug ? `/gift-city-fund/${f.slug}` : undefined);
 export const fundName = (f: Fund) => f.short ?? f.scheme;
@@ -86,7 +104,6 @@ export const HOUSE_PAGES: Record<string, string> = {
   DSP: "/dsp-gift-city-funds",
   Edelweiss: "/edelweiss-gift-city-funds",
   HDFC: "/hdfc-gift-city-funds",
-  "Mirae Asset": "/mirae-asset-gift-city-funds",
   "PPFAS (Parag Parikh)": "/parag-parikh-gift-city-fund",
   Tata: "/tata-gift-city-fund",
 };
