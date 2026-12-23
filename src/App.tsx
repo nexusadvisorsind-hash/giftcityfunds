@@ -75,6 +75,11 @@ const WhatIsAif = lazyPage(() => import("./pages/WhatIsAif"));
 const AifMinimumInvestment = lazyPage(() => import("./pages/AifMinimumInvestment"));
 const AifTaxation = lazyPage(() => import("./pages/AifTaxation"));
 const AifRegister = lazyPage(() => import("./pages/AifRegister"));
+const InvestorJourney = lazyPage(() => import("./pages/InvestorJourney"));
+const SourcesMethod = lazyPage(() => import("./pages/SourcesMethod"));
+const HowToChooseFund = lazyPage(() => import("./pages/HowToChooseFund"));
+const PracticeRunPage = lazyPage(() => import("./pages/PracticeRunPage"));
+const FundCheckerPage = lazyPage(() => import("./pages/FundCheckerPage"));
 const GiftCityPms = lazyPage(() => import("./pages/GiftCityPms"));
 const GiftCityFeederFunds = lazyPage(() => import("./pages/GiftCityFeederFunds"));
 const MinimumInvestment = lazyPage(() => import("./pages/MinimumInvestment"));
@@ -150,6 +155,11 @@ const PAGE_FOR_PATH: Record<string, LazyPage> = {
   "/aif-minimum-investment": AifMinimumInvestment,
   "/aif-taxation": AifTaxation,
   "/gift-city-aif-list": AifRegister,
+  "/gift-city-investor-journey": InvestorJourney,
+  "/sources-and-method": SourcesMethod,
+  "/how-to-choose-a-gift-city-fund": HowToChooseFund,
+  "/gift-city-practice-run": PracticeRunPage,
+  "/gift-city-fund-checklist": FundCheckerPage,
   "/gift-city-pms": GiftCityPms,
   "/gift-city-feeder-funds": GiftCityFeederFunds,
   "/gift-city-minimum-investment": MinimumInvestment,
@@ -258,6 +268,11 @@ const App = ({ ssrUrl, helmetContext }: AppProps = {}) => (
               <Route path="/aif-minimum-investment" element={<AifMinimumInvestment />} />
               <Route path="/aif-taxation" element={<AifTaxation />} />
               <Route path="/gift-city-aif-list" element={<AifRegister />} />
+              <Route path="/gift-city-investor-journey" element={<InvestorJourney />} />
+              <Route path="/sources-and-method" element={<SourcesMethod />} />
+              <Route path="/how-to-choose-a-gift-city-fund" element={<HowToChooseFund />} />
+              <Route path="/gift-city-practice-run" element={<PracticeRunPage />} />
+              <Route path="/gift-city-fund-checklist" element={<FundCheckerPage />} />
               <Route path="/gift-city-pms" element={<GiftCityPms />} />
               <Route path="/gift-city-feeder-funds" element={<GiftCityFeederFunds />} />
               <Route path="/gift-city-minimum-investment" element={<MinimumInvestment />} />
