@@ -36,8 +36,6 @@ const GiftCityNumbers = lazyPage(() => import("./pages/GiftCityNumbers"));
 const UsdInrCalculator = lazyPage(() => import("./pages/UsdInrCalculator"));
 const HousePpfas = lazyPage(() => import("./pages/houses/Ppfas"));
 const HouseHdfc = lazyPage(() => import("./pages/houses/Hdfc"));
-const HouseDsp = lazyPage(() => import("./pages/houses/Dsp"));
-const HouseTata = lazyPage(() => import("./pages/houses/Tata"));
 const HouseAbsl = lazyPage(() => import("./pages/houses/Absl"));
 const HouseEdelweiss = lazyPage(() => import("./pages/houses/Edelweiss"));
 const FundDetail = lazyPage(() => import("./pages/FundDetail"));
@@ -61,7 +59,6 @@ const ProsAndCons = lazyPage(() => import("./pages/ProsAndCons"));
 const WhatIsIfsca = lazyPage(() => import("./pages/WhatIsIfsca"));
 const UsStocksEtfs = lazyPage(() => import("./pages/UsStocksEtfs"));
 const Glossary = lazyPage(() => import("./pages/Glossary"));
-const RouteChecker = lazyPage(() => import("./pages/RouteChecker"));
 const GiftCityVsSingaporeDubai = lazyPage(() => import("./pages/GiftCityVsSingaporeDubai"));
 const GiftCityMarkets = lazyPage(() => import("./pages/GiftCityMarkets"));
 const FamilyOfficeFpi = lazyPage(() => import("./pages/FamilyOfficeFpi"));
@@ -120,8 +117,6 @@ const PAGE_FOR_PATH: Record<string, LazyPage> = {
   "/usd-vs-inr-calculator": UsdInrCalculator,
   "/parag-parikh-gift-city-fund": HousePpfas,
   "/hdfc-gift-city-funds": HouseHdfc,
-  "/dsp-gift-city-funds": HouseDsp,
-  "/tata-gift-city-fund": HouseTata,
   "/aditya-birla-sun-life-gift-city-funds": HouseAbsl,
   "/edelweiss-gift-city-funds": HouseEdelweiss,
   "/gift-city-outbound-funds": OutboundFunds,
@@ -144,7 +139,6 @@ const PAGE_FOR_PATH: Record<string, LazyPage> = {
   "/what-is-ifsca": WhatIsIfsca,
   "/gift-city-us-stocks-etfs": UsStocksEtfs,
   "/gift-city-glossary": Glossary,
-  "/gift-city-route-checker": RouteChecker,
   "/gift-city-vs-singapore-dubai": GiftCityVsSingaporeDubai,
   "/gift-city-markets-gift-nifty": GiftCityMarkets,
   "/gift-city-family-office-fpi": FamilyOfficeFpi,
@@ -238,7 +232,6 @@ const App = ({ ssrUrl, helmetContext }: AppProps = {}) => (
               <Route path="/gift-city-us-stocks-etfs" element={<UsStocksEtfs />} />
               <Route path="/tcs-on-foreign-remittance" element={<Navigate to="/insights/lrs-tcs-gift-city" replace />} />
               <Route path="/gift-city-glossary" element={<Glossary />} />
-              <Route path="/gift-city-route-checker" element={<RouteChecker />} />
               <Route path="/gift-city-funds-for-uae-nris" element={<NriUae />} />
               <Route path="/gift-city-funds-for-gulf-nris" element={<NriGulf />} />
               <Route path="/gift-city-fund-compare" element={<FundCompare />} />
@@ -246,8 +239,6 @@ const App = ({ ssrUrl, helmetContext }: AppProps = {}) => (
               <Route path="/usd-vs-inr-calculator" element={<UsdInrCalculator />} />
               <Route path="/parag-parikh-gift-city-fund" element={<HousePpfas />} />
               <Route path="/hdfc-gift-city-funds" element={<HouseHdfc />} />
-              <Route path="/dsp-gift-city-funds" element={<HouseDsp />} />
-              <Route path="/tata-gift-city-fund" element={<HouseTata />} />
               <Route path="/aditya-birla-sun-life-gift-city-funds" element={<HouseAbsl />} />
               <Route path="/edelweiss-gift-city-funds" element={<HouseEdelweiss />} />
               <Route path="/gift-city-outbound-funds" element={<OutboundFunds />} />
