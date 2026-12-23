@@ -101,9 +101,7 @@ export const isRetail = (f: Fund) => LOW_MIN.includes(f);
 /** Fund houses with their own page on this site. */
 export const HOUSE_PAGES: Record<string, string> = {
   "Aditya Birla Sun Life": "/aditya-birla-sun-life-gift-city-funds",
-  DSP: "/dsp-gift-city-funds",
   Edelweiss: "/edelweiss-gift-city-funds",
   HDFC: "/hdfc-gift-city-funds",
   "PPFAS (Parag Parikh)": "/parag-parikh-gift-city-fund",
-  Tata: "/tata-gift-city-fund",
 };
