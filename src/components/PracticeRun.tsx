@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { Check } from "lucide-react";
+import { Check, Info, Lock } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import {
   COUNTRIES, COUNTRY_ORDER, INCOME_BANDS, SLABS, SURCHARGE, TAX_DISCLAIMER,
@@ -48,7 +48,6 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
   const [amt, setAmt] = useState(5000);
   const [amtInr, setAmtInr] = useState<number | null>(null);
   const [fund, setFund] = useState<SampleFund | null>(null);
-  const [docs, setDocs] = useState<Record<string, boolean>>({});
   const [a2, setA2] = useState(false);
   const [other, setOther] = useState(0);
   const [buyRate, setBuyRate] = useState(RATE);
@@ -66,7 +65,7 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
   useEffect(() => {
     if (!startAtTax) return;
     setCountry("india"); setCur("inr"); setDir("out"); setAmt(5000);
-    setFund(sampleFundsFor("india", "out", 5000)[0]); setDocs({ all: true }); setA2(true); setI(6);
+    setFund(sampleFundsFor("india", "out", 5000)[0]); setA2(true); setI(6);
   }, [startAtTax]);
 
   const go = (n: number) => {
@@ -80,14 +79,15 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
   const tcs = tcsFor(amt * buyRate, other);
   const tax = indiaTax({ buyUsd: amt, sellUsd: sellUsd ?? amt, buyRate, sellRate, months, slab, band });
   const fundPays = fund?.taxBy === "fund";
-  const docList = res ? ["Passport", "PAN card", "Address proof", "Recent photo"] : ["Passport", "Overseas address proof", "Recent photo", "Tax Residency Certificate"];
-  const docsReady = docList.every((d) => docs[d] || docs.all);
+  const docList = res
+    ? ["Passport", "PAN card", "Address proof (e.g. a utility bill)", "Recent photo"]
+    : ["Passport", "Proof of your address abroad", "Recent photo", "Tax Residency Certificate (from your country's tax office)"];
   const yearly = C?.yearly ?? [];
 
   const notes: [string, string][] = [
     ["Your route", res ? "Resident Indian. Money goes from your Indian bank under LRS; limit USD 250,000 a year." : C ? `Living in ${C.name}. Money goes from your overseas account; no LRS and no TCS.` : ""],
     ["Your sample fund", fund ? `${fund.name}, ${fund.dir.toLowerCase()}, ${usd(amt)}. ${realN} real funds on our list accept you at this amount.` : ""],
-    ["KYC", res ? "Passport or PAN, address proof, photo, FATCA/CRS form. About 1–5 days." : "Passport, overseas address proof, photo, FATCA/CRS form, Tax Residency Certificate. About 1–5 days."],
+    ["KYC", res ? "Passport or PAN, address proof, a photo and a short form saying where you pay tax. Usually 1–5 days." : "Passport, proof of your address abroad, a photo, a short form saying where you pay tax, and a Tax Residency Certificate. Usually 1–5 days."],
     ["Money sent", res ? `${inr(amt * buyRate)} plus TCS ${inr(tcs.tcs)}, credited back in your return. Form A2 at your bank.` : `${usd(amt)} by bank transfer; arrives in 1–3 working days.`],
     ["Units", `${(amt / SAMPLE_NAV).toLocaleString("en-US", { maximumFractionDigits: 2 })} units at a sample NAV of USD ${SAMPLE_NAV.toFixed(2)}.`],
     ["Every year", yearly.join(" ")],
@@ -128,7 +128,7 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
       <p className={`${lab} mt-5`} id="pr-country">Where do you live for tax?</p>
       <div className="flex flex-wrap gap-2" role="group" aria-labelledby="pr-country">
         {COUNTRY_ORDER.map((k) => (
-          <button key={k} type="button" aria-pressed={country === k} className={chip(country === k)} onClick={() => { setCountry(k); setCur(k === "india" ? "inr" : "usd"); setDir(null); setFund(null); setDocs({}); setA2(false); }}>
+          <button key={k} type="button" aria-pressed={country === k} className={chip(country === k)} onClick={() => { setCountry(k); setCur(k === "india" ? "inr" : "usd"); setDir(null); setFund(null); setA2(false); }}>
             {COUNTRIES[k].name}{COUNTRIES[k].sub && <span className="font-normal"> · {COUNTRIES[k].sub}</span>}
           </button>
         ))}
@@ -195,26 +195,36 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
 
   if (i === 2) body = (
     <>
-      <h3 className="font-heading text-[27px] font-bold leading-tight tracking-tight text-primary">Fill the fund house's KYC form</h3>
-      <p className="mt-2 mb-4 font-body text-[15.5px] text-foreground-muted">Each fund house runs its own KYC; an Indian mutual fund KYC is not automatically accepted. Here's what the form looks like.</p>
-      <span className={sampleTag}>Sample details are filled in. Please don't type real ID numbers.</span>
-      <div className="mt-4 grid gap-3 rounded-2xl border border-dashed border-[#c8d2e4] bg-[#f6f8fc] p-4 sm:grid-cols-2">
-        {[["Name as on passport", `${name || "Riya"} Sample`], ["Date of birth", "01 Jan 1985"], ["Passport number", "S0000000"], [res ? "PAN" : "PAN, if the fund asks", "ABCDE0000Z"], ["Tax residence (FATCA/CRS)", C?.name ?? ""], ["US person?", country === "us" ? "Yes" : "No"]].map(([l, v]) => (
-          <div key={l}><span className="mb-1 block font-body text-xs font-semibold text-foreground-muted">{l}</span><input className={`${input} py-2.5 text-sm`} defaultValue={v} aria-label={`${l} (sample)`} /></div>
+      <h3 className="font-heading text-[27px] font-bold leading-tight tracking-tight text-primary">Show who you are (KYC)</h3>
+      <p className="mt-2 mb-4 font-body text-[15.5px] text-foreground-muted">KYC means "Know Your Customer". Before you invest, the fund house checks who you are and which country you pay tax in. Each GIFT City fund house does its own check, so your Indian mutual fund KYC usually can't be reused.</p>
+      <p className={`${note} flex items-start gap-2`}><Lock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden /><span><b>Practice only.</b> The details below are made up and locked, so you can't type here. No real ID number is asked for or saved.</span></p>
+      <dl className="mt-4 grid gap-3 rounded-2xl border border-dashed border-[#c8d2e4] bg-[#f6f8fc] p-4 sm:grid-cols-2">
+        {[
+          ["Full name, as on your passport", "Sample Investor"],
+          ["Date of birth", "01 Jan 1990"],
+          ["Passport number", "X0000000 (sample)"],
+          [res ? "PAN (Indian tax number)" : "PAN, only if the fund asks", "XXXXX0000X (sample)"],
+          ["Country where you pay tax", C?.name ?? "—"],
+          ["US citizen or US tax resident?", country === "us" ? "Yes" : "No"],
+        ].map(([l, v]) => (
+          <div key={l}>
+            <dt className="mb-1 font-body text-xs font-semibold text-foreground-muted">{l}</dt>
+            <dd className="flex items-center justify-between gap-2 rounded-xl border-[1.5px] border-border bg-white px-3.5 py-2.5 font-body text-sm text-primary"><span>{v}</span><Lock className="h-3.5 w-3.5 shrink-0 text-foreground-muted" aria-label="Locked sample value" /></dd>
+          </div>
         ))}
-      </div>
-      <p className={`${lab} mt-5`}>Upload documents <span className="font-normal text-foreground-muted">(tap each to mark it ready)</span></p>
-      <div className="grid gap-2.5 sm:grid-cols-2">
-        {docList.map((d) => {
-          const on = !!docs[d] || !!docs.all;
-          return (
-            <button key={d} type="button" aria-pressed={on} onClick={() => setDocs((p) => ({ ...p, [d]: !p[d] }))} className={`flex items-center gap-2.5 rounded-xl border-[1.5px] px-3 py-3 text-left font-body text-sm font-semibold ${on ? "border-[#0f7a4a] text-[#0f7a4a]" : "border-border text-primary"}`}>
-              <span className={`flex h-[22px] w-[22px] items-center justify-center rounded-md border-2 ${on ? "border-[#0f7a4a] bg-[#0f7a4a]" : "border-border"}`} aria-hidden>{on && <Check className="h-3.5 w-3.5 text-white" strokeWidth={3} />}</span>{d}
-            </button>
-          );
-        })}
-      </div>
-      <Foot green label={docsReady ? "Submit practice KYC" : `${docList.filter((d) => docs[d]).length} of ${docList.length} documents ready`} disabled={!docsReady} />
+      </dl>
+      <p className={help}>"Country where you pay tax" and "US citizen" come from a short tax form every fund asks for (called FATCA/CRS).</p>
+      <p className={`${lab} mt-5`}>Documents <span className="font-normal text-foreground-muted">(sample files already attached for you)</span></p>
+      <ul className="grid gap-2.5 sm:grid-cols-2">
+        {docList.map((d) => (
+          <li key={d} className="flex items-center gap-2.5 rounded-xl border-[1.5px] border-[#0f7a4a] bg-[#f1faf5] px-3 py-3 font-body text-sm font-semibold text-[#0f7a4a]">
+            <span className="flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-md bg-[#0f7a4a]" aria-hidden><Check className="h-3.5 w-3.5 text-white" strokeWidth={3} /></span>
+            <span>{d}<span className="block text-xs font-normal text-[#3d6b54]">Sample file attached</span></span>
+          </li>
+        ))}
+      </ul>
+      <p className={help}>In real life you upload scans or photos of these on the fund house's website or app. Here nothing is uploaded.</p>
+      <Foot green label="Submit practice KYC" />
     </>
   );
 
@@ -331,7 +341,7 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
     </>
   );
 
-  if (i === 7 && C) body = <FinalStep name={name} country={country!} res={res} fundName={fund?.name ?? ""} amt={amt} realN={realN} notes={notes} onRestart={() => { setI(0); setFund(null); setDir(null); setDocs({}); setA2(false); setSellUsd(null); }} />;
+  if (i === 7 && C) body = <FinalStep name={name} country={country!} res={res} fundName={fund?.name ?? ""} amt={amt} realN={realN} notes={notes} onRestart={() => { setI(0); setFund(null); setDir(null); setA2(false); setSellUsd(null); }} />;
 
   return (
     <div ref={top} className="scroll-mt-20" style={{ ["--c" as string]: accent }}>
@@ -350,6 +360,7 @@ const PracticeRun = ({ startAtTax = false, onClose }: { startAtTax?: boolean; on
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1.45fr)_minmax(300px,1fr)]">
         <div>
           <div className={card} aria-live="polite">
+            <p className="mb-4 flex items-start gap-2 rounded-xl border border-[#f0d9a6] bg-[#fff8e6] px-3.5 py-2.5 font-body text-[13px] leading-snug text-[#6b4a0c]"><Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden /><span><b>Sample journey, for education only.</b> The funds, numbers and details here are examples. This is not a real investment, an offer or advice.</span></p>
             <p className="mb-1.5 font-body text-[13px] font-semibold" style={{ color: i === 7 ? "#0f7a4a" : accent }}>{i < 7 ? `Stop ${i + 1} · ${STOPS[i]}` : "Practice complete"}</p>
             {body}
             {i >= 6 && <p className="mt-6 border-t border-border pt-4 font-body text-xs leading-relaxed text-foreground-muted"><b>{TAX_DISCLAIMER.split(".")[0]}.</b>{TAX_DISCLAIMER.slice(TAX_DISCLAIMER.indexOf(".") + 1)}</p>}
@@ -372,6 +383,7 @@ function FinalStep({ name, country, res, fundName, amt, realN, notes, onRestart 
   const [consent, setConsent] = useState(false);
   const [err, setErr] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
+  const [mailed, setMailed] = useState(false);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -384,10 +396,11 @@ function FinalStep({ name, country, res, fundName, amt, realN, notes, onRestart 
     try {
       const { supabase } = await import("@/integrations/supabase/client");
       const message = [`Practice run journey (sent from the home page). Prefers: ${channel === "whatsapp" ? "WhatsApp" : "email"}.`, ...notes.map(([h, d]) => `${h}: ${d}`)].join("\n");
-      const { error } = await supabase.functions.invoke("submit-contact-form", {
-        body: { name: full.trim(), email: email.trim(), phone: tel, whatsapp: channel === "whatsapp" ? tel : "", country: C.name, investorType: res ? "Resident Indian" : "NRI / foreign investor", message, consentResponse: true, consentUpdates: false, consentNoticeVersion: "2026-12-24" },
+      const { data, error } = await supabase.functions.invoke("submit-contact-form", {
+        body: { name: full.trim(), email: email.trim(), phone: tel, whatsapp: channel === "whatsapp" ? tel : "", country: C.name, investorType: res ? "Resident Indian" : "NRI / foreign investor", message, consentResponse: true, consentUpdates: false, consentNoticeVersion: "2026-12-24", source: "practice_run", journey: notes },
       });
       if (error) throw error;
+      setMailed(!!data?.mail?.client);
       trackEvent("generate_lead", { form: "practice_run", channel, region: country });
       setState("done");
     } catch (x) {
@@ -416,7 +429,10 @@ function FinalStep({ name, country, res, fundName, amt, realN, notes, onRestart 
           <p className="mt-4 font-body text-xs text-[#8ea0c6]">Anup Vatyani, AMFI-registered Mutual Fund Distributor, ARN 106715.</p>
         </div>
         {state === "done" ? (
-          <p className="self-center rounded-2xl bg-[#e7f6ee] p-5 font-body text-[15px] leading-relaxed text-[#0f5a37]" role="status"><b>Done, {full.split(" ")[0]}.</b> Anup will send your journey on {channel === "whatsapp" ? "WhatsApp" : "email"} shortly.</p>
+          <div className="self-center rounded-2xl bg-[#e7f6ee] p-5 font-body text-[15px] leading-relaxed text-[#0f5a37]" role="status">
+            <p><b>Done, {full.split(" ")[0]}.</b> {mailed ? <>Your journey PDF is on its way to <b>{email.trim()}</b> from info@giftcityfunds.in. Please check your spam folder if you don't see it in a few minutes.</> : <>Anup will send your journey on {channel === "whatsapp" ? "WhatsApp" : "email"} shortly.</>}</p>
+            <a href={`https://wa.me/919537533533?text=${encodeURIComponent(`Hi Anup, I'm ${full.trim()}. I just finished the GIFT City practice run. Please send my sample journey on WhatsApp.`)}`} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("whatsapp_click", { from: "practice_run_done" })} className="mt-3 inline-flex items-center gap-2 rounded-xl bg-[#15803d] px-4 py-2.5 font-semibold text-white hover:bg-[#166534]">Get it on WhatsApp too</a>
+          </div>
         ) : (
           <form onSubmit={submit} noValidate>
             <div className="mb-3 grid grid-cols-2 gap-2" role="group" aria-label="Send my journey by">
