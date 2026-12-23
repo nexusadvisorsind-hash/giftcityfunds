@@ -13,7 +13,7 @@ const personSchema = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "url": "https://giftcityfunds.in/about",
-  "dateModified": "2026-10-09",
+  "dateModified": "2026-12-21T12:00:00+05:30",
   "mainEntity": {
   "@type": "Person",
   "@id": "https://giftcityfunds.in/about#anup-vatyani",

@@ -119,7 +119,7 @@ const COUNTRIES: Country[] = [
     name: "Australia",
     summary: "Australian residents are taxed on worldwide income, including capital gains, and claim credit for tax paid abroad.",
     tax: [
-      "Gains and distributions from a GIFT City fund are generally taxable in Australia; individuals may get a capital gains discount on assets held for more than 12 months.",
+      "Gains and distributions from a GIFT City fund are generally taxable in Australia. Today, Australian resident individuals can reduce a capital gain by 50% on assets held for at least 12 months.", "The May 2026 Federal Budget announced that from 1 July 2027 the 50% discount will be replaced by inflation indexation with a 30% minimum tax on gains; gains accrued before that date keep the 50% discount. Check whether the change has been enacted.",
       "Tax paid in India can usually be claimed as a foreign income tax offset; India and Australia have a tax treaty.",
       "Rules for foreign funds can be complex; keep records in AUD and take advice.",
     ],
@@ -147,9 +147,10 @@ const NriGuide = () => (
     description="GIFT City funds for NRIs: invest in USD with no LRS, minimums from USD 500, documents, and tax rules for the UAE, Gulf, UK, US, Canada, Singapore and Australia."
     crumb="GIFT City Funds for NRIs"
     datePublished="2026-10-09"
-    dateModified="2026-11-28"
+    dateModified="2026-12-21"
+    reviewed="Tax facts checked December 2026"
     faqs={faqs}
-    sources={["ifscaDirectory", "irs8621", "uaeTax", "hmrcOffshore", "ukFig", "craT1135", "irasOverseas", "incomeTax"]}
+    sources={["ifscaDirectory", "irs8621", "uaeTax", "hmrcOffshore", "ukFig", "craT1135", "irasOverseas", "atoCgtDiscount", "ausBudgetCgt", "itResidency", "incomeTax"]}
   >
     <p className={p}>
       <strong className="text-primary">The short answer.</strong> As an NRI you can invest in GIFT City funds <strong className="text-primary">directly in US Dollars</strong> from your bank account abroad. There is no LRS limit, no TCS and no rupee conversion, and redemptions come back to you in dollars. Some retail funds start at <strong className="text-primary">USD 500</strong>. What changes from country to country is whether the fund accepts you, and how your home country taxes the investment. Both are covered below.

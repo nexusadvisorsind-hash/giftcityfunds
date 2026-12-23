@@ -27,7 +27,7 @@ const articleSchema = {
 const WhatIsGiftCity = () => (
   <>
     <SEO
-      title="GIFT City Full Form & Meaning: What Is GIFT IFSC? (2026)"
+      title="What Is GIFT City? Full Form, Location & What It Means for You"
       description="GIFT City full form: Gujarat International Finance Tec-City. What GIFT City and GIFT IFSC are, how IFSCA regulates them, and what that means for investors."
       canonical="https://giftcityfunds.in/what-is-gift-city"
       schema={articleSchema}

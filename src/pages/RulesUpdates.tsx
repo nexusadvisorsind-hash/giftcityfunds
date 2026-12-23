@@ -107,7 +107,7 @@ const RulesUpdates = () => (
   <GuidePage
     path="/gift-city-rules-updates"
     headline="GIFT City Rule Changes: What's New for Investors (2026)"
-    seoTitle="GIFT City New Rules 2026: IFSCA, RBI, SEBI & Tax Changes"
+    seoTitle="GIFT City Rule Changes 2026: What's New for NRIs & Residents"
     description="A dated log of IFSCA, RBI, SEBI and tax changes that affect GIFT City investors, with what each one means for NRIs and resident Indians. Reviewed monthly."
     crumb="Rule Changes"
     datePublished="2026-10-09"

@@ -18,8 +18,8 @@ const WhatIsIfsca = () => (
   <GuidePage
     path="/what-is-ifsca"
     headline="What Is IFSCA? GIFT City's Unified Financial Regulator"
-    seoTitle="IFSCA GIFT City: What Is IFSCA? Full Form, Meaning & Role"
-    description="IFSCA full form and meaning: GIFT City's single regulator, set up in 2020, the RBI, SEBI, IRDAI and PFRDA powers it took over, and how to check a fund manager."
+    seoTitle="IFSCA Full Form & Meaning: What IFSCA Regulates in GIFT City"
+    description="IFSCA is the International Financial Services Centres Authority, GIFT City's single regulator since 2020. What it does and how to check a fund."
     crumb="What Is IFSCA"
     datePublished="2026-10-08"
     dateModified="2026-12-11"

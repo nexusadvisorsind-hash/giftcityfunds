@@ -1,13 +1,15 @@
 import { Link } from "react-router-dom";
 import { GuidePage, h2, p, a, ul, table, th, td, type Faq } from "@/components/GuidePage";
 import { FlowSteps } from "@/components/Diagrams";
+import { AifNotice } from "@/components/AifNotice";
 
 const faqs: Faq[] = [
   { q: "What is a GIFT City restricted scheme?", a: "A restricted scheme is the IFSCA scheme type used by most GIFT City AIFs. It is open only to accredited or high-ticket investors, commonly with a USD 150,000 minimum, and its placement memorandum is filed with IFSCA." },
   { q: "What is a GIFT City AIF?", a: "A GIFT City AIF is an alternative investment fund set up in GIFT IFSC under IFSCA's fund management regulations, usually as a restricted scheme or a venture capital scheme. It pools money from eligible investors for strategies such as private credit, long-short equity or start-up investing, mostly in US Dollars." },
-  { q: "What is the minimum investment in a GIFT City AIF?", a: "Commonly USD 150,000 per investor for restricted schemes, with exemptions for accredited investors. Venture capital schemes also have high minimums. The scheme's placement memorandum states the exact figure." },
+  { q: "What is the minimum investment in a GIFT City AIF?", a: "Commonly USD 150,000 per investor for restricted schemes, with exemptions for accredited investors. Venture capital schemes need at least USD 250,000 and can have no more than 50 investors. The scheme's placement memorandum states the exact figure." },
   { q: "Are GIFT City AIFs Category I, II or III?", a: "No. Category I, II and III are SEBI's classes for domestic AIFs. IFSCA uses scheme types instead (venture capital and restricted schemes). A GIFT City AIF may follow a strategy similar to a SEBI category, but it is regulated differently." },
   { q: "Can resident Indians invest in a GIFT City AIF?", a: "Yes, under LRS, if the scheme accepts them and they meet the minimum. The investment counts towards the USD 250,000 annual LRS limit and attracts 20% TCS above ₹10 lakh a year, which is claimed back in the return." },
+  { q: "Is there a list of GIFT City AIFs?", a: "AIFs in GIFT City can be offered only by private placement, so this site does not publish a list of them or name individual schemes. To check that a fund manager is registered, search the IFSCA directory of regulated entities." },
   { q: "What should I check before investing in a GIFT City AIF?", a: "The Fund Management Entity's IFSCA registration, the strategy, lock-in and exit terms, fees including any performance fee, how often valuations are reported, and the tax treatment in India and your country of residence." },
 ];
 
@@ -15,12 +17,16 @@ const GiftCityAif = () => (
   <GuidePage
     path="/gift-city-aif"
     headline="GIFT City AIF: Alternative Investment Funds in GIFT IFSC Explained"
-    seoTitle="GIFT City AIF Minimum Investment: USD 150,000 & Who Is Exempt"
-    description="GIFT City AIF minimum investment is commonly USD 150,000. See who is exempt, restricted vs venture capital schemes, and how GIFT City AIFs differ from SEBI AIFs."
+    seoTitle="GIFT City AIF: Minimum Investment, Who Is Exempt & How It Works"
+    description="GIFT City AIFs usually need USD 150,000, but some investors are exempt. See who, the main scheme types, lock-ins and how they differ from SEBI AIFs."
     crumb="GIFT City AIF"
     datePublished="2026-10-09"
+    dateModified="2026-12-21"
+    reviewed="Last reviewed December 2026"
+    notice={AifNotice}
+    hideContact
     faqs={faqs}
-    sources={["ifsca", "ifscaDirectory", "rbiLrs", "sebi"]}
+    sources={["ifscaFmRegsText", "ifscaDirectory", "rbiLrs", "sebiAifRegs"]}
   >
     <p className={p}>
       <strong className="text-primary">The short answer.</strong> An alternative investment fund (AIF) in GIFT City is a pooled fund for strategies outside ordinary mutual funds, such as private credit, long-short equity or venture capital. It is set up under the IFSCA (Fund Management) Regulations, 2025, usually as a <strong className="text-primary">restricted scheme</strong> with a minimum of about <strong className="text-primary">USD 150,000</strong>, and invests mostly in US Dollars. It suits experienced investors with large amounts who can accept lock-ins.
@@ -35,12 +41,17 @@ const GiftCityAif = () => (
           <tr><td className={th}>Classification</td><td className={td}>Venture capital scheme or restricted scheme</td><td className={td}>Category I, II or III</td></tr>
           <tr><td className={th}>Currency</td><td className={td}>Usually USD</td><td className={td}>INR</td></tr>
           <tr><td className={th}>Typical minimum</td><td className={td}>USD 150,000 (accredited investors may be exempt)</td><td className={td}>₹1 crore</td></tr>
-          <tr><td className={th}>Minimum fund size</td><td className={td}>USD 3 million (reduced from USD 5 million in 2025)</td><td className={td}>Set by SEBI per category</td></tr>
+          <tr><td className={th}>Minimum fund size</td><td className={td}>USD 3 million (reduced from USD 5 million in 2025)</td><td className={td}>₹20 crore per scheme</td></tr>
           <tr><td className={th}>Can invest abroad</td><td className={td}>Yes, freely</td><td className={td}>Within SEBI's overseas limits</td></tr>
           <tr><td className={th}>Resident Indians invest via</td><td className={td}>LRS (with TCS above ₹10 lakh)</td><td className={td}>Rupee payment</td></tr>
         </tbody>
       </table>
     </div>
+
+    <h2 className={h2}>Is there a list of GIFT City AIFs?</h2>
+    <p className={p}>
+      An AIF in GIFT City is offered only by private placement, to eligible investors, so this site does not publish a GIFT City AIF list or name individual schemes. To check that a fund management entity is registered, search the <a href="https://ifsca.gov.in/DirectoryList" target="_blank" rel="noopener noreferrer" className={a}>IFSCA directory of regulated entities</a>. GIFT City AIF tax benefits are covered in <Link to="/aif-taxation" className={a}>AIF taxation</Link>.
+    </p>
 
     <h2 className={h2}>Common GIFT City AIF strategies</h2>
     <ul className={ul}>
@@ -63,7 +74,7 @@ const GiftCityAif = () => (
       ]}
     />
     <p className={p}>
-      Compare with <Link to="/gift-city-pms" className={a}>GIFT City PMS</Link>, <Link to="/gift-city-feeder-funds" className={a}>feeder funds</Link> and the full list of <Link to="/gift-city-minimum-investment" className={a}>minimum investment amounts</Link>.
+      New to AIFs? Start with <Link to="/what-is-aif" className={a}>what an AIF is</Link>, then <Link to="/aif-minimum-investment" className={a}>AIF minimum investment</Link> and <Link to="/aif-taxation" className={a}>AIF taxation</Link>. Compare with <Link to="/gift-city-pms" className={a}>GIFT City PMS</Link>, <Link to="/gift-city-feeder-funds" className={a}>feeder funds</Link> and the full list of <Link to="/gift-city-minimum-investment" className={a}>minimum investment amounts</Link>.
     </p>
   </GuidePage>
 );

@@ -23,7 +23,7 @@ const GiftCityNews = () => (
   <GuidePage
     path="/gift-city-news"
     headline="GIFT City News: Latest Updates for Investors"
-    seoTitle="GIFT City News Today: Latest Updates for NRIs & Investors"
+    seoTitle="GIFT City News: New Funds, IFSCA Rules & Bank Updates, Dated"
     description="Latest GIFT City news for investors: new funds, IFSCA decisions, banking and market updates, each dated, in plain English and linked to its source."
     crumb="GIFT City News"
     datePublished="2026-10-20"

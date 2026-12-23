@@ -12,6 +12,8 @@ const NriUae = () => (
     seoTitle="GIFT City Funds for UAE NRIs: Invest from Dubai, Tax & Funds"
     description="How UAE NRIs invest in GIFT City funds from Dubai or Abu Dhabi: which funds accept UAE residents, no UAE personal tax, the deemed-resident rule, TRC and documents."
     datePublished="2026-10-26"
+    dateModified="2026-12-21"
+    reviewed="Tax facts checked December 2026"
     intro={<>NRIs living in the UAE can invest in GIFT City funds <strong className="text-primary">directly in US Dollars</strong> from a UAE bank account, with no LRS and no TCS. The dirham is pegged to the dollar and the UAE does not levy personal income tax on individuals' investment income, so the India-side rules decide most of the outcome. The one rule to watch is India's <strong className="text-primary">deemed-resident test</strong> for people with large Indian income.</>}
     facts={[
       ["Currency", "UAE dirham, pegged at AED 3.6725 to USD 1. Most GIFT City funds are in USD."],
@@ -42,7 +44,7 @@ const NriUae = () => (
         </p>
         <h3 className={h3}>The deemed-resident rule for UAE NRIs</h3>
         <p className={p}>
-          Under Section 6(1A) of India's Income-tax Act, an Indian citizen whose income other than foreign-source income exceeds ₹15 lakh is deemed resident in India if they are not liable to tax in any other country because of domicile or residence. Because the UAE has no personal income tax, UAE-based NRIs with substantial Indian income should check this every year. Deemed residents are treated as Resident but Not Ordinarily Resident (RNOR).
+          Under Section 6(7) of India's Income-tax Act, 2025 (Section 6(1A) of the 1961 Act until 31 March 2026), an Indian citizen whose income other than foreign-source income exceeds ₹15 lakh is deemed resident in India if they are not liable to tax in any other country because of domicile or residence. Because the UAE has no personal income tax, UAE-based NRIs with substantial Indian income should check this every year. Deemed residents are treated as Resident but Not Ordinarily Resident (RNOR).
         </p>
       </>
     }

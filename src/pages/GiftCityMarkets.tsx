@@ -20,7 +20,7 @@ const GiftCityMarkets = () => (
   <GuidePage
     path="/gift-city-markets-gift-nifty"
     headline="GIFT Nifty and GIFT City Stock Exchanges Explained: NSE IX, India INX and IIBX"
-    seoTitle="GIFT City Nifty (GIFT Nifty): Trading Hours, NSE IX & Exchanges"
+    seoTitle="GIFT Nifty Explained: Timings, Who Can Trade & the SGX Nifty Move"
     description="GIFT City Nifty (GIFT Nifty) explained: vs SGX Nifty, trading hours, who can trade, and the GIFT City exchanges NSE IX, India INX and IIBX. Facts only, no tips."
     crumb="GIFT Nifty and GIFT City Exchanges"
     datePublished="2026-10-09"
