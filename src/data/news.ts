@@ -10,9 +10,57 @@ export interface NewsItem {
   more?: [string, string]; // related guide on this site
 }
 
-export const NEWS_UPDATED = "11 December 2026";
+export const NEWS_UPDATED = "23 December 2026";
 
 const NEWS_ITEMS: NewsItem[] = [
+  {
+    date: "2026-12-23",
+    title: "ICICI Life launches a US Dollar India-equity fund for NRIs inside a GIFT City insurance plan",
+    summary: "ICICI Life announced the ICICI Life India Leaders Advantage Fund, offered inside its Global Wealth Accelerator unit-linked insurance plan (ULIP) from GIFT City, Business Today reports. Eligible NRIs invest and receive proceeds in US Dollars, while the money is invested in large and mid-sized Indian companies. It is an insurance plan with life cover, not a mutual fund, so its charges and rules differ.",
+    tag: "Insurance",
+    source: { label: "Business Today", url: "https://businesstoday.in/nri/story/icici-life-launches-usd-denominated-equity-fund-for-nris-through-gift-city-575324-2026-12-23" },
+    more: ["/gift-city-insurance", "GIFT City insurance explained"],
+  },
+  {
+    date: "2026-12-17",
+    title: "IFSCA proposes easier demat accounts and a low-cost basic demat account in GIFT City",
+    summary: "IFSCA published a consultation paper proposing simpler demat account opening through broker dealers and a Basic Services Demat Account for individuals with modest holdings in GIFT IFSC. Public comments are open until 7 January 2027; nothing changes until IFSCA issues a final circular.",
+    tag: "Regulation",
+    source: { label: "TaxGuru (IFSCA consultation paper, 17 Dec 2026)", url: "https://taxguru.in/finance/ifsca-proposes-easier-demat-account-opening-cost-basic-demat-accounts.html" },
+    more: ["/gift-city-us-stocks-etfs", "US stocks and ETFs through GIFT City"],
+  },
+  {
+    date: "2026-12-14",
+    title: "HSBC launches a nine-currency Global Money Account at GIFT City",
+    summary: "HSBC launched a multi-currency account from its GIFT City unit that lets eligible customers hold, convert, send and spend nine foreign currencies with one linked Visa debit card, Business Standard reports. Customers need an active HSBC GIFT City current account and must meet the bank's balance criteria.",
+    tag: "Banking",
+    source: { label: "Business Standard", url: "https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html" },
+    more: ["/gift-city-banks-and-business-setup", "GIFT City banks"],
+  },
+  {
+    date: "2026-12-11",
+    title: "IFSCA approves secondary listing of ETFs on GIFT City exchanges",
+    summary: "At its meeting on 11 December 2026, IFSCA approved a framework that lets ETFs already listed in India or abroad also list on a GIFT IFSC stock exchange, after an August consultation. The ETF keeps its home listing and manager; GIFT City becomes an extra place to trade it. Buying such ETFs needs an IFSC broker and demat account.",
+    tag: "Markets",
+    source: { label: "TaxGuru (IFSCA paper citing the 11 Dec 2026 meeting)", url: "https://taxguru.in/finance/ifsca-proposes-easier-demat-account-opening-cost-basic-demat-accounts.html" },
+    more: ["/gift-city-us-stocks-etfs", "US stocks and ETFs through GIFT City"],
+  },
+  {
+    date: "2026-12-11",
+    title: "GIFT City rises to 37th in the Global Financial Centres Index",
+    summary: "GIFT City moved up nine places to 37th in the Global Financial Centres Index (GFCI 40) and ranked 26th for fintech, according to an official statement reported by ANI. The statement said more than 1,430 entities were registered with IFSCA by September 2026 and IFSC banking assets exceeded USD 196.09 billion.",
+    tag: "Markets",
+    source: { label: "The News Mill (ANI)", url: "https://thenewsmill.com/2026/12/gift-city-rises-to-37th-in-global-financial-centres-index/" },
+    more: ["/gift-city-in-numbers", "GIFT City in numbers"],
+  },
+  {
+    date: "2026-12-11",
+    title: "IFSCA drops deal-by-deal approval for Indian firms taking minority stakes in GIFT City intermediaries",
+    summary: "An IFSCA circular dated 11 December 2026 says Indian financial companies investing in GIFT City capital market intermediaries, such as brokers and distributors, no longer need a separate IFSCA approval for each deal if there is no change in control, Cafemutual reports. A change in control still needs prior approval. Nothing changes for fund investors.",
+    tag: "Regulation",
+    source: { label: "Cafemutual", url: "https://cafemutual.com/news/cafe-alt/39576-ifsca-eases-investment-norms-for-gift-city-intermediaries-could-benefit-distribution-businesses" },
+    more: ["/gift-city-rules-updates", "GIFT City rule changes"],
+  },
   {
     date: "2026-12-08",
     title: "Budget 2027-28: GIFT City firms ask for tax certainty on restructuring and MAT relief",
