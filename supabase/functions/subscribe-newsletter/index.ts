@@ -53,12 +53,13 @@ serve(async (req) => {
       const resendKey = Deno.env.get("RESEND_API_KEY");
       if (resendKey) {
         const resend = new Resend(resendKey);
-        await resend.emails.send({
-          from: "GIFT City Funds <onboarding@resend.dev>",
-          to: ["info@giftcityfunds.in"],
-          subject: "New newsletter subscriber",
-          html: `<p><strong>New subscriber:</strong> ${trimmed.replace(/[<>&"']/g, "")}</p><p>Source: ${String(source ?? "n/a").replace(/[<>&"']/g, "")}</p>`,
-        });
+        const html = `<p><strong>New subscriber:</strong> ${trimmed.replace(/[<>&"']/g, "")}</p><p>Source: ${String(source ?? "n/a").replace(/[<>&"']/g, "")}</p>`;
+        const to = (Deno.env.get("ALERT_EMAILS") ?? "info@giftcityfunds.in,nexusadvisors.ind@gmail.com").split(",").map((x) => x.trim()).filter(Boolean);
+        const ok = async (m: Record<string, unknown>) => { try { const r: any = await resend.emails.send(m as any); return !r?.error; } catch { return false; } };
+        // Send from the site's address; if the domain isn't verified yet, fall back to Resend's test sender, one inbox at a time.
+        if (!(await ok({ from: Deno.env.get("MAIL_FROM") ?? "GIFT City Funds <info@giftcityfunds.in>", to, subject: "New newsletter subscriber", html }))) {
+          for (const t of to) await ok({ from: "GIFT City Funds <onboarding@resend.dev>", to: [t], subject: "New newsletter subscriber", html });
+        }
       }
     } catch (e) {
       console.error("Email notify failed (non-fatal):", e);
