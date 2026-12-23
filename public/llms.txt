@@ -4,7 +4,7 @@
 
 ## Guides
 
-- [GIFT City Funds: home](https://giftcityfunds.in/): What GIFT City funds are, the four fund types, who can invest, tax in one line, and an A–Z list of 50 funds from 26 fund houses.
+- [GIFT City Funds: home](https://giftcityfunds.in/): What GIFT City funds are, the four fund types, who can invest, tax in one line, and an A–Z list of 19 retail funds from 11 fund houses.
 - [Insights](https://giftcityfunds.in/insights): Longer explainers for NRIs and resident Indians.
 - [What Is GIFT City & IFSC?](https://giftcityfunds.in/what-is-gift-city): India's international financial services centre and its regulator, IFSCA.
 - [What Are GIFT City Funds?](https://giftcityfunds.in/funds-explained): One-paragraph definition (IFSCA-regulated funds in GIFT IFSC, usually in US dollars), a four-fact table, and the four structures compared: retail schemes, AIFs, venture capital schemes and PMS.
@@ -23,12 +23,11 @@
 - [Zerodha, Groww and GIFT City](https://giftcityfunds.in/gift-city-funds-zerodha-groww): IFSCA approvals of June 2026 for Zerodha, Upstox, Groww and Angel One (US stocks and ETFs), and how GIFT City funds are bought instead.
 - [GIFT City News](https://giftcityfunds.in/gift-city-news): Dated, sourced GIFT City news for investors: new funds, IFSCA decisions, banking and market updates.
 - [FAQs](https://giftcityfunds.in/faqs): Short answers to common questions.
-- [GIFT City Mutual Funds List 2026](https://giftcityfunds.in/gift-city-fund-list): Every public GIFT City fund we could verify, from 26 fund houses (PPFAS, HDFC, DSP, JioBlackRock, Edelweiss, Tata and more): minimum, who can invest (residents or NRIs), inbound or outbound, with sources. Facts only, not ranked.
+- [GIFT City Mutual Funds List 2026](https://giftcityfunds.in/gift-city-fund-list): Every public GIFT City retail fund we could verify: 19 funds from 11 fund houses (PPFAS, HDFC, DSP, JioBlackRock, Edelweiss, Tata and others), with minimums, who can invest and a source for each. AIFs and restricted schemes are on the separate GIFT City AIF list.
 - [GIFT City Outbound Funds](https://giftcityfunds.in/gift-city-outbound-funds): Every public GIFT City fund that invests outside India (mostly for resident Indians under LRS), with minimums and eligibility.
 - [GIFT City Inbound Funds](https://giftcityfunds.in/gift-city-inbound-funds): Every public GIFT City fund that invests in India in US Dollars, for NRIs and foreign investors.
 - [Aditya Birla Sun Life GIFT City Funds](https://giftcityfunds.in/aditya-birla-sun-life-gift-city-funds): ABSL Emerging Market Equity Fund and India Growth Fund, both from USD 500.
 - [Edelweiss GIFT City Funds](https://giftcityfunds.in/edelweiss-gift-city-funds): Greater China and US Technology funds (USD 5,000, residents and NRIs) and an India multimanager AIF.
-- [Mirae Asset GIFT City Funds](https://giftcityfunds.in/mirae-asset-gift-city-funds): Global Allocation, Global Advantage and India Equity Allocation funds.
 - [ABSL Emerging Market Equity Fund](https://giftcityfunds.in/gift-city-fund/absl-emerging-market-equity-fund): Aditya Birla Sun Life, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [ABSL India Growth Fund](https://giftcityfunds.in/gift-city-fund/absl-india-growth-fund): Aditya Birla Sun Life, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [DSP Global Equity Fund](https://giftcityfunds.in/gift-city-fund/dsp-global-equity-fund): DSP, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
@@ -37,12 +36,6 @@
 - [HDFC International Developed Markets Equity Fund](https://giftcityfunds.in/gift-city-fund/hdfc-international-developed-markets-equity-fund): HDFC, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [HDFC International Emerging Markets Equity Fund](https://giftcityfunds.in/gift-city-fund/hdfc-international-emerging-markets-equity-fund): HDFC, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [Standard Chartered Signature CIO Funds](https://giftcityfunds.in/gift-city-fund/standard-chartered-signature-cio-funds): GIFT City fund facts: minimum, who can invest, source
-- [ABSL India Flexicap Fund (IFSC)](https://giftcityfunds.in/gift-city-fund/absl-india-flexicap-fund-ifsc): GIFT City fund facts: minimum, who can invest, source
-- [ABSL Global Bluechip Equity Fund (IFSC)](https://giftcityfunds.in/gift-city-fund/absl-global-bluechip-equity-fund-ifsc): GIFT City fund facts: minimum, who can invest, source
-- [Alchemy India Long Term Fund](https://giftcityfunds.in/gift-city-fund/alchemy-india-long-term-fund): GIFT City fund facts: minimum, who can invest, source
-- [Neo India All-Cap Core Equity Fund](https://giftcityfunds.in/gift-city-fund/neo-india-all-cap-core-equity-fund): GIFT City fund facts: minimum, who can invest, source
-- [Nuvama India EDGE Fund](https://giftcityfunds.in/gift-city-fund/nuvama-india-edge-fund): GIFT City fund facts: minimum, who can invest, source
-- [Ashoka WhiteOak India Multi Cap GIFT Fund](https://giftcityfunds.in/gift-city-fund/ashoka-whiteoak-india-multi-cap-gift-fund): GIFT City fund facts: minimum, who can invest, source
 - [Franklin US Equity IFSC Fund](https://giftcityfunds.in/gift-city-fund/franklin-us-equity-ifsc-fund): Franklin Templeton, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [JioBlackRock Advantage World Equity Fund](https://giftcityfunds.in/gift-city-fund/jioblackrock-advantage-world-equity-fund): JioBlackRock, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [Marcellus Global Equities Fund](https://giftcityfunds.in/gift-city-fund/marcellus-global-equities-fund): Marcellus, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
@@ -51,18 +44,6 @@
 - [Parag Parikh India Flexi Cap Fund (IFSC)](https://giftcityfunds.in/gift-city-fund/parag-parikh-india-flexi-cap-fund-ifsc): PPFAS (Parag Parikh), inbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [Sundaram India Mid Cap GIFT](https://giftcityfunds.in/gift-city-fund/sundaram-india-mid-cap-gift): Sundaram, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [Tata India Dynamic Equity Fund](https://giftcityfunds.in/gift-city-fund/tata-india-dynamic-equity-fund): Tata, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Bandhan IFSC India Funds](https://giftcityfunds.in/gift-city-fund/bandhan-ifsc-india-funds): Bandhan, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Baroda BNP Paribas GIFT US Small Cap Fund](https://giftcityfunds.in/gift-city-fund/baroda-bnp-paribas-gift-us-small-cap-fund): Baroda BNP Paribas, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Edelweiss India Multimanager Equity Fund](https://giftcityfunds.in/gift-city-fund/edelweiss-india-multimanager-equity-fund): Edelweiss, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Equitree Emerging Opportunities Fund](https://giftcityfunds.in/gift-city-fund/equitree-emerging-opportunities-fund): Equitree Capital, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [HDFC IFSC India Feeder Funds](https://giftcityfunds.in/gift-city-fund/hdfc-ifsc-india-feeder-funds): HDFC, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Mirae Asset Global Allocation Fund](https://giftcityfunds.in/gift-city-fund/mirae-asset-global-allocation-fund): Mirae Asset, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Mirae Asset Global Advantage Fund](https://giftcityfunds.in/gift-city-fund/mirae-asset-global-advantage-fund): Mirae Asset, outbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Motilal Oswal GIFT City India Equity Fund of Funds](https://giftcityfunds.in/gift-city-fund/motilal-oswal-gift-city-india-equity-fof): Motilal Oswal, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Nippon India Large Cap Fund GIFT](https://giftcityfunds.in/gift-city-fund/nippon-india-large-cap-fund-gift): Nippon India, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Phillip India Billion Opportunities Fund](https://giftcityfunds.in/gift-city-fund/phillip-india-billion-opportunities-fund): Phillip Capital, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [The Wealth Company IFSC FoF](https://giftcityfunds.in/gift-city-fund/the-wealth-company-ifsc-fof): The Wealth Company, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
-- [Unifi Capital Rangoli India Fund](https://giftcityfunds.in/gift-city-fund/unifi-rangoli-india-fund): Unifi Capital, inbound GIFT City fund: minimum, who can invest, what it invests in, source.
 - [Compare GIFT City Funds](https://giftcityfunds.in/gift-city-fund-compare): Up to four GIFT City funds side by side: minimum, direction, who can invest, excluded countries, source. Facts only.
 - [GIFT City in Numbers 2026](https://giftcityfunds.in/gift-city-in-numbers): IFSCA statistics with dates and sources: 235 fund managers, 401 schemes, USD 45.08 bn commitments, 16,150 investors (30 June 2026), retail investor growth.
 - [Dollar vs Rupee Calculator](https://giftcityfunds.in/usd-vs-inr-calculator): The currency effect on money held in US Dollars versus rupees, at a rate change the user chooses.
@@ -81,6 +62,7 @@
 - [Banks in GIFT City and Business Setup](https://giftcityfunds.in/gift-city-banks-and-business-setup): IFSC Banking Units, foreign currency accounts, company setup, SEZ vs DTA, leasing.
 - [GIFT City Guide](https://giftcityfunds.in/gift-city-guide): Ownership, area, location, metro, liquor rules, jobs and property.
 - [GIFT City AIF](https://giftcityfunds.in/gift-city-aif): Restricted and venture capital schemes, USD 150,000 minimum, vs SEBI Category I/II/III.
+- [GIFT City AIF list](https://giftcityfunds.in/gift-city-aif-list): Factual register of publicised GIFT City AIFs and restricted schemes: name, manager, type, source. No minimums or eligibility (private placement only).
 - [What is an AIF](https://giftcityfunds.in/what-is-aif): SEBI's three AIF categories and key rules, with regulation numbers. Educational; no schemes named.
 - [AIF minimum investment](https://giftcityfunds.in/aif-minimum-investment): ₹1 crore rule, accredited investor tests (incl. October 2026 change), GIFT City USD minimums.
 - [AIF taxation](https://giftcityfunds.in/aif-taxation): Pass-through for Category I and II, Category III, Income-tax Act 1961 vs 2025 sections.
