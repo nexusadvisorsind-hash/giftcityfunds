@@ -69,7 +69,7 @@ const NriUs = () => (
     }
     faqs={[
       { q: "How to invest in GIFT City from the USA?", a: "First find a GIFT City fund that accepts US persons; many do not. Then ask whether it provides PFIC Annual Information Statements, take US tax advice, complete the fund's KYC including Form W-9, and wire US Dollars from your US bank account." },
-      { q: "Can US citizens invest in GIFT City funds?", a: "Only in funds that accept US persons. Tata India Dynamic Equity Fund, The Wealth Company IFSC FoF and HDFC's inbound GIFT City funds are among those that state they do not. Where a fund does accept you, it is usually a PFIC for US tax." },
+      { q: "Can US citizens invest in GIFT City funds?", a: "Only in funds that accept US persons. Tata India Dynamic Equity Fund is among the retail funds that state they do not, and several restricted schemes exclude US persons as well. Where a fund does accept you, it is usually a PFIC for US tax." },
       { q: "What are the PFIC rules for GIFT City funds?", a: "Most GIFT City funds are Passive Foreign Investment Companies for US tax. US persons file Form 8621 each year and, by default, pay tax at the highest ordinary rate plus an interest charge on gains, unless a QEF or mark-to-market election applies." },
       { q: "Do I need to file FBAR for a GIFT City investment?", a: "If your foreign financial accounts together exceed USD 10,000 at any time in the year, you file an FBAR. Form 8938 may also apply above its own thresholds." },
       { q: "Can US-based NRIs invest in GIFT City funds?", a: "An NRI living in the US is usually a US tax resident and is treated as a US person by fund houses, so the same restrictions and PFIC rules apply. Check eligibility before anything else." },

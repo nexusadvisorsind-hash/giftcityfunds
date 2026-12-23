@@ -21,7 +21,7 @@ const OutboundFunds = () => (
     faqs={[
       { q: "What is a GIFT City outbound fund?", a: "A fund based in GIFT City's International Financial Services Centre that invests outside India, such as in US or global shares, in US Dollars. Resident Indians usually invest through the Liberalised Remittance Scheme." },
       { q: "What is the minimum for GIFT City outbound funds?", a: "Retail outbound funds start at USD 500 (Parag Parikh's S&P 500 and Nasdaq 100 funds, Aditya Birla Sun Life's emerging-market fund); several others need USD 5,000. AIFs and restricted schemes need USD 150,000 or more." },
-      { q: "Can NRIs invest in GIFT City outbound funds?", a: "Some can: Edelweiss's two outbound funds and Marcellus Global Equities Fund say they accept NRIs, and Mirae Asset Global Advantage Fund (a restricted scheme) is for NRIs and foreign nationals only. Most other outbound funds are for resident Indians under LRS. Check each fund's offer document." },
+      { q: "Can NRIs invest in GIFT City outbound funds?", a: "Some can: Edelweiss's two outbound funds and Marcellus Global Equities Fund say they accept NRIs. Most other outbound funds are for resident Indians under LRS. Check each fund's offer document." },
       { q: "Are GIFT City outbound funds affected by the SEBI overseas limit?", a: "No. GIFT City funds are regulated by IFSCA and are not subject to the industry-wide overseas investment limit that has led many Indian international mutual funds to pause new money." },
     ]}
   />

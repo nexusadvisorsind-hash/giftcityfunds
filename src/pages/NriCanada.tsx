@@ -55,7 +55,7 @@ const NriCanada = () => (
       </p>
     }
     faqs={[
-      { q: "Can NRIs in Canada invest in GIFT City funds?", a: "Only in funds that accept Canadian residents. Edelweiss Greater China Equity Fund and The Wealth Company IFSC FoF state that they do not, and Tata's material also mentions Canada. Confirm eligibility in the offer document before applying." },
+      { q: "Can NRIs in Canada invest in GIFT City funds?", a: "Only in funds that accept Canadian residents. Edelweiss Greater China Equity Fund states that it does not, Tata's material also mentions Canada, and some restricted schemes exclude Canadian residents too. Confirm eligibility in the offer document before applying." },
       { q: "How are GIFT City funds taxed in Canada?", a: "Canadian residents are taxed on worldwide income: distributions when received, and 50% of capital gains. Section 94.1's offshore investment fund rule can sometimes add deemed income. Indian tax can usually be credited under the treaty." },
       { q: "Do I need to file T1135 for a GIFT City fund?", a: "Yes, if the total cost of your specified foreign property, including the fund units, exceeds CAD 100,000 at any time in the year." },
       { q: "Is there currency risk for Canadian investors?", a: "Yes. Most GIFT City funds are in US Dollars, so your return in Canadian dollars moves with USD/CAD, and for inbound funds also with the rupee." },

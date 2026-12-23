@@ -7,18 +7,18 @@ import { FundAlerts } from "@/components/FundAlerts";
 import { CHANGES, CHANGES_SINCE } from "@/data/changes";
 import { LOW_MIN, HIGH_MIN, FUNDS_LAST_CHECKED as LAST_CHECKED, FUND_COUNT, HOUSE_COUNT, fundPath } from "@/data/funds";
 
-const ALL = [...LOW_MIN, ...HIGH_MIN];
+const ALL = LOW_MIN;
 const HOUSES = Array.from(new Set(ALL.map((f) => f.house))).sort();
 const OUTBOUND_RES = LOW_MIN.filter((f) => f.direction === "Outbound" && f.residents);
 const INBOUND_NRI = LOW_MIN.filter((f) => f.direction === "Inbound" && f.nri);
 
 const faqs: Faq[] = [
-  { q: "How many GIFT City funds are there?", a: "IFSCA data showed 401 funds and schemes run by 235 fund management entities at 30 June 2026. Only 14 of them were authorised retail schemes; most are AIFs and restricted schemes for institutions and wealthy investors. This page lists the funds that Indian fund houses and managers have made public." },
-  { q: "What is the minimum investment in GIFT City funds?", a: "It depends on the fund. Some retail schemes start at USD 500, including ABSL's two funds, PPFAS's S&P 500 and Nasdaq 100 funds and Tata India Dynamic Equity Fund. Many others start at USD 5,000. AIFs and restricted schemes usually need USD 150,000, or less for accredited investors." },
+  { q: "How many GIFT City funds are there?", a: "IFSCA data showed 401 funds and schemes run by 235 fund management entities at 30 June 2026. Only 14 of them were authorised retail schemes; most are AIFs and restricted schemes for institutions and wealthy investors. This page lists the retail funds that fund houses have made public; AIFs and restricted schemes are recorded separately on our GIFT City AIF list." },
+  { q: "What is the minimum investment in GIFT City funds?", a: "It depends on the fund. Some retail schemes start at USD 500, including ABSL's two funds, PPFAS's S&P 500 and Nasdaq 100 funds and Tata India Dynamic Equity Fund. Many others start at USD 5,000. AIFs and restricted schemes are offered only by private placement, so we do not publish their minimums." },
   { q: "Which GIFT City funds can resident Indians invest in?", a: "Outbound funds that accept investment under LRS, such as those from ABSL, DSP, Edelweiss, HDFC, JioBlackRock, Marcellus and PPFAS listed on this page. Many inbound funds are for NRIs and foreign investors only. Use the Resident Indians filter above, and confirm eligibility in the offer document." },
   { q: "What is the difference between inbound and outbound GIFT City funds?", a: "Inbound funds collect money in foreign currency and invest it in India; they are mainly used by NRIs and foreign investors. Outbound funds invest outside India, in US or global markets, and are used by resident Indians under LRS as well as NRIs." },
   { q: "Does Parag Parikh (PPFAS) have a GIFT City fund?", a: "Yes. PPFAS Alternate Asset Managers IFSC runs the Parag Parikh IFSC S&P 500 Fund of Fund and Nasdaq 100 Fund of Fund for resident Indians under LRS, with a USD 500 minimum since 25 August 2026. A Parag Parikh India Flexi Cap Fund for NRIs is listed as coming soon." },
-  { q: "Do DSP, HDFC, ICICI Prudential, Mirae Asset and Bandhan have GIFT City funds?", a: "Yes. Each runs GIFT City funds through an IFSCA-registered entity. HDFC and DSP have outbound funds for residents as well as India funds for NRIs; Bandhan, ICICI Prudential and Mirae Asset's India fund are for global investors. The tables on this page link to each source." },
+  { q: "Do DSP and HDFC have GIFT City funds?", a: "Yes. DSP and HDFC each run retail outbound funds for resident Indians, listed on this page. Several other fund houses run only restricted schemes or AIFs in GIFT City, which are offered only by private placement and recorded factually on our GIFT City AIF list." },
   { q: "Do Edelweiss, Sundaram, Marcellus and Tata have GIFT City funds?", a: "Yes. Edelweiss has the Greater China Equity Fund and US Technology Equity Fund for residents and NRIs; Marcellus has the Global Equities Fund for residents; Sundaram has the Sundaram India Mid Cap GIFT fund and Tata the Tata India Dynamic Equity Fund, both for NRIs and foreign investors. Details and sources are in the table." },
   { q: "Which AMCs have GIFT City funds?", a: `Fund houses and managers on this page: ${HOUSES.join(", ")}. Each operates through an IFSCA-registered entity. Check the fund house's website for the schemes currently open.` },
   { q: "Which are the best funds in GIFT City?", a: "There is no single best fund. Suitability depends on your residence, currency, tax position and goals, so this page lists funds factually and does not rank them or show performance. Read each scheme's offer document." },
@@ -30,7 +30,7 @@ const FundList = () => {
   return (
     <GuidePage
       path="/gift-city-fund-list"
-      headline="GIFT City Mutual Funds List 2026: All Funds, AMCs and Fund Houses"
+      headline="GIFT City Mutual Funds List 2026: Retail Funds, AMCs and Fund Houses"
       seoTitle={`GIFT City Mutual Funds List 2026: ${FUND_COUNT} Funds from ${HOUSE_COUNT} AMCs`}
       description={`GIFT City mutual funds list: ${FUND_COUNT} funds from ${HOUSE_COUNT} fund houses, including PPFAS, HDFC, DSP and Tata, with minimums, who can invest and a source for each.`}
       crumb="GIFT City Fund List"
@@ -64,7 +64,7 @@ const FundList = () => {
       ]}
     >
       <p className={p}>
-        <strong className="text-primary">The short answer.</strong> We list {FUND_COUNT} GIFT City funds (IFSC mutual funds, feeder funds and AIFs) from {HOUSE_COUNT} fund houses and managers that have made them public. Some invest in India for NRIs and foreign investors (<em>inbound</em>); others invest abroad for resident Indians under LRS (<em>outbound</em>). Retail funds start from USD 500 to USD 10,000; AIFs usually need USD 150,000. Below is every fund we could confirm, with its minimum, who can invest and a source. If you're new to the topic, read our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link> first.
+        <strong className="text-primary">The short answer.</strong> We list {FUND_COUNT} retail GIFT City funds (IFSC mutual funds and feeder funds) from {HOUSE_COUNT} fund houses that have made them public. AIFs and restricted schemes, which can be offered only by private placement, are recorded separately on the <Link to="/gift-city-aif-list" className={a}>GIFT City AIF list</Link>. Some invest in India for NRIs and foreign investors (<em>inbound</em>); others invest abroad for resident Indians under LRS (<em>outbound</em>). Retail funds start from USD 500 to USD 10,000; AIFs usually need USD 150,000. Below is every fund we could confirm, with its minimum, who can invest and a source. If you're new to the topic, read our overview of <Link to="/" className="text-secondary hover:underline">GIFT City funds</Link> first.
       </p>
 
       <h2 className={h2}>GIFT City mutual funds and AMC list</h2>

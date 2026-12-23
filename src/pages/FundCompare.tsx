@@ -9,7 +9,7 @@ const NP = "Not published or not confirmed";
 
 // Side-by-side facts for up to four GIFT City funds. Same data as the fund
 // list. No returns, NAVs or rankings, and no "winner".
-const ALL: Fund[] = [...LOW_MIN, ...HIGH_MIN];
+const ALL: Fund[] = LOW_MIN;
 const MAX = 4;
 const EXCL: Record<string, string> = { us: "US persons", ca: "Canadian residents", uk: "UK investors" };
 

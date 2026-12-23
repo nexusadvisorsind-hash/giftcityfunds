@@ -20,9 +20,9 @@ const InboundFunds = () => (
     }
     faqs={[
       { q: "What is a GIFT City inbound fund?", a: "A US Dollar fund based in GIFT City that invests in Indian markets, usually by feeding into an Indian mutual fund scheme of the same fund house. It lets NRIs and foreign investors invest in India without converting to rupees." },
-      { q: "What is the minimum for GIFT City inbound funds?", a: "Retail inbound funds start at USD 500 (Tata India Dynamic Equity Fund, ABSL India Growth Fund); Sundaram's needs USD 5,000. Most inbound AIFs need USD 150,000, and HDFC's lower-minimum class needs above USD 50,000." },
+      { q: "What is the minimum for GIFT City inbound funds?", a: "Retail inbound funds start at USD 500 (Tata India Dynamic Equity Fund, ABSL India Growth Fund); Sundaram's needs USD 5,000. Inbound AIFs and restricted schemes are offered only by private placement, so we do not publish their minimums; see AIF minimum investment for the general rules." },
       { q: "Can resident Indians invest in GIFT City inbound funds?", a: "Generally no. Inbound funds are offered to NRIs, OCIs, foreign nationals and foreign institutions. Resident Indians use outbound funds under LRS." },
-      { q: "Can US NRIs invest in GIFT City inbound funds?", a: "Several inbound funds say they do not accept US persons, including Tata India Dynamic Equity Fund and The Wealth Company IFSC FoF; HDFC's lower-minimum class excludes US and UK investors. US persons should also consider PFIC rules." },
+      { q: "Can US NRIs invest in GIFT City inbound funds?", a: "Several inbound funds say they do not accept US persons, including Tata India Dynamic Equity Fund, and several restricted schemes exclude US persons as well. US persons should also consider PFIC rules." },
     ]}
   />
 );

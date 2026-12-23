@@ -54,8 +54,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title={`GIFT City Funds | ${FUND_COUNT} IFSC Mutual Funds & AIFs, Tax & How to Invest`}
-        description={`GIFT City Funds (giftcityfunds.in): ${FUND_COUNT} IFSC mutual funds, feeder funds and AIFs from ${HOUSE_COUNT} fund houses, with minimums, tax and how to invest.`}
+        title={`GIFT City Funds | ${FUND_COUNT} IFSC Mutual Funds, Tax & How to Invest`}
+        description={`GIFT City Funds (giftcityfunds.in): ${FUND_COUNT} IFSC mutual funds and feeder funds from ${HOUSE_COUNT} fund houses, with minimums, tax and how to invest, plus AIFs explained.`}
         canonical="https://giftcityfunds.in/"
         schema={financialServiceSchema}
         breadcrumbs={[{ name: "GIFT City Funds", url: "https://giftcityfunds.in/" }]}

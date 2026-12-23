@@ -28,7 +28,7 @@ const NriUk = () => (
       { title: "Transfer USD from the UK", sub: "Or GBP converted" },
       { title: "Keep records for HMRC", sub: "Cost and dates in GBP" },
     ]}
-    fundNote={<>HDFC's inbound GIFT City funds state that their lower-minimum Class AR units are not available to UK investors; the Class A minimum is above USD 150,000.</>}
+    fundNote={<>Some restricted schemes state that they are not available to UK investors, so check the placement memorandum of any scheme you are offered.</>}
     tax={
       <>
         <p className={p}>
@@ -70,7 +70,7 @@ const NriUk = () => (
     faqs={[
       { q: "How are GIFT City funds taxed in the UK?", a: "As offshore funds. If the fund has HMRC reporting fund status, gains are normally capital gains (18% or 24% in 2026-27 after the £3,000 allowance) and reported income is taxed yearly. Without it, gains are normally offshore income gains, taxed as income at your marginal rate." },
       { q: "Do GIFT City funds have UK reporting fund status?", a: "It varies by fund, and many new funds do not. Ask the fund house whether the scheme has, or will apply for, reporting fund status before you invest, because it changes how your gains are taxed." },
-      { q: "Can UK residents invest in GIFT City funds?", a: "Yes, in funds that accept UK residents. Most NRI funds on our list do; HDFC's inbound funds state that their lower-minimum Class AR units are not available to UK investors. Confirm eligibility in the offer document." },
+      { q: "Can UK residents invest in GIFT City funds?", a: "Yes, in funds that accept UK residents. Most NRI funds on our list do, but some restricted schemes exclude UK investors. Confirm eligibility in the offer document." },
       { q: "Does the FIG regime apply to GIFT City funds?", a: "It can. Since 6 April 2025, people who arrive in the UK after at least ten years of non-residence can claim relief on eligible foreign income and gains for four tax years. After that, or if you do not qualify, worldwide income and gains are taxable." },
       { q: "Can I hold a GIFT City fund in an ISA or SIPP?", a: "Not usually. GIFT City funds are offshore funds that are not normally eligible for ISAs or SIPPs; check with your provider." },
     ]}

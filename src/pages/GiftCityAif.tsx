@@ -9,7 +9,7 @@ const faqs: Faq[] = [
   { q: "What is the minimum investment in a GIFT City AIF?", a: "Commonly USD 150,000 per investor for restricted schemes, with exemptions for accredited investors. Venture capital schemes need at least USD 250,000 and can have no more than 50 investors. The scheme's placement memorandum states the exact figure." },
   { q: "Are GIFT City AIFs Category I, II or III?", a: "No. Category I, II and III are SEBI's classes for domestic AIFs. IFSCA uses scheme types instead (venture capital and restricted schemes). A GIFT City AIF may follow a strategy similar to a SEBI category, but it is regulated differently." },
   { q: "Can resident Indians invest in a GIFT City AIF?", a: "Yes, under LRS, if the scheme accepts them and they meet the minimum. The investment counts towards the USD 250,000 annual LRS limit and attracts 20% TCS above ₹10 lakh a year, which is claimed back in the return." },
-  { q: "Is there a list of GIFT City AIFs?", a: "AIFs in GIFT City can be offered only by private placement, so this site does not publish a list of them or name individual schemes. To check that a fund manager is registered, search the IFSCA directory of regulated entities." },
+  { q: "Is there a list of GIFT City AIFs?", a: "Yes. Our GIFT City AIF list is a factual register of the AIFs and restricted schemes that managers or the press have made public: name, manager, type and source. Because these schemes can be offered only by private placement, it does not show minimums or eligibility. To check that a manager is registered, search the IFSCA directory of regulated entities." },
   { q: "What should I check before investing in a GIFT City AIF?", a: "The Fund Management Entity's IFSCA registration, the strategy, lock-in and exit terms, fees including any performance fee, how often valuations are reported, and the tax treatment in India and your country of residence." },
 ];
 
@@ -50,7 +50,7 @@ const GiftCityAif = () => (
 
     <h2 className={h2}>Is there a list of GIFT City AIFs?</h2>
     <p className={p}>
-      An AIF in GIFT City is offered only by private placement, to eligible investors, so this site does not publish a GIFT City AIF list or name individual schemes. To check that a fund management entity is registered, search the <a href="https://ifsca.gov.in/DirectoryList" target="_blank" rel="noopener noreferrer" className={a}>IFSCA directory of regulated entities</a>. GIFT City AIF tax benefits are covered in <Link to="/aif-taxation" className={a}>AIF taxation</Link>.
+      Yes. The <Link to="/gift-city-aif-list" className={a}>GIFT City AIF list</Link> is a factual register of the AIFs and restricted schemes that managers or the press have made public, with each scheme's manager, type and source. Because an AIF in GIFT City can be offered only by private placement, the register does not show minimums, eligibility or rankings. To check that a fund management entity is registered, search the <a href="https://ifsca.gov.in/DirectoryList" target="_blank" rel="noopener noreferrer" className={a}>IFSCA directory of regulated entities</a>. GIFT City AIF tax benefits are covered in <Link to="/aif-taxation" className={a}>AIF taxation</Link>.
     </p>
 
     <h2 className={h2}>Common GIFT City AIF strategies</h2>
