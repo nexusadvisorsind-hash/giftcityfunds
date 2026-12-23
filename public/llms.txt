@@ -49,8 +49,6 @@
 - [Dollar vs Rupee Calculator](https://giftcityfunds.in/usd-vs-inr-calculator): The currency effect on money held in US Dollars versus rupees, at a rate change the user chooses.
 - [PPFAS GIFT City Funds](https://giftcityfunds.in/parag-parikh-gift-city-fund): Parag Parikh IFSC S&P 500 and Nasdaq 100 FoFs for resident Indians (USD 500 minimum) and the India Flexi Cap fund for NRIs, OCIs and foreign investors (USD 10,000; NFO 6 to 27 Nov 2026, as reported), with how to invest.
 - [HDFC GIFT City Funds](https://giftcityfunds.in/hdfc-gift-city-funds): HDFC AMC International (IFSC) outbound funds for residents and India feeder funds for NRIs.
-- [DSP GIFT City Funds](https://giftcityfunds.in/dsp-gift-city-funds): DSP Global Equity Fund for residents under LRS and DSP's India funds.
-- [Tata GIFT City Fund](https://giftcityfunds.in/tata-gift-city-fund): Tata India Dynamic Equity Fund for NRIs and foreign investors from USD 500.
 - [Is There a SIP in GIFT City Funds?](https://giftcityfunds.in/gift-city-sip): No. GIFT City funds have no SIP or monthly auto-debit; how lump-sum and additional investments work, and how LRS and TCS apply.
 - [GIFT City Funds vs International Mutual Funds](https://giftcityfunds.in/gift-city-vs-international-mutual-funds): SEBI USD 7 billion overseas cap, currency, minimums, SIP (not offered in GIFT City), LRS and TCS compared.
 - [GIFT City ETFs, US Stocks and ETFs Through GIFT City](https://giftcityfunds.in/gift-city-us-stocks-etfs): IFSC broker route, LRS, dividend withholding, US estate tax, Indian reporting.
@@ -89,7 +87,6 @@
 ## Tools
 
 - [TCS calculator for GIFT City investments](https://giftcityfunds.in/insights/lrs-tcs-gift-city#calculator): 20% TCS on LRS remittances above ₹10 lakh a year (FY 2026-27), with a calculator.
-- [GIFT City Route Checker](https://giftcityfunds.in/gift-city-route-checker): Four questions to see whether LRS, direct USD, NRE or NRO rules apply, and PFIC for US persons.
 
 ## Insights articles
 
@@ -97,11 +94,8 @@
 - [GIFT City Fixed Deposits vs NRE and FCNR Deposits](https://giftcityfunds.in/insights/gift-city-fd-vs-nre-fcnr): Currency, tenure, Indian tax on interest and returning to India.
 - [Returning to India? What Happens to Your GIFT City Investments](https://giftcityfunds.in/insights/returning-to-india-gift-city-investments): RNOR status, FEMA holdings rules, LRS for new money, checklist.
 - [LRS and TCS for GIFT City Funds](https://giftcityfunds.in/insights/lrs-tcs-gift-city): USD 250,000 LRS limit, no TCS up to ₹10 lakh, 20% above, claiming it back, calculator.
-- [AIF vs PMS vs Mutual Fund FoF: Choosing a GIFT City Structure](https://giftcityfunds.in/insights/aif-vs-pms-vs-fof): A side-by-side comparison of the three main GIFT City fund structures — AIF, PMS and Mutual Fund FoF — to help you choose the right one for your ticket size and goals.
 - [IFSCA vs SEBI: Who Actually Regulates Your GIFT City Fund](https://giftcityfunds.in/insights/ifsca-vs-sebi): A clear explanation of how IFSCA regulates GIFT City IFSC funds, how that differs from SEBI's role for domestic Indian mutual funds, and what it means for investor protection.
 - [GIFT City Fund vs NRE/NRO Investing: A Straight Comparison](https://giftcityfunds.in/insights/gift-city-vs-nre-nro): How investing through a GIFT City fund compares with the traditional NRE and NRO account route for NRIs — currency, repatriation, tax and structure differences explained.
-- [GIFT City vs Direct Foreign Investment: What Actually Changes for an NRI](https://giftcityfunds.in/insights/gift-city-vs-direct-foreign): What changes when an NRI invests through a GIFT City IFSC fund instead of investing directly in a foreign brokerage account or offshore fund.
-- [Ten Questions NRIs Actually Ask About GIFT City Funds](https://giftcityfunds.in/insights/ten-questions-nris-ask): Ten plain-English answers to the questions NRIs most commonly ask before investing in a GIFT City IFSC fund.
 - [PFIC Explained: Why It Matters for Every US-Based NRI Investor](https://giftcityfunds.in/insights/pfic-explained): A plain-English explanation of PFIC status, why it applies to many foreign funds, and why GIFT City fund structure matters for US-based NRIs and US persons.
 
 ## About
