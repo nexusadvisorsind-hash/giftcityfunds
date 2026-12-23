@@ -12,8 +12,25 @@ interface Update {
 
 // Newest first. Add a row whenever a rule that affects investors changes, and
 // update LAST_REVIEWED. Keep each entry factual and dated.
-const LAST_REVIEWED = "15 November 2026";
+const LAST_REVIEWED = "23 December 2026";
 const UPDATES: Update[] = [
+  {
+    date: "2026-12-17", label: "17 December 2026 (proposed)", body: "IFSCA",
+    change: "Consultation paper on easier demat account opening through broker dealers and a low-cost Basic Services Demat Account for individuals with modest holdings in GIFT IFSC. Comments close 7 January 2027; not yet in force.",
+    forYou: "If adopted, holding GIFT City ETFs and other listed products could become cheaper and quicker to set up.",
+    link: ["/gift-city-news", "GIFT City news"],
+  },
+  {
+    date: "2026-12-11", label: "11 December 2026", body: "IFSCA",
+    change: "The Authority approved a framework for ETFs already listed in India or abroad to take a secondary listing on a GIFT IFSC stock exchange. The ETF keeps its home listing, manager and portfolio.",
+    forYou: "More ETFs could become available to trade in US Dollars on GIFT City exchanges, through an IFSC broker and demat account.",
+    link: ["/gift-city-us-stocks-etfs", "US stocks and ETFs through GIFT City"],
+  },
+  {
+    date: "2026-12-11", label: "11 December 2026", body: "IFSCA",
+    change: "Circular: Indian financial companies investing in IFSC capital market intermediaries no longer need a separate transaction-specific IFSCA approval where there is no direct or indirect change in control (as reported by Cafemutual).",
+    forYou: "No change for investors.",
+  },
   {
     date: "2026-11-09", label: "9 November 2026 (proposed)", body: "IFSCA",
     change: "Consultation paper on engaging \"financial solicitation professionals\": IFSC institutions that use non-employees to market their products would have to vet them, publish a list of them and remain responsible for their conduct. These individuals must disclose whose product they offer, give no assurance of returns and never hold client money. Comments close 30 November 2026; not yet in force.",
@@ -111,6 +128,7 @@ const RulesUpdates = () => (
     description="A dated log of IFSCA, RBI, SEBI and tax changes that affect GIFT City investors, with what each one means for NRIs and resident Indians. Reviewed monthly."
     crumb="Rule Changes"
     datePublished="2026-10-09"
+    dateModified="2026-12-23"
     reviewed={`Last reviewed ${LAST_REVIEWED}`}
     faqs={faqs}
     sources={["ifsca", "ifscaFmRegs", "rbiLrs", "sebi", "incomeTax", "ukFig"]}

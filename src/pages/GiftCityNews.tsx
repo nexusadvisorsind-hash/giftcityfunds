@@ -27,6 +27,7 @@ const GiftCityNews = () => (
     description="Latest GIFT City news for investors: new funds, IFSCA decisions, banking and market updates, each dated, in plain English and linked to its source."
     crumb="GIFT City News"
     datePublished="2026-10-20"
+    dateModified="2026-12-23"
     reviewed={`Updated ${NEWS_UPDATED}`}
     faqs={faqs}
     sources={["ifsca", "ifscaDirectory"]}
