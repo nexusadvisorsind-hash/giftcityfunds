@@ -4,7 +4,10 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { OfficialSources } from "@/components/OfficialSources";
 import { PageFaqs, type PageFaq } from "@/components/PageFaqs";
 import { AuthorByline } from "@/components/AuthorByline";
+import { TaxEstimator } from "@/components/TaxEstimator";
 const PAGE_FAQS: PageFaq[] = [
+  { q: "How is the tax on a GIFT City fund worked out for a resident Indian?", a: "Where the investor pays the tax, India taxes the gain in rupees: the sale value at the rupee rate on the day you sell, less the cost at the rupee rate on the day you invested. Units held for more than 24 months are taxed at 12.5% plus surcharge (capped at 15%) and 4% cess; units held for 24 months or less are taxed at your slab rate. Some GIFT City funds pay tax inside the fund instead, so check the offer document." },
+  { q: "Is TCS an extra tax on a GIFT City investment?", a: "No. Tax collected at source of 20% applies to the part of your LRS remittances in a financial year above ₹10 lakh (for purposes other than education and medical treatment). It is an advance tax, shown in your tax records and credited against your tax when you file your return." },
   { q: "What is the GIFT City tax holiday?", a: "From tax year 2026-27, IFSC units can claim a 100% deduction of eligible business income for any 20 consecutive years out of 25 under section 147 of the Income-tax Act, 2025; offshore banking units get 20 consecutive years. Before the Finance Act, 2026 it was 10 years out of 15 under Section 80LA of the 1961 Act. It benefits businesses and funds set up in GIFT IFSC, not individual investors directly." },
   { q: "What is the GIFT City sunset clause?", a: "It is the deadline by which a unit or fund must start operations in GIFT IFSC, or relocate there, to claim certain tax concessions. Budget 2025 extended these dates, including for the specified-fund exemption and tax-neutral fund relocation, to 31 March 2030. The date applies to the fund or unit starting operations, not to when you invest." },
   { q: "What is the corporate tax rate in GIFT City?", a: "IFSC units pay normal Indian corporate tax on income not covered by the tax holiday, with Minimum Alternate Tax at a reduced 9% where MAT applies. Units that opt for the new tax regime do not pay MAT." },
@@ -26,7 +29,7 @@ const articleSchema = {
   "author": { "@type": "Person", "name": "Anup Vatyani", "url": "https://giftcityfunds.in/about" },
   "publisher": { "@type": "Organization", "name": "GIFT City Funds" },
   "mainEntityOfPage": "https://giftcityfunds.in/taxation",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-24",
 };
 
 const rows = [
@@ -41,7 +44,7 @@ const Taxation = () => (
   <>
     <SEO
       title="GIFT City Funds Taxation 2026: Tax Rules, Sunset Clause & LRS"
-      description="How GIFT City funds are taxed: the specified-fund exemption (formerly Section 10(4D)), the GIFT City sunset clause to 31 March 2030, LRS, TCS and NRI tax."
+      description="How GIFT City funds are taxed, with a tax estimator and worked example: 12.5% after 24 months, TCS on LRS, the 2030 sunset clause and NRI tax by country."
       canonical="https://giftcityfunds.in/taxation"
       schema={articleSchema}
       breadcrumbs={[
@@ -52,12 +55,74 @@ const Taxation = () => (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
       <Breadcrumbs items={[{ name: "GIFT City Funds", url: "/" }, { name: "Taxation", url: "/taxation" }]} />
       <h1 className="font-heading font-bold text-3xl md:text-4xl text-primary mt-6 mb-2">GIFT City Funds Taxation: Tax Rules and Sunset Clause</h1>
-      <AuthorByline dateText="Last updated 11 December 2026" />
+      <AuthorByline dateText="Last updated 24 December 2026" />
 
       <p className="font-body text-foreground-muted mb-8 leading-relaxed">
         <strong className="text-primary">The short answer.</strong> How a GIFT City fund is taxed depends on two things: the fund's structure and where you live. The main concession sits at the level of the fund: certain income of specified IFSC funds is exempt, subject to conditions, under Schedule VI of the Income-tax Act, 2025 (Section 10(4D) of the 1961 Act until 31 March 2026). NRIs may also be taxed in their country of residence. Resident Indians investing under LRS pay 20% TCS above ₹10 lakh a year, claimed back in their tax return. Source: <a href="https://www.incometaxindia.gov.in/" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Income Tax Department</a>.
        The <a href="#sunset-clause" className="text-secondary hover:underline">GIFT City sunset clause</a> (31 March 2030) is the deadline for funds to start operations in GIFT IFSC to get these concessions; it is not a deadline for investors.
       </p>
+
+      <section aria-labelledby="cases-h" className="mb-10">
+        <h2 id="cases-h" className="font-heading font-semibold text-2xl text-primary mb-4">Pick your case</h2>
+        <div className="grid gap-4 md:grid-cols-3">
+          {[
+            { t: "Resident Indian", d: "You invest through LRS. Gains are taxed in India in rupees. 20% TCS applies above ₹10 lakh a year and is credited back in your return. Show the holding in Schedule FA.", to: "#tax-estimator", l: "Estimate my tax" },
+            { t: "NRI or OCI", d: "You invest in US Dollars, with no LRS limit and no TCS. India-side tax depends on the fund's own tax terms; your country of residence may tax you too, and a tax treaty decides credit.", to: "/gift-city-funds-for-nri", l: "Rules by country" },
+            { t: "Foreign investor", d: "Mostly inbound funds. India-side tax follows the fund's terms and the treaty with your country. Keep a Tax Residency Certificate ready for onboarding.", to: "/gift-city-funds-for-nri", l: "Rules by country" },
+          ].map((c) => (
+            <div key={c.t} className="flex flex-col rounded-2xl border border-border border-t-4 border-t-secondary bg-white p-5">
+              <h3 className="font-heading font-semibold text-lg text-primary">{c.t}</h3>
+              <p className="mt-2 mb-4 font-body text-sm text-foreground-muted leading-relaxed">{c.d}</p>
+              {c.to.startsWith("#") ? <a href={c.to} className="mt-auto inline-flex w-fit rounded-xl border-[1.5px] border-secondary px-4 py-2.5 font-body text-sm font-semibold text-secondary hover:bg-accent">{c.l}</a> : <Link to={c.to} className="mt-auto inline-flex w-fit rounded-xl border-[1.5px] border-secondary px-4 py-2.5 font-body text-sm font-semibold text-secondary hover:bg-accent">{c.l}</Link>}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="example-h" className="mb-10">
+        <h2 id="example-h" className="font-heading font-semibold text-2xl text-primary mb-2">Worked example: a resident Indian in an outbound fund</h2>
+        <p className="font-body text-foreground-muted mb-4">Made-up numbers, for a fund where the investor pays the tax. Not a forecast.</p>
+        <div tabIndex={0} role="region" aria-label="Worked example, scroll sideways to see more" className="overflow-x-auto">
+          <table className="w-full text-sm border-collapse"><caption className="sr-only">Worked example of India tax on a GIFT City fund</caption>
+            <thead><tr className="bg-surface"><th className="text-left p-3 border border-border">Step</th><th className="text-left p-3 border border-border">What happens</th><th className="text-right p-3 border border-border">Amount</th></tr></thead>
+            <tbody>
+              <tr><td className="p-3 border border-border">1. Invest</td><td className="p-3 border border-border">USD 10,000 at ₹85.00</td><td className="p-3 border border-border text-right">₹8,50,000</td></tr>
+              <tr><td className="p-3 border border-border">2. Sell after 30 months</td><td className="p-3 border border-border">USD 12,000 at ₹92.00</td><td className="p-3 border border-border text-right">₹11,04,000</td></tr>
+              <tr><td className="p-3 border border-border">3. Gain in rupees</td><td className="p-3 border border-border">Sale value less cost</td><td className="p-3 border border-border text-right">₹2,54,000</td></tr>
+              <tr><td className="p-3 border border-border">4. Long term?</td><td className="p-3 border border-border">Yes, held for more than 24 months</td><td className="p-3 border border-border text-right">12.5%</td></tr>
+              <tr><td className="p-3 border border-border">5. Tax</td><td className="p-3 border border-border">12.5% = ₹31,750, plus 4% cess ₹1,270 (no surcharge with total income up to ₹50 lakh)</td><td className="p-3 border border-border text-right font-semibold text-primary">₹33,020</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="italic text-xs text-foreground-muted mt-3">The rupee's fall from ₹85 to ₹92 is part of the taxable gain, because India taxes the gain in rupees.</p>
+      </section>
+
+      <div className="mb-10"><TaxEstimator /></div>
+
+      <section aria-labelledby="countries-h" className="mb-10">
+        <h2 id="countries-h" className="font-heading font-semibold text-2xl text-primary mb-2">Tax where you live, at a glance</h2>
+        <p className="font-body text-foreground-muted mb-4">The main point for each country. Full detail on the <Link to="/gift-city-funds-for-nri" className="text-secondary hover:underline">country pages</Link>.</p>
+        <div tabIndex={0} role="region" aria-label="Country tax table, scroll sideways to see more" className="overflow-x-auto">
+          <table className="w-full text-sm border-collapse"><caption className="sr-only">Main tax point by country of residence</caption>
+            <thead><tr className="bg-surface"><th className="text-left p-3 border border-border">Country</th><th className="text-left p-3 border border-border">Main point for fund gains</th><th className="text-left p-3 border border-border">Watch out for</th></tr></thead>
+            <tbody>
+              {[
+                ["UAE", "No personal income tax on individuals", "India's deemed-resident rule, section 6(7)"],
+                ["UK", "Capital gains tax 18% or 24%, after a £3,000 annual exempt amount", "Offshore fund reporting status"],
+                ["US", "Taxed on worldwide income", "PFIC rules; FBAR above USD 10,000"],
+                ["Canada", "50% of a capital gain is taxable", "Form T1135 above CAD 100,000 of foreign property"],
+                ["Singapore", "No capital gains tax", "Income received through partnerships"],
+                ["Australia", "50% discount on gains held over 12 months", "Change announced from 1 July 2027"],
+                ["Oman", "5% on income above OMR 42,000 from 1 January 2028", "Residents taxed on worldwide income"],
+                ["Saudi Arabia, Kuwait, Bahrain, Qatar", "No personal income tax on individuals' personal investments", "Keep a Tax Residency Certificate"],
+                ["Hong Kong", "Capital gains and dividends of individuals not taxed", "Gains treated as trading profits"],
+                ["Germany", "25% flat tax plus 5.5% solidarity surcharge, after a €1,000 allowance", "Advance lump sum (Vorabpauschale) on funds"],
+                ["New Zealand", "FIF rules above NZD 50,000 of foreign shares and funds, usually on 5% of opening value", "A bill proposes raising the threshold to NZD 100,000"],
+              ].map(([c, m, w]) => <tr key={c}><td className="p-3 border border-border font-semibold text-primary">{c}</td><td className="p-3 border border-border">{m}</td><td className="p-3 border border-border">{w}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section className="mb-10 space-y-4 font-body text-foreground-muted">
         <p><strong className="text-primary">Regulatory framework.</strong> GIFT City funds sit under the IFSCA (International Financial Services Centres Authority), India's unified regulator for the IFSC. Fund Management Entities (FMEs) must be registered with IFSCA to operate, and different fund categories (Retail, Category I/II/III AIF, etc.) carry different regulatory conditions around investor eligibility, disclosure and structure.</p>
@@ -149,7 +214,7 @@ const Taxation = () => (
       <div className="bg-secondary/10 border border-secondary/30 p-6 rounded-lg">
         <p className="font-body text-sm text-primary"><strong>Disclaimer.</strong> Tax rules referenced above are general, current as of publication, and subject to change by the relevant authorities. This is not tax advice — consult a qualified CA or tax professional in your country of residence.</p>
       </div>
-      <OfficialSources items={["ifsca", "incomeTax", "rbiLrs", "irs8621"]} />
+      <OfficialSources items={["ifsca", "incomeTax", "itTaxRates", "rbiLrs", "irs8621", "hmrcCgt", "craCapitalGains", "uaeTax", "irasOverseas", "atoCgtDiscount", "pwcOmanPit", "pwcSaudi", "pwcKuwait", "pwcBahrain", "pwcQatar", "pwcHongKong", "pwcGermany", "irdNzFif"]} />
     </div>
   </>
 );

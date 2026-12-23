@@ -1,9 +1,14 @@
 import { Link } from "react-router-dom";
+import { lazy, Suspense, useEffect, useState } from "react";
+import HeroCards from "@/components/HeroCards";
+
+// Loaded only when a visitor starts it, so the home page stays light.
+const PracticeRun = lazy(() => import("@/components/PracticeRun"));
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/SEO";
 import { SectionHead, SectionLabel } from "@/components/SectionHead";
 import { FundAlerts } from "@/components/FundAlerts";
-import { ArrowRight, ArrowDown, FileText, Globe2, Calculator, Route, ListChecks } from "lucide-react";
+import { ArrowRight, FileText, Globe2, Calculator, Route, ListChecks } from "lucide-react";
 import { PageFaqs, type PageFaq } from "@/components/PageFaqs";
 import LatestNews from "@/components/LatestNews";
 import HomeFundFinder from "@/components/HomeFundFinder";
@@ -25,6 +30,15 @@ const PAGE_FAQS: PageFaq[] = [
 
 
 const Home = () => {
+  const [practice, setPractice] = useState<null | "start" | "tax">(null);
+  const openPractice = (m: "start" | "tax") => {
+    setPractice(m);
+    setTimeout(() => document.getElementById("practice-run")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+  };
+  // Other pages link to /#practice to open the practice run straight away.
+  useEffect(() => {
+    if (window.location.hash === "#practice") openPractice("start");
+  }, []);
   const financialServiceSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -62,9 +76,9 @@ const Home = () => {
       />
 
       <div className="min-h-screen">
-        {/* Hero: centred, text and buttons only (owner's choice, Nov 2026). */}
+        {/* Hero: centred text (owner's choice, Nov 2026); three option cards under it (Dec 2026). */}
         <section className="bg-white">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-28 pb-16 md:pb-24 text-center flex flex-col items-center">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-28 pb-16 md:pb-24 text-center flex flex-col items-center">
             <p className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-accent px-3 py-1.5 font-body text-xs sm:text-sm font-semibold text-secondary">
               <span className="h-2 w-2 rounded-full bg-emerald-500 ring-4 ring-emerald-500/20" aria-hidden="true"></span>
               Funds regulated by IFSCA · invested in US Dollars
@@ -76,19 +90,19 @@ const Home = () => {
             <p className="mt-6 font-body text-lg md:text-xl text-foreground-muted leading-relaxed">
               Plain-English guides to {FUND_COUNT} GIFT City funds, for NRIs and resident Indians.
             </p>
-            <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
-              <a href="#fund-finder" className="inline-flex items-center gap-2 rounded-lg bg-ink text-white font-body font-semibold text-base px-5 py-3.5 hover:bg-primary-hover">
-                Browse {FUND_COUNT} funds <ArrowDown className="h-4 w-4" aria-hidden />
-              </a>
-              <Link to="/gift-city-route-checker" className="inline-flex items-center gap-2 rounded-lg border border-input bg-white text-primary font-body font-semibold text-base px-5 py-3.5 hover:bg-accent">
-                Find your route <ArrowRight className="h-4 w-4" aria-hidden />
-              </Link>
-              <Link to="/contact" className="font-body font-semibold text-secondary underline underline-offset-4 hover:text-secondary-hover">
-                or talk to Anup
-              </Link>
-            </div>
+            <HeroCards onStart={() => openPractice("start")} onTax={() => openPractice("tax")} />
           </div>
         </section>
+
+        {practice && (
+          <section id="practice-run" aria-label="Practice run" className="scroll-mt-16 border-t border-border bg-[#fbfcfe] py-10 md:py-14">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <Suspense fallback={<p className="font-body text-foreground-muted">Loading the practice run…</p>}>
+                <PracticeRun key={practice} startAtTax={practice === "tax"} onClose={() => setPractice(null)} />
+              </Suspense>
+            </div>
+          </section>
+        )}
 
         {/* Fact ticker */}
         <div className="bg-secondary text-white overflow-hidden whitespace-nowrap font-body font-medium text-[15px]" aria-label="Key facts">
