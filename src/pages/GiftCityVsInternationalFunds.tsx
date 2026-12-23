@@ -13,7 +13,7 @@ const GiftCityVsInternationalFunds = () => (
   <GuidePage
     path="/gift-city-vs-international-mutual-funds"
     headline="GIFT City Funds vs International Mutual Funds: Which Route Abroad?"
-    seoTitle="GIFT City Fund vs International Mutual Fund (2026 Comparison)"
+    seoTitle="GIFT City Funds vs International Mutual Funds: Key Differences"
     description="GIFT City funds vs Indian international mutual funds: the SEBI USD 7 billion cap, currency, minimums, SIP (not offered in GIFT City), LRS and TCS, side by side."
     crumb="GIFT City vs International Mutual Funds"
     datePublished="2026-10-08"

@@ -14,7 +14,7 @@ const steps = [
     icon: UserCheck,
     title: "Confirm your route and eligibility",
     body: "Your residential status decides how money reaches the fund. Resident Indians remit from an Indian bank account under the Liberalised Remittance Scheme (LRS), with TCS above ₹10 lakh a year. NRIs and OCIs usually send foreign currency straight from an overseas account, with no LRS and no TCS. US persons should check PFIC status before anything else.",
-    link: ["/gift-city-route-checker", "Check your route in 30 seconds"],
+    link: ["/gift-city-fund-checklist", "Check what applies to you in 4 questions"],
   },
   {
     icon: FileText,

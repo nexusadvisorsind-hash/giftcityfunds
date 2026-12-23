@@ -26,16 +26,17 @@ const faqs: Faq[] = [
 const GiftCityGuide = () => (
   <GuidePage
     path="/gift-city-guide"
-    headline="GIFT City Guide: Location, Ownership, Connectivity, Living and Working"
-    seoTitle="GIFT City Guide: Location, Metro, Liquor Rules, Jobs & Property"
-    description="GIFT City, Gandhinagar, in facts: who owns it, size, location and metro, liquor rules, hotels, jobs and property, with links to official sources."
+    headline="Where Is GIFT City? Location, Area, Metro, Living and Working"
+    seoTitle="Where Is GIFT City? Location, Area, Metro & Key Facts"
+    description="GIFT City is in Gandhinagar district, Gujarat, about 12 km from Ahmedabad airport. Its area, metro, ownership, rules and jobs, with official sources."
     crumb="GIFT City Guide"
     datePublished="2026-10-09"
+    dateModified="2026-12-23"
     faqs={faqs}
     sources={["giftCity", "ifsca"]}
   >
     <p className={p}>
-      <strong className="text-primary">The short answer.</strong> GIFT City (Gujarat International Finance Tec-City) is a planned business district of about 886 acres in Gandhinagar district, Gujarat, developed by a Government of Gujarat company. About 261 acres form a Special Economic Zone that contains India's International Financial Services Centre; the rest is a domestic area with offices, housing, hotels and amenities. This guide covers the place itself. For investing, start with <Link to="/what-is-gift-city" className={a}>What is GIFT City</Link>.
+      <strong className="text-primary">The short answer.</strong> GIFT City is in Gandhinagar district, Gujarat, on the Sabarmati river, about 12 km from Ahmedabad airport, with its own Ahmedabad Metro station. GIFT City (Gujarat International Finance Tec-City) is a planned business district of about 886 acres in Gandhinagar district, Gujarat, developed by a Government of Gujarat company. About 261 acres form a Special Economic Zone that contains India's International Financial Services Centre; the rest is a domestic area with offices, housing, hotels and amenities. This guide covers the place itself. For investing, start with <Link to="/what-is-gift-city" className={a}>What is GIFT City</Link>.
     </p>
 
     <h2 className={h2}>Key facts</h2>

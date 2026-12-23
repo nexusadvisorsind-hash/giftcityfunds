@@ -93,7 +93,7 @@ const FundList = () => {
 
 
       <p className={p + " mt-4"}>
-        Fund house guides: <Link to="/parag-parikh-gift-city-fund" className={a}>Parag Parikh</Link> · <Link to="/hdfc-gift-city-funds" className={a}>HDFC</Link> · <Link to="/dsp-gift-city-funds" className={a}>DSP</Link> · <Link to="/tata-gift-city-fund" className={a}>Tata</Link>. Or <Link to="/gift-city-fund-compare" className={a}>compare funds side by side</Link>.
+        Fund house guides: <Link to="/parag-parikh-gift-city-fund" className={a}>Parag Parikh</Link> · <Link to="/hdfc-gift-city-funds" className={a}>HDFC</Link> · <Link to="/gift-city-fund/dsp-global-equity-fund" className={a}>DSP</Link> · <Link to="/gift-city-fund/tata-india-dynamic-equity-fund" className={a}>Tata</Link>. Or <Link to="/gift-city-fund-compare" className={a}>compare funds side by side</Link>.
       </p>
 
       <h2 className={h2}>GIFT City outbound funds list for resident Indians</h2>
@@ -148,7 +148,7 @@ const FundList = () => {
         <li>How are redemptions paid, and how long do they take?</li>
       </ul>
       <p className={p + " mt-4"}>
-        New to the structures? Start with <Link to="/funds-explained" className={a}>types of GIFT City funds</Link> or check <Link to="/gift-city-route-checker" className={a}>which route applies to you</Link>.
+        New to the structures? Start with <Link to="/funds-explained" className={a}>types of GIFT City funds</Link> or check <Link to="/gift-city-fund-checklist" className={a}>which funds and limits apply to you</Link>.
       </p>
     </GuidePage>
   );

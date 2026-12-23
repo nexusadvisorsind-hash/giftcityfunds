@@ -132,7 +132,7 @@ const Home = () => {
             <SectionHead n={3} label="Free tools" id="tools-h" title="Work it out in under a minute" sub="No sign-up needed." />
             <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
               {[
-                { to: "/gift-city-route-checker", icon: Route, t: "Which route applies to me?", d: "Resident, NRI, OCI or returning: see your route, limits and tax collected at source." },
+                { to: "/gift-city-fund-checklist", icon: Route, t: "Which fund types fit me?", d: "Four questions: see the fund types open to you, what to check and the limits that apply." },
                 { to: "/insights/lrs-tcs-gift-city#calculator", icon: Calculator, t: "TCS calculator", d: "Estimate TCS on any LRS remittance for FY 2026-27, including GIFT City investments." },
                 { to: "/gift-city-fund-list", icon: ListChecks, t: "GIFT City fund list", d: "Fund houses with GIFT City funds, inbound and outbound, with official sources." },
                 { to: "/gift-city-document-checklist", icon: FileText, t: "Document checklist", d: "Pick your status, country and product; print your KYC list." },

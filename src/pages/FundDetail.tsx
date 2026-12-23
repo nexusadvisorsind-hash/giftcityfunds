@@ -224,7 +224,7 @@ const FundDetail = () => {
       <FundAlerts source={`fund:${f.slug}`} className="mt-10" />
 
       <p className={p + " mt-6"}>
-        Put this fund next to others with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, see the full <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>, or check <Link to="/gift-city-route-checker" className={a}>which route applies to you</Link>.
+        Put this fund next to others with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, see the full <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>, or check <Link to="/gift-city-fund-checklist" className={a}>which funds and limits apply to you</Link>.
       </p>
       <p className="font-body text-xs text-foreground-muted mt-4">
         For information only. Not a recommendation or ranking. As a Mutual Fund Distributor, Anup Vatyani may be empanelled with this fund house.

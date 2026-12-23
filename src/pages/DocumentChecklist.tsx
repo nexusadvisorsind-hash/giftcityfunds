@@ -36,7 +36,7 @@ const DocumentChecklist = () => (
       <li><strong className="text-primary">Use one bank account consistently.</strong> The account you invest from is usually where redemptions are paid. See <Link to="/gift-city-redemption-repatriation" className={a}>redemption and repatriation</Link>.</li>
     </ul>
     <p className={p + " mt-4"}>
-      Next: <Link to="/how-to-invest" className={a}>how to invest, step by step</Link>, or <Link to="/gift-city-route-checker" className={a}>check which route applies to you</Link>.
+      Next: <Link to="/how-to-invest" className={a}>how to invest, step by step</Link>, or <Link to="/gift-city-fund-checklist" className={a}>check which fund types and limits apply to you</Link>.
     </p>
   </GuidePage>
 );
