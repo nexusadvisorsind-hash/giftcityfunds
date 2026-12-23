@@ -236,6 +236,41 @@
       "source": "/mirae-asset-gift-city-funds",
       "destination": "/gift-city-aif-list",
       "permanent": true
+    },
+    {
+      "source": "/dsp-gift-city-funds",
+      "destination": "/gift-city-fund/dsp-global-equity-fund",
+      "permanent": true
+    },
+    {
+      "source": "/tata-gift-city-fund",
+      "destination": "/gift-city-fund/tata-india-dynamic-equity-fund",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-route-checker",
+      "destination": "/gift-city-fund-checklist",
+      "permanent": true
+    },
+    {
+      "source": "/insights/ten-questions-nris-ask",
+      "destination": "/gift-city-funds-for-nri",
+      "permanent": true
+    },
+    {
+      "source": "/insights/gift-city-vs-direct-foreign",
+      "destination": "/invest-abroad-from-india",
+      "permanent": true
+    },
+    {
+      "source": "/insights/aif-vs-pms-vs-fof",
+      "destination": "/what-is-aif",
+      "permanent": true
+    },
+    {
+      "source": "/gift-city-outbound",
+      "destination": "/gift-city-outbound-funds",
+      "permanent": true
     }
   ],
   "rewrites": [
