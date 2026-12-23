@@ -67,7 +67,7 @@ export const FundDirectionPage = (c: Props) => {
 
       <h3 className={h3}>Compare and check</h3>
       <p className={p}>
-        Put funds side by side with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, see every fund on the <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>, or check <Link to="/gift-city-route-checker" className={a}>which route applies to you</Link>.
+        Put funds side by side with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, see every fund on the <Link to="/gift-city-fund-list" className={a}>GIFT City fund list</Link>, or check <Link to="/gift-city-fund-checklist" className={a}>which funds and limits apply to you</Link>.
       </p>
       <p className="font-body text-xs text-foreground-muted mt-4">
         For information only. Not a recommendation or ranking; no returns are shown. As a Mutual Fund Distributor, Anup Vatyani may be empanelled with some of these fund houses.

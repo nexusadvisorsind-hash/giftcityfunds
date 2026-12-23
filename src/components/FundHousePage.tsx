@@ -92,7 +92,7 @@ export const FundHousePage = (c: Props) => {
 
       <h2 className={h2}>Compare with other fund houses</h2>
       <p className={p}>
-        See all funds on the <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link>, put funds side by side with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, or check <Link to="/gift-city-route-checker" className={a}>which route applies to you</Link>.
+        See all funds on the <Link to="/gift-city-fund-list" className={a}>GIFT City mutual funds list</Link>, put funds side by side with the <Link to="/gift-city-fund-compare" className={a}>comparison tool</Link>, or check <Link to="/gift-city-fund-checklist" className={a}>which funds and limits apply to you</Link>.
       </p>
     </GuidePage>
   );

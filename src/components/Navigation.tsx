@@ -58,7 +58,7 @@ const Navigation = () => {
     { label: "Compare Funds", path: "/gift-city-fund-compare", ariaLabel: "Compare GIFT City funds side by side" },
     { label: "GIFT City in Numbers", path: "/gift-city-in-numbers", ariaLabel: "GIFT City statistics with sources" },
     { label: "USD vs INR Calculator", path: "/usd-vs-inr-calculator", ariaLabel: "Dollar versus rupee currency calculator" },
-    { label: "Route Checker", path: "/gift-city-route-checker", ariaLabel: "Check which GIFT City investment route applies to you" },
+    { label: "Fund Checklist", path: "/gift-city-fund-checklist", ariaLabel: "Check which GIFT City fund types and limits apply to you" },
     { label: "TCS Calculator", path: "/insights/lrs-tcs-gift-city#calculator", ariaLabel: "TCS on foreign remittance calculator" },
     { label: "Document Checklist", path: "/gift-city-document-checklist", ariaLabel: "Build your GIFT City KYC document checklist" },
     { label: "Latest News", path: "/gift-city-news", ariaLabel: "Latest GIFT City news for investors" },
