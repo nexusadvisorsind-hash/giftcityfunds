@@ -6,7 +6,7 @@ const Hdfc = () => (
     house="HDFC"
     name="HDFC"
     headline="HDFC GIFT City Funds: Outbound Funds for Residents and India Funds for NRIs"
-    seoTitle="HDFC GIFT City Funds: Developed & Emerging Markets, India Feeders"
+    seoTitle="HDFC GIFT City Funds: 8 Funds, Minimums & Who Can Invest"
     description="HDFC AMC International (IFSC) GIFT City funds: two outbound funds for resident Indians (USD 5,000) and six India feeder funds for NRIs (above USD 50,000), with sources."
     datePublished="2026-11-02"
     intro={<>HDFC runs its GIFT City funds through <strong className="text-primary">HDFC AMC International (IFSC) Limited</strong>, a wholly owned subsidiary of HDFC AMC. It has <strong className="text-primary">two outbound funds for resident Indians</strong> (developed and emerging markets, USD 5,000 minimum) and <strong className="text-primary">six India funds for NRIs</strong> that feed into HDFC Mutual Fund schemes, with minimums above USD 50,000.</>}
